@@ -1,5 +1,5 @@
 # Data Boundary
 
-This directory is reserved for synthetic local-development data only. `raw/` will hold generated source extracts, `reference/` controlled synthetic lookup values, and `sample/` small review-safe examples. Generated content is ignored by Git; the directories themselves are retained for discoverability.
+This directory contains synthetic local-development data only. `raw/` holds regenerated source extracts, `reference/` holds the defect ground truth and measured generation summary, and `sample/` holds small review-safe examples with the same source schemas.
 
-No datasets are included in Phase 1. Never place PHI, real patient records, production extracts, or credentials here.
+Full raw CSVs are ignored by Git because `python -m src.generation.generate_all` recreates them deterministically from configuration and seed. The reference manifest, metrics summary, and samples are committed. Never place PHI, real patient records, production extracts, or credentials here.

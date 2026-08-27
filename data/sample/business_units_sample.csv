@@ -1,0 +1,6 @@
+business_unit_id,business_unit_name,region,operation_type
+BU001,Central Claims Operations,Central,Standard
+BU002,East Claims Operations,East,Standard
+BU003,West Claims Operations,West,Standard
+BU004,Specialty Claims,National,Specialty
+BU005,Complex Claims,National,Complex

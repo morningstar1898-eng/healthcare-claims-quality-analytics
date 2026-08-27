@@ -4,6 +4,13 @@ project:
 data:
   seed: 42
   target_claim_count: 75000
+  member_count: 12000
+  provider_count: 750
+  coder_count: 60
+  audit_count: 11000
+  start_date: 2024-01-01
+  end_date: 2025-12-31
+  sample_row_count: 250
 
 quality:
   default_severity: medium

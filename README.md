@@ -42,7 +42,16 @@ Synthetic source records will be loaded unchanged into a Databricks Bronze layer
 ## Current build status
 
 - **Phase 1: Complete** — repository structure, architecture, standards, requirements, and configuration foundation.
-- **Phase 2+: Not yet implemented** — no datasets, pipelines, transformations, dashboards, applications, or fabricated outputs exist.
+- **Phase 2: Complete** — deterministic synthetic source generation, controlled defects, representative samples, documentation, and behavioral tests.
+- **Phase 3+: Not yet implemented** — no Bronze pipeline, transformations, Gold models, dashboards, or workflow application exists.
+
+Generate the complete local dataset from the repository root:
+
+```bash
+python -m src.generation.generate_all
+```
+
+The command uses `config/project_config.example.yaml`. Full raw outputs remain ignored by Git because they are reproducible; representative samples and generation evidence are versioned.
 
 See [PROJECT_SPEC.md](PROJECT_SPEC.md) for scope and [BUILD_PLAN.md](BUILD_PLAN.md) for the phased delivery plan.
 

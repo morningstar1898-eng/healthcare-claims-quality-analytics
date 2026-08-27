@@ -31,6 +31,9 @@ data/sample/*
 !data/raw/.gitkeep
 !data/reference/.gitkeep
 !data/sample/.gitkeep
+!data/reference/injected_quality_defects.csv
+!data/reference/generation_summary.json
+!data/sample/*.csv
 
 # Databricks local artifacts
 .databricks/

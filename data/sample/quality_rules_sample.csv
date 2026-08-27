@@ -1,0 +1,16 @@
+rule_id,rule_name,rule_category,description,severity,is_active
+DQ001,Missing Claim ID,Completeness,Claim identifier is null or blank.,Critical,True
+DQ002,Missing Member ID,Completeness,Member identifier is null or blank.,High,True
+DQ003,Missing Provider ID,Completeness,Provider identifier is null or blank.,High,True
+DQ004,Missing Procedure Code,Completeness,Procedure code is null or blank.,Medium,True
+DQ005,Duplicate Claim,Uniqueness,Claim resembles an existing submission under the duplicate matching policy.,Medium,True
+DQ006,Invalid Claim Status,Validity,Claim status is outside the controlled source domain.,High,True
+DQ007,Invalid Date Sequence,Validity,"Service, received, and processed dates are not in logical order.",High,True
+DQ008,Negative Paid Amount,Business Rule,Paid amount is below zero.,High,True
+DQ009,Paid Amount Exceeds Allowed Amount,Business Rule,Paid amount exceeds allowed amount.,High,True
+DQ010,Unknown Member,Referential Integrity,Member identifier is not found in the member source.,High,True
+DQ011,Unknown Provider,Referential Integrity,Provider identifier is not found in the provider source.,High,True
+DQ012,Unknown Business Unit,Referential Integrity,Business unit identifier is not found in the reference source.,High,True
+DQ013,Invalid Procedure Format,Validity,Procedure code does not match the planned synthetic format.,Medium,True
+DQ014,Invalid Diagnosis Format,Validity,Diagnosis code does not match the planned synthetic format.,Medium,True
+DQ015,Excessive Processing Delay,Timeliness,Processing duration exceeds the future agreed threshold.,Medium,True

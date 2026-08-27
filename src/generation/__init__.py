@@ -1,1 +1,1 @@
-"""Synthetic data generation package reserved for Phase 2."""
+"""Deterministic synthetic healthcare source-data generation."""

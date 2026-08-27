@@ -1,6 +1,6 @@
 # Testing Strategy
 
-Tests will be introduced alongside executable behavior; Phase 1 contains no fabricated component tests.
+Phase 2 includes executable tests for deterministic generation, source contracts, relationships, controlled defects, and business tendencies. The full generated raw files remain local and ignored, while tests read the current generation output produced by the documented command.
 
 ## Planned coverage
 

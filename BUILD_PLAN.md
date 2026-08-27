@@ -1,6 +1,6 @@
 # Build Plan
 
-Only Phase 1 is implemented. Outputs in later phases describe planned deliverables, not current capabilities.
+Phases 1 and 2 are implemented. Outputs in later phases describe planned deliverables, not current capabilities.
 
 ## Phase 1 — Repository + Architecture
 
@@ -13,7 +13,7 @@ Only Phase 1 is implemented. Outputs in later phases describe planned deliverabl
 - **Risks:** premature implementation, ambiguous future business rules, and documentation drifting from later code.
 - **Definition of done:** every Phase 1 acceptance criterion is met without creating datasets or later-phase functionality.
 
-## Phase 2 — Synthetic Healthcare Data Generation
+## Phase 2 — Synthetic Healthcare Data Generation (Complete)
 
 - **Objective:** create reproducible, plausible, synthetic source entities with controlled quality defects.
 - **Inputs:** approved logical schemas, value domains, volumes, seed, and defect scenarios.
@@ -22,7 +22,7 @@ Only Phase 1 is implemented. Outputs in later phases describe planned deliverabl
 - **Validation criteria:** schema and count checks, deterministic seed behavior, expected error distribution, no identifying fields.
 - **Dependencies:** Phase 1 and stakeholder approval of assumptions.
 - **Risks:** unrealistic distributions, accidental quasi-identifiers, or errors that are too artificial.
-- **Definition of done:** approved datasets can be recreated and controlled defects are proven by tests.
+- **Definition of done:** met. Seeded datasets regenerate through one command; measured patterns, relationships, schemas, and all 2,774 manifested defects are covered by validation and tests. Full raw CSVs are reproducible and ignored; samples and evidence are versioned.
 
 ## Phase 3 — Databricks Bronze Layer
 

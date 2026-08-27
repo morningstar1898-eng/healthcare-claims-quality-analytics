@@ -1,0 +1,251 @@
+provider_id,provider_type,specialty,state,network_status,provider_group
+PRV000001,Individual,Primary Care,NY,In Network,Independent Practice Network
+PRV000002,Individual,Emergency Medicine,PA,In Network,Community Care Partners
+PRV000003,Facility,Orthopedics,NY,In Network,Lakeside Health Network
+PRV000004,Individual,Gastroenterology,FL,Out of Network,Regional Specialty Alliance
+PRV000005,Individual,Dermatology,CA,In Network,Community Care Partners
+PRV000006,Individual,Emergency Medicine,NC,In Network,Lakeside Health Network
+PRV000007,Group,Primary Care,OH,In Network,Regional Specialty Alliance
+PRV000008,Individual,Orthopedics,TX,In Network,Metro Clinical Group
+PRV000009,Group,Radiology,NC,In Network,Metro Clinical Group
+PRV000010,Individual,Primary Care,IL,In Network,Community Care Partners
+PRV000011,Individual,Neurology,MI,In Network,Independent Practice Network
+PRV000012,Group,Radiology,TX,In Network,Community Care Partners
+PRV000013,Individual,General Surgery,NY,In Network,Metro Clinical Group
+PRV000014,Individual,Radiology,PA,In Network,Regional Specialty Alliance
+PRV000015,Group,Orthopedics,OH,In Network,Community Care Partners
+PRV000016,Individual,Orthopedics,NY,In Network,Metro Clinical Group
+PRV000017,Facility,Primary Care,NY,In Network,Community Care Partners
+PRV000018,Individual,Primary Care,TX,Out of Network,Community Care Partners
+PRV000019,Group,Primary Care,NC,In Network,Community Care Partners
+PRV000020,Facility,Orthopedics,OH,Out of Network,Lakeside Health Network
+PRV000021,Individual,Cardiology,MI,Out of Network,Community Care Partners
+PRV000022,Individual,Orthopedics,PA,In Network,Metro Clinical Group
+PRV000023,Individual,Orthopedics,NC,In Network,Regional Specialty Alliance
+PRV000024,Individual,Orthopedics,FL,In Network,Independent Practice Network
+PRV000025,Group,Emergency Medicine,FL,In Network,Lakeside Health Network
+PRV000026,Individual,General Surgery,MI,In Network,Lakeside Health Network
+PRV000027,Individual,Emergency Medicine,TX,In Network,Northstar Medical Group
+PRV000028,Individual,Gastroenterology,GA,Out of Network,Independent Practice Network
+PRV000029,Individual,Dermatology,NC,In Network,Regional Specialty Alliance
+PRV000030,Individual,Orthopedics,OH,In Network,Northstar Medical Group
+PRV000031,Individual,Primary Care,OH,In Network,Community Care Partners
+PRV000032,Individual,Primary Care,MI,In Network,Northstar Medical Group
+PRV000033,Group,Primary Care,CA,In Network,Regional Specialty Alliance
+PRV000034,Individual,Primary Care,GA,In Network,Community Care Partners
+PRV000035,Individual,Gastroenterology,NC,In Network,Regional Specialty Alliance
+PRV000036,Group,Primary Care,IL,In Network,Metro Clinical Group
+PRV000037,Individual,Gastroenterology,CA,Out of Network,Lakeside Health Network
+PRV000038,Individual,Emergency Medicine,MI,Out of Network,Lakeside Health Network
+PRV000039,Individual,Radiology,OH,In Network,Northstar Medical Group
+PRV000040,Facility,Primary Care,OH,In Network,Independent Practice Network
+PRV000041,Individual,Dermatology,GA,In Network,Northstar Medical Group
+PRV000042,Group,Primary Care,TX,In Network,Community Care Partners
+PRV000043,Group,Emergency Medicine,NC,Out of Network,Independent Practice Network
+PRV000044,Individual,Primary Care,CA,Out of Network,Regional Specialty Alliance
+PRV000045,Individual,Gastroenterology,CA,In Network,Independent Practice Network
+PRV000046,Individual,Radiology,CA,In Network,Lakeside Health Network
+PRV000047,Individual,Emergency Medicine,GA,In Network,Metro Clinical Group
+PRV000048,Individual,Cardiology,NY,In Network,Community Care Partners
+PRV000049,Individual,Emergency Medicine,NC,In Network,Metro Clinical Group
+PRV000050,Individual,Primary Care,CA,In Network,Community Care Partners
+PRV000051,Individual,Emergency Medicine,FL,In Network,Lakeside Health Network
+PRV000052,Individual,Primary Care,PA,In Network,Community Care Partners
+PRV000053,Facility,Neurology,IL,In Network,Independent Practice Network
+PRV000054,Facility,Cardiology,IL,In Network,Independent Practice Network
+PRV000055,Group,Emergency Medicine,TX,In Network,Northstar Medical Group
+PRV000056,Individual,Primary Care,NY,In Network,Metro Clinical Group
+PRV000057,Individual,Behavioral Health,CA,In Network,Community Care Partners
+PRV000058,Individual,Primary Care,IL,In Network,Lakeside Health Network
+PRV000059,Individual,General Surgery,FL,In Network,Community Care Partners
+PRV000060,Individual,Cardiology,IL,Out of Network,Northstar Medical Group
+PRV000061,Individual,Radiology,OH,Out of Network,Community Care Partners
+PRV000062,Individual,General Surgery,MI,In Network,Lakeside Health Network
+PRV000063,Individual,Dermatology,PA,In Network,Community Care Partners
+PRV000064,Individual,Orthopedics,IL,In Network,Regional Specialty Alliance
+PRV000065,Facility,Neurology,CA,In Network,Lakeside Health Network
+PRV000066,Facility,Primary Care,MI,Out of Network,Community Care Partners
+PRV000067,Individual,Radiology,NC,In Network,Regional Specialty Alliance
+PRV000068,Group,Behavioral Health,NC,In Network,Community Care Partners
+PRV000069,Individual,Orthopedics,OH,In Network,Lakeside Health Network
+PRV000070,Facility,Gastroenterology,IL,In Network,Regional Specialty Alliance
+PRV000071,Facility,Emergency Medicine,CA,In Network,Metro Clinical Group
+PRV000072,Individual,Gastroenterology,CA,In Network,Independent Practice Network
+PRV000073,Individual,Primary Care,NC,In Network,Independent Practice Network
+PRV000074,Individual,Neurology,NC,Out of Network,Regional Specialty Alliance
+PRV000075,Facility,Emergency Medicine,GA,In Network,Lakeside Health Network
+PRV000076,Individual,Orthopedics,FL,In Network,Regional Specialty Alliance
+PRV000077,Group,Primary Care,CA,In Network,Independent Practice Network
+PRV000078,Facility,Primary Care,CA,In Network,Community Care Partners
+PRV000079,Individual,Cardiology,NC,In Network,Metro Clinical Group
+PRV000080,Individual,Orthopedics,NC,In Network,Independent Practice Network
+PRV000081,Individual,Radiology,OH,In Network,Regional Specialty Alliance
+PRV000082,Facility,Behavioral Health,OH,In Network,Northstar Medical Group
+PRV000083,Group,Primary Care,NC,Out of Network,Independent Practice Network
+PRV000084,Facility,General Surgery,TX,In Network,Metro Clinical Group
+PRV000085,Individual,Primary Care,NC,In Network,Lakeside Health Network
+PRV000086,Individual,Behavioral Health,FL,Out of Network,Community Care Partners
+PRV000087,Group,Dermatology,TX,In Network,Regional Specialty Alliance
+PRV000088,Individual,Orthopedics,GA,In Network,Lakeside Health Network
+PRV000089,Facility,Orthopedics,MI,In Network,Lakeside Health Network
+PRV000090,Individual,Primary Care,TX,In Network,Northstar Medical Group
+PRV000091,Individual,Orthopedics,NY,In Network,Regional Specialty Alliance
+PRV000092,Individual,General Surgery,GA,In Network,Community Care Partners
+PRV000093,Individual,Orthopedics,GA,Out of Network,Northstar Medical Group
+PRV000094,Individual,Neurology,IL,In Network,Northstar Medical Group
+PRV000095,Individual,Behavioral Health,PA,In Network,Lakeside Health Network
+PRV000096,Individual,Neurology,NC,In Network,Community Care Partners
+PRV000097,Individual,Primary Care,NY,In Network,Lakeside Health Network
+PRV000098,Individual,Radiology,OH,In Network,Community Care Partners
+PRV000099,Group,Primary Care,FL,In Network,Community Care Partners
+PRV000100,Individual,Emergency Medicine,MI,In Network,Regional Specialty Alliance
+PRV000101,Group,Behavioral Health,CA,In Network,Metro Clinical Group
+PRV000102,Individual,Primary Care,NC,In Network,Lakeside Health Network
+PRV000103,Individual,General Surgery,IL,In Network,Independent Practice Network
+PRV000104,Facility,Emergency Medicine,NY,In Network,Northstar Medical Group
+PRV000105,Facility,Emergency Medicine,FL,In Network,Regional Specialty Alliance
+PRV000106,Facility,Neurology,IL,In Network,Northstar Medical Group
+PRV000107,Individual,Gastroenterology,NC,In Network,Metro Clinical Group
+PRV000108,Individual,Neurology,MI,In Network,Regional Specialty Alliance
+PRV000109,Individual,Radiology,NY,Out of Network,Regional Specialty Alliance
+PRV000110,Individual,Radiology,TX,In Network,Lakeside Health Network
+PRV000111,Facility,Primary Care,CA,Out of Network,Independent Practice Network
+PRV000112,Facility,Behavioral Health,IL,In Network,Metro Clinical Group
+PRV000113,Individual,Radiology,MI,In Network,Lakeside Health Network
+PRV000114,Group,Orthopedics,PA,In Network,Community Care Partners
+PRV000115,Group,General Surgery,TX,In Network,Metro Clinical Group
+PRV000116,Individual,Emergency Medicine,NY,In Network,Independent Practice Network
+PRV000117,Group,Behavioral Health,IL,In Network,Community Care Partners
+PRV000118,Individual,Radiology,CA,In Network,Lakeside Health Network
+PRV000119,Individual,Primary Care,MI,Out of Network,Independent Practice Network
+PRV000120,Individual,Emergency Medicine,FL,In Network,Metro Clinical Group
+PRV000121,Individual,Radiology,TX,In Network,Community Care Partners
+PRV000122,Group,General Surgery,IL,In Network,Community Care Partners
+PRV000123,Facility,Primary Care,PA,In Network,Community Care Partners
+PRV000124,Individual,Behavioral Health,NC,In Network,Metro Clinical Group
+PRV000125,Facility,Orthopedics,TX,In Network,Metro Clinical Group
+PRV000126,Individual,Emergency Medicine,PA,In Network,Regional Specialty Alliance
+PRV000127,Individual,Primary Care,OH,In Network,Northstar Medical Group
+PRV000128,Group,Emergency Medicine,FL,In Network,Regional Specialty Alliance
+PRV000129,Individual,Primary Care,FL,In Network,Regional Specialty Alliance
+PRV000130,Facility,Orthopedics,TX,In Network,Independent Practice Network
+PRV000131,Individual,Orthopedics,IL,Out of Network,Regional Specialty Alliance
+PRV000132,Individual,Primary Care,OH,In Network,Independent Practice Network
+PRV000133,Individual,General Surgery,IL,In Network,Metro Clinical Group
+PRV000134,Group,Behavioral Health,TX,In Network,Community Care Partners
+PRV000135,Individual,General Surgery,FL,Out of Network,Independent Practice Network
+PRV000136,Individual,Behavioral Health,CA,In Network,Metro Clinical Group
+PRV000137,Individual,Emergency Medicine,NY,In Network,Community Care Partners
+PRV000138,Individual,Radiology,CA,In Network,Lakeside Health Network
+PRV000139,Individual,Primary Care,GA,Out of Network,Lakeside Health Network
+PRV000140,Individual,Primary Care,OH,In Network,Metro Clinical Group
+PRV000141,Individual,Emergency Medicine,OH,In Network,Regional Specialty Alliance
+PRV000142,Individual,Primary Care,NC,In Network,Regional Specialty Alliance
+PRV000143,Individual,Dermatology,PA,In Network,Regional Specialty Alliance
+PRV000144,Group,Cardiology,PA,In Network,Northstar Medical Group
+PRV000145,Individual,Primary Care,PA,Out of Network,Community Care Partners
+PRV000146,Facility,Radiology,FL,In Network,Community Care Partners
+PRV000147,Individual,Emergency Medicine,IL,Out of Network,Lakeside Health Network
+PRV000148,Individual,Cardiology,FL,In Network,Metro Clinical Group
+PRV000149,Facility,Primary Care,IL,In Network,Independent Practice Network
+PRV000150,Individual,Radiology,FL,In Network,Lakeside Health Network
+PRV000151,Group,Behavioral Health,FL,In Network,Lakeside Health Network
+PRV000152,Group,Primary Care,NY,In Network,Regional Specialty Alliance
+PRV000153,Facility,Behavioral Health,CA,In Network,Regional Specialty Alliance
+PRV000154,Group,Radiology,OH,In Network,Community Care Partners
+PRV000155,Group,Dermatology,TX,In Network,Community Care Partners
+PRV000156,Individual,Primary Care,MI,Out of Network,Regional Specialty Alliance
+PRV000157,Group,General Surgery,PA,In Network,Regional Specialty Alliance
+PRV000158,Group,Radiology,FL,In Network,Regional Specialty Alliance
+PRV000159,Individual,Cardiology,MI,In Network,Lakeside Health Network
+PRV000160,Individual,Gastroenterology,NY,In Network,Northstar Medical Group
+PRV000161,Facility,Radiology,PA,In Network,Regional Specialty Alliance
+PRV000162,Individual,Primary Care,PA,In Network,Lakeside Health Network
+PRV000163,Individual,Gastroenterology,MI,In Network,Community Care Partners
+PRV000164,Facility,Behavioral Health,IL,In Network,Northstar Medical Group
+PRV000165,Group,Cardiology,NC,In Network,Independent Practice Network
+PRV000166,Group,Emergency Medicine,TX,In Network,Community Care Partners
+PRV000167,Facility,Orthopedics,TX,Out of Network,Lakeside Health Network
+PRV000168,Group,Primary Care,TX,In Network,Lakeside Health Network
+PRV000169,Group,Emergency Medicine,MI,In Network,Independent Practice Network
+PRV000170,Facility,Primary Care,PA,In Network,Metro Clinical Group
+PRV000171,Individual,Primary Care,IL,In Network,Northstar Medical Group
+PRV000172,Individual,Primary Care,OH,In Network,Northstar Medical Group
+PRV000173,Group,Primary Care,NY,In Network,Regional Specialty Alliance
+PRV000174,Individual,Dermatology,PA,Out of Network,Metro Clinical Group
+PRV000175,Facility,Orthopedics,PA,In Network,Independent Practice Network
+PRV000176,Group,Primary Care,NC,In Network,Community Care Partners
+PRV000177,Facility,Primary Care,PA,In Network,Northstar Medical Group
+PRV000178,Group,Radiology,TX,In Network,Community Care Partners
+PRV000179,Facility,Orthopedics,NY,In Network,Community Care Partners
+PRV000180,Group,Radiology,IL,In Network,Independent Practice Network
+PRV000181,Group,Primary Care,MI,In Network,Independent Practice Network
+PRV000182,Facility,Behavioral Health,IL,In Network,Northstar Medical Group
+PRV000183,Facility,General Surgery,IL,In Network,Northstar Medical Group
+PRV000184,Group,Dermatology,FL,Out of Network,Lakeside Health Network
+PRV000185,Group,Behavioral Health,CA,In Network,Metro Clinical Group
+PRV000186,Facility,Primary Care,GA,In Network,Lakeside Health Network
+PRV000187,Facility,Orthopedics,MI,In Network,Lakeside Health Network
+PRV000188,Individual,Primary Care,NY,Out of Network,Metro Clinical Group
+PRV000189,Group,Dermatology,FL,In Network,Regional Specialty Alliance
+PRV000190,Individual,Behavioral Health,OH,In Network,Community Care Partners
+PRV000191,Individual,Primary Care,MI,Out of Network,Independent Practice Network
+PRV000192,Individual,Behavioral Health,IL,In Network,Regional Specialty Alliance
+PRV000193,Individual,Radiology,MI,Out of Network,Independent Practice Network
+PRV000194,Group,General Surgery,FL,In Network,Regional Specialty Alliance
+PRV000195,Facility,General Surgery,MI,In Network,Metro Clinical Group
+PRV000196,Individual,Primary Care,FL,In Network,Independent Practice Network
+PRV000197,Individual,Gastroenterology,CA,In Network,Independent Practice Network
+PRV000198,Individual,Primary Care,IL,In Network,Metro Clinical Group
+PRV000199,Group,Emergency Medicine,TX,Out of Network,Lakeside Health Network
+PRV000200,Individual,Emergency Medicine,FL,In Network,Community Care Partners
+PRV000201,Group,Cardiology,IL,In Network,Community Care Partners
+PRV000202,Individual,Behavioral Health,OH,In Network,Community Care Partners
+PRV000203,Individual,Emergency Medicine,OH,In Network,Northstar Medical Group
+PRV000204,Group,Radiology,OH,In Network,Community Care Partners
+PRV000205,Individual,Behavioral Health,FL,In Network,Regional Specialty Alliance
+PRV000206,Individual,Orthopedics,GA,Out of Network,Metro Clinical Group
+PRV000207,Individual,Primary Care,MI,In Network,Northstar Medical Group
+PRV000208,Group,Cardiology,TX,In Network,Regional Specialty Alliance
+PRV000209,Group,Primary Care,TX,In Network,Metro Clinical Group
+PRV000210,Individual,Dermatology,NC,In Network,Community Care Partners
+PRV000211,Group,Primary Care,TX,In Network,Northstar Medical Group
+PRV000212,Individual,Orthopedics,PA,In Network,Metro Clinical Group
+PRV000213,Facility,Emergency Medicine,GA,In Network,Community Care Partners
+PRV000214,Individual,Gastroenterology,OH,Out of Network,Metro Clinical Group
+PRV000215,Individual,Gastroenterology,FL,In Network,Northstar Medical Group
+PRV000216,Facility,Primary Care,MI,In Network,Northstar Medical Group
+PRV000217,Individual,Orthopedics,CA,In Network,Independent Practice Network
+PRV000218,Facility,Primary Care,PA,In Network,Metro Clinical Group
+PRV000219,Facility,General Surgery,GA,In Network,Community Care Partners
+PRV000220,Individual,Emergency Medicine,NC,In Network,Lakeside Health Network
+PRV000221,Individual,Primary Care,CA,In Network,Lakeside Health Network
+PRV000222,Facility,Primary Care,NY,In Network,Northstar Medical Group
+PRV000223,Facility,Gastroenterology,MI,In Network,Community Care Partners
+PRV000224,Individual,Orthopedics,NC,In Network,Lakeside Health Network
+PRV000225,Facility,Neurology,CA,In Network,Regional Specialty Alliance
+PRV000226,Individual,Radiology,MI,In Network,Independent Practice Network
+PRV000227,Facility,Emergency Medicine,GA,In Network,Metro Clinical Group
+PRV000228,Individual,Gastroenterology,TX,In Network,Lakeside Health Network
+PRV000229,Group,Behavioral Health,FL,In Network,Metro Clinical Group
+PRV000230,Facility,Radiology,IL,In Network,Lakeside Health Network
+PRV000231,Facility,Primary Care,GA,In Network,Metro Clinical Group
+PRV000232,Group,Dermatology,NC,In Network,Independent Practice Network
+PRV000233,Individual,Gastroenterology,IL,In Network,Northstar Medical Group
+PRV000234,Group,Neurology,NY,Out of Network,Metro Clinical Group
+PRV000235,Individual,Primary Care,GA,Out of Network,Community Care Partners
+PRV000236,Group,General Surgery,OH,In Network,Independent Practice Network
+PRV000237,Facility,Orthopedics,GA,In Network,Regional Specialty Alliance
+PRV000238,Facility,Primary Care,TX,Out of Network,Community Care Partners
+PRV000239,Group,Behavioral Health,NY,In Network,Lakeside Health Network
+PRV000240,Group,Dermatology,NY,In Network,Northstar Medical Group
+PRV000241,Individual,Primary Care,MI,In Network,Lakeside Health Network
+PRV000242,Individual,Cardiology,OH,In Network,Metro Clinical Group
+PRV000243,Group,Emergency Medicine,OH,In Network,Community Care Partners
+PRV000244,Individual,Gastroenterology,IL,In Network,Regional Specialty Alliance
+PRV000245,Individual,Primary Care,MI,Out of Network,Regional Specialty Alliance
+PRV000246,Individual,Dermatology,OH,In Network,Regional Specialty Alliance
+PRV000247,Individual,General Surgery,OH,In Network,Community Care Partners
+PRV000248,Group,General Surgery,PA,In Network,Northstar Medical Group
+PRV000249,Individual,Primary Care,FL,In Network,Metro Clinical Group
+PRV000250,Individual,Radiology,MI,Out of Network,Lakeside Health Network

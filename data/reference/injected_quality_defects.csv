@@ -1,0 +1,2775 @@
+defect_id,claim_id,rule_id,defect_type,injected_value,expected_detection
+DEF00000001,CLM000067220,DQ003,missing_provider,<null>,True
+DEF00000002,CLM000008177,DQ003,missing_provider,<null>,True
+DEF00000003,CLM000036384,DQ003,missing_provider,<null>,True
+DEF00000004,CLM000033192,DQ003,missing_provider,<null>,True
+DEF00000005,CLM000033700,DQ003,missing_provider,<null>,True
+DEF00000006,CLM000028624,DQ003,missing_provider,<null>,True
+DEF00000007,CLM000036266,DQ003,missing_provider,<null>,True
+DEF00000008,CLM000070917,DQ003,missing_provider,<null>,True
+DEF00000009,CLM000041490,DQ003,missing_provider,<null>,True
+DEF00000010,CLM000002109,DQ003,missing_provider,<null>,True
+DEF00000011,CLM000067098,DQ003,missing_provider,<null>,True
+DEF00000012,CLM000027447,DQ003,missing_provider,<null>,True
+DEF00000013,CLM000031381,DQ003,missing_provider,<null>,True
+DEF00000014,CLM000010422,DQ003,missing_provider,<null>,True
+DEF00000015,CLM000052985,DQ003,missing_provider,<null>,True
+DEF00000016,CLM000058111,DQ003,missing_provider,<null>,True
+DEF00000017,CLM000028972,DQ003,missing_provider,<null>,True
+DEF00000018,CLM000015908,DQ003,missing_provider,<null>,True
+DEF00000019,CLM000010171,DQ003,missing_provider,<null>,True
+DEF00000020,CLM000058279,DQ003,missing_provider,<null>,True
+DEF00000021,CLM000046124,DQ003,missing_provider,<null>,True
+DEF00000022,CLM000038561,DQ003,missing_provider,<null>,True
+DEF00000023,CLM000013736,DQ003,missing_provider,<null>,True
+DEF00000024,CLM000053969,DQ003,missing_provider,<null>,True
+DEF00000025,CLM000015980,DQ003,missing_provider,<null>,True
+DEF00000026,CLM000025765,DQ003,missing_provider,<null>,True
+DEF00000027,CLM000052663,DQ003,missing_provider,<null>,True
+DEF00000028,CLM000026153,DQ003,missing_provider,<null>,True
+DEF00000029,CLM000038148,DQ003,missing_provider,<null>,True
+DEF00000030,CLM000002557,DQ003,missing_provider,<null>,True
+DEF00000031,CLM000055617,DQ003,missing_provider,<null>,True
+DEF00000032,CLM000019436,DQ003,missing_provider,<null>,True
+DEF00000033,CLM000040851,DQ003,missing_provider,<null>,True
+DEF00000034,CLM000065245,DQ003,missing_provider,<null>,True
+DEF00000035,CLM000047120,DQ003,missing_provider,<null>,True
+DEF00000036,CLM000011237,DQ003,missing_provider,<null>,True
+DEF00000037,CLM000012591,DQ003,missing_provider,<null>,True
+DEF00000038,CLM000055166,DQ003,missing_provider,<null>,True
+DEF00000039,CLM000051117,DQ003,missing_provider,<null>,True
+DEF00000040,CLM000023157,DQ003,missing_provider,<null>,True
+DEF00000041,CLM000058069,DQ003,missing_provider,<null>,True
+DEF00000042,CLM000051161,DQ003,missing_provider,<null>,True
+DEF00000043,CLM000029401,DQ003,missing_provider,<null>,True
+DEF00000044,CLM000056269,DQ003,missing_provider,<null>,True
+DEF00000045,CLM000048204,DQ003,missing_provider,<null>,True
+DEF00000046,CLM000011162,DQ003,missing_provider,<null>,True
+DEF00000047,CLM000065819,DQ003,missing_provider,<null>,True
+DEF00000048,CLM000026166,DQ003,missing_provider,<null>,True
+DEF00000049,CLM000071194,DQ003,missing_provider,<null>,True
+DEF00000050,CLM000070434,DQ003,missing_provider,<null>,True
+DEF00000051,CLM000043376,DQ003,missing_provider,<null>,True
+DEF00000052,CLM000044980,DQ003,missing_provider,<null>,True
+DEF00000053,CLM000007500,DQ003,missing_provider,<null>,True
+DEF00000054,CLM000059791,DQ003,missing_provider,<null>,True
+DEF00000055,CLM000052199,DQ003,missing_provider,<null>,True
+DEF00000056,CLM000019948,DQ003,missing_provider,<null>,True
+DEF00000057,CLM000006578,DQ003,missing_provider,<null>,True
+DEF00000058,CLM000009670,DQ003,missing_provider,<null>,True
+DEF00000059,CLM000030825,DQ003,missing_provider,<null>,True
+DEF00000060,CLM000009508,DQ003,missing_provider,<null>,True
+DEF00000061,CLM000042132,DQ003,missing_provider,<null>,True
+DEF00000062,CLM000041972,DQ003,missing_provider,<null>,True
+DEF00000063,CLM000065537,DQ003,missing_provider,<null>,True
+DEF00000064,CLM000044705,DQ003,missing_provider,<null>,True
+DEF00000065,CLM000024473,DQ003,missing_provider,<null>,True
+DEF00000066,CLM000051096,DQ003,missing_provider,<null>,True
+DEF00000067,CLM000017987,DQ003,missing_provider,<null>,True
+DEF00000068,CLM000059638,DQ003,missing_provider,<null>,True
+DEF00000069,CLM000057733,DQ003,missing_provider,<null>,True
+DEF00000070,CLM000055139,DQ003,missing_provider,<null>,True
+DEF00000071,CLM000013895,DQ003,missing_provider,<null>,True
+DEF00000072,CLM000015189,DQ003,missing_provider,<null>,True
+DEF00000073,CLM000011446,DQ003,missing_provider,<null>,True
+DEF00000074,CLM000015600,DQ003,missing_provider,<null>,True
+DEF00000075,CLM000033262,DQ003,missing_provider,<null>,True
+DEF00000076,CLM000038056,DQ003,missing_provider,<null>,True
+DEF00000077,CLM000033963,DQ003,missing_provider,<null>,True
+DEF00000078,CLM000072293,DQ003,missing_provider,<null>,True
+DEF00000079,CLM000021002,DQ003,missing_provider,<null>,True
+DEF00000080,CLM000017165,DQ003,missing_provider,<null>,True
+DEF00000081,CLM000035387,DQ003,missing_provider,<null>,True
+DEF00000082,CLM000060369,DQ003,missing_provider,<null>,True
+DEF00000083,CLM000063659,DQ003,missing_provider,<null>,True
+DEF00000084,CLM000050817,DQ003,missing_provider,<null>,True
+DEF00000085,CLM000032110,DQ003,missing_provider,<null>,True
+DEF00000086,CLM000055400,DQ003,missing_provider,<null>,True
+DEF00000087,CLM000007325,DQ003,missing_provider,<null>,True
+DEF00000088,CLM000039491,DQ003,missing_provider,<null>,True
+DEF00000089,CLM000073899,DQ003,missing_provider,<null>,True
+DEF00000090,CLM000065732,DQ003,missing_provider,<null>,True
+DEF00000091,CLM000020980,DQ003,missing_provider,<null>,True
+DEF00000092,CLM000019514,DQ003,missing_provider,<null>,True
+DEF00000093,CLM000024561,DQ003,missing_provider,<null>,True
+DEF00000094,CLM000069202,DQ003,missing_provider,<null>,True
+DEF00000095,CLM000013843,DQ003,missing_provider,<null>,True
+DEF00000096,CLM000034987,DQ003,missing_provider,<null>,True
+DEF00000097,CLM000015009,DQ003,missing_provider,<null>,True
+DEF00000098,CLM000028509,DQ003,missing_provider,<null>,True
+DEF00000099,CLM000051233,DQ003,missing_provider,<null>,True
+DEF00000100,CLM000002854,DQ003,missing_provider,<null>,True
+DEF00000101,CLM000001196,DQ003,missing_provider,<null>,True
+DEF00000102,CLM000014479,DQ003,missing_provider,<null>,True
+DEF00000103,CLM000030676,DQ003,missing_provider,<null>,True
+DEF00000104,CLM000001486,DQ003,missing_provider,<null>,True
+DEF00000105,CLM000041356,DQ003,missing_provider,<null>,True
+DEF00000106,CLM000022568,DQ003,missing_provider,<null>,True
+DEF00000107,CLM000005469,DQ003,missing_provider,<null>,True
+DEF00000108,CLM000016430,DQ003,missing_provider,<null>,True
+DEF00000109,CLM000063724,DQ003,missing_provider,<null>,True
+DEF00000110,CLM000026320,DQ003,missing_provider,<null>,True
+DEF00000111,CLM000036467,DQ003,missing_provider,<null>,True
+DEF00000112,CLM000047440,DQ003,missing_provider,<null>,True
+DEF00000113,CLM000029737,DQ003,missing_provider,<null>,True
+DEF00000114,CLM000048794,DQ003,missing_provider,<null>,True
+DEF00000115,CLM000002046,DQ003,missing_provider,<null>,True
+DEF00000116,CLM000032074,DQ003,missing_provider,<null>,True
+DEF00000117,CLM000018012,DQ003,missing_provider,<null>,True
+DEF00000118,CLM000031936,DQ003,missing_provider,<null>,True
+DEF00000119,CLM000034232,DQ003,missing_provider,<null>,True
+DEF00000120,CLM000006655,DQ003,missing_provider,<null>,True
+DEF00000121,CLM000016224,DQ003,missing_provider,<null>,True
+DEF00000122,CLM000065335,DQ003,missing_provider,<null>,True
+DEF00000123,CLM000060933,DQ003,missing_provider,<null>,True
+DEF00000124,CLM000005536,DQ003,missing_provider,<null>,True
+DEF00000125,CLM000022412,DQ003,missing_provider,<null>,True
+DEF00000126,CLM000046151,DQ003,missing_provider,<null>,True
+DEF00000127,CLM000003950,DQ003,missing_provider,<null>,True
+DEF00000128,CLM000001358,DQ003,missing_provider,<null>,True
+DEF00000129,CLM000062156,DQ003,missing_provider,<null>,True
+DEF00000130,CLM000023070,DQ003,missing_provider,<null>,True
+DEF00000131,CLM000041096,DQ003,missing_provider,<null>,True
+DEF00000132,CLM000000319,DQ003,missing_provider,<null>,True
+DEF00000133,CLM000006332,DQ003,missing_provider,<null>,True
+DEF00000134,CLM000013892,DQ003,missing_provider,<null>,True
+DEF00000135,CLM000033812,DQ003,missing_provider,<null>,True
+DEF00000136,CLM000054571,DQ003,missing_provider,<null>,True
+DEF00000137,CLM000023871,DQ003,missing_provider,<null>,True
+DEF00000138,CLM000072431,DQ003,missing_provider,<null>,True
+DEF00000139,CLM000015768,DQ003,missing_provider,<null>,True
+DEF00000140,CLM000042221,DQ003,missing_provider,<null>,True
+DEF00000141,CLM000010063,DQ003,missing_provider,<null>,True
+DEF00000142,CLM000049033,DQ003,missing_provider,<null>,True
+DEF00000143,CLM000025404,DQ003,missing_provider,<null>,True
+DEF00000144,CLM000066593,DQ003,missing_provider,<null>,True
+DEF00000145,CLM000007859,DQ003,missing_provider,<null>,True
+DEF00000146,CLM000024874,DQ003,missing_provider,<null>,True
+DEF00000147,CLM000051023,DQ003,missing_provider,<null>,True
+DEF00000148,CLM000029834,DQ003,missing_provider,<null>,True
+DEF00000149,CLM000049961,DQ003,missing_provider,<null>,True
+DEF00000150,CLM000000815,DQ003,missing_provider,<null>,True
+DEF00000151,CLM000037512,DQ003,missing_provider,<null>,True
+DEF00000152,CLM000021820,DQ003,missing_provider,<null>,True
+DEF00000153,CLM000040892,DQ003,missing_provider,<null>,True
+DEF00000154,CLM000062288,DQ003,missing_provider,<null>,True
+DEF00000155,CLM000034794,DQ003,missing_provider,<null>,True
+DEF00000156,CLM000045032,DQ003,missing_provider,<null>,True
+DEF00000157,CLM000073982,DQ003,missing_provider,<null>,True
+DEF00000158,CLM000050354,DQ003,missing_provider,<null>,True
+DEF00000159,CLM000041412,DQ003,missing_provider,<null>,True
+DEF00000160,CLM000047467,DQ003,missing_provider,<null>,True
+DEF00000161,CLM000068158,DQ003,missing_provider,<null>,True
+DEF00000162,CLM000046002,DQ003,missing_provider,<null>,True
+DEF00000163,CLM000013294,DQ003,missing_provider,<null>,True
+DEF00000164,CLM000071031,DQ003,missing_provider,<null>,True
+DEF00000165,CLM000068628,DQ003,missing_provider,<null>,True
+DEF00000166,CLM000002600,DQ003,missing_provider,<null>,True
+DEF00000167,CLM000073142,DQ003,missing_provider,<null>,True
+DEF00000168,CLM000005943,DQ003,missing_provider,<null>,True
+DEF00000169,CLM000037149,DQ003,missing_provider,<null>,True
+DEF00000170,CLM000036864,DQ003,missing_provider,<null>,True
+DEF00000171,CLM000061774,DQ003,missing_provider,<null>,True
+DEF00000172,CLM000021984,DQ003,missing_provider,<null>,True
+DEF00000173,CLM000064774,DQ003,missing_provider,<null>,True
+DEF00000174,CLM000042419,DQ003,missing_provider,<null>,True
+DEF00000175,CLM000026009,DQ003,missing_provider,<null>,True
+DEF00000176,CLM000073623,DQ003,missing_provider,<null>,True
+DEF00000177,CLM000058503,DQ003,missing_provider,<null>,True
+DEF00000178,CLM000065339,DQ003,missing_provider,<null>,True
+DEF00000179,CLM000022329,DQ003,missing_provider,<null>,True
+DEF00000180,CLM000057273,DQ003,missing_provider,<null>,True
+DEF00000181,CLM000036496,DQ003,missing_provider,<null>,True
+DEF00000182,CLM000002555,DQ003,missing_provider,<null>,True
+DEF00000183,CLM000070821,DQ003,missing_provider,<null>,True
+DEF00000184,CLM000025156,DQ003,missing_provider,<null>,True
+DEF00000185,CLM000030152,DQ003,missing_provider,<null>,True
+DEF00000186,CLM000021449,DQ003,missing_provider,<null>,True
+DEF00000187,CLM000024270,DQ003,missing_provider,<null>,True
+DEF00000188,CLM000015591,DQ003,missing_provider,<null>,True
+DEF00000189,CLM000001588,DQ003,missing_provider,<null>,True
+DEF00000190,CLM000070114,DQ003,missing_provider,<null>,True
+DEF00000191,CLM000042366,DQ003,missing_provider,<null>,True
+DEF00000192,CLM000040721,DQ003,missing_provider,<null>,True
+DEF00000193,CLM000012522,DQ003,missing_provider,<null>,True
+DEF00000194,CLM000029461,DQ003,missing_provider,<null>,True
+DEF00000195,CLM000044632,DQ003,missing_provider,<null>,True
+DEF00000196,CLM000055330,DQ003,missing_provider,<null>,True
+DEF00000197,CLM000025333,DQ003,missing_provider,<null>,True
+DEF00000198,CLM000009045,DQ003,missing_provider,<null>,True
+DEF00000199,CLM000011651,DQ003,missing_provider,<null>,True
+DEF00000200,CLM000073493,DQ003,missing_provider,<null>,True
+DEF00000201,CLM000009611,DQ003,missing_provider,<null>,True
+DEF00000202,CLM000066282,DQ003,missing_provider,<null>,True
+DEF00000203,CLM000063045,DQ003,missing_provider,<null>,True
+DEF00000204,CLM000035323,DQ003,missing_provider,<null>,True
+DEF00000205,CLM000000805,DQ003,missing_provider,<null>,True
+DEF00000206,CLM000023482,DQ003,missing_provider,<null>,True
+DEF00000207,CLM000053239,DQ003,missing_provider,<null>,True
+DEF00000208,CLM000014657,DQ003,missing_provider,<null>,True
+DEF00000209,CLM000072605,DQ003,missing_provider,<null>,True
+DEF00000210,CLM000000385,DQ003,missing_provider,<null>,True
+DEF00000211,CLM000052180,DQ003,missing_provider,<null>,True
+DEF00000212,CLM000026032,DQ003,missing_provider,<null>,True
+DEF00000213,CLM000066750,DQ003,missing_provider,<null>,True
+DEF00000214,CLM000020208,DQ003,missing_provider,<null>,True
+DEF00000215,CLM000020543,DQ003,missing_provider,<null>,True
+DEF00000216,CLM000033127,DQ003,missing_provider,<null>,True
+DEF00000217,CLM000014219,DQ003,missing_provider,<null>,True
+DEF00000218,CLM000013934,DQ003,missing_provider,<null>,True
+DEF00000219,CLM000058767,DQ003,missing_provider,<null>,True
+DEF00000220,CLM000030044,DQ003,missing_provider,<null>,True
+DEF00000221,CLM000014879,DQ003,missing_provider,<null>,True
+DEF00000222,CLM000049716,DQ003,missing_provider,<null>,True
+DEF00000223,CLM000052377,DQ003,missing_provider,<null>,True
+DEF00000224,CLM000049556,DQ003,missing_provider,<null>,True
+DEF00000225,CLM000044863,DQ003,missing_provider,<null>,True
+DEF00000226,CLM000041481,DQ003,missing_provider,<null>,True
+DEF00000227,CLM000028521,DQ003,missing_provider,<null>,True
+DEF00000228,CLM000071209,DQ003,missing_provider,<null>,True
+DEF00000229,CLM000000151,DQ003,missing_provider,<null>,True
+DEF00000230,CLM000056091,DQ003,missing_provider,<null>,True
+DEF00000231,CLM000016928,DQ003,missing_provider,<null>,True
+DEF00000232,CLM000001497,DQ003,missing_provider,<null>,True
+DEF00000233,CLM000042431,DQ003,missing_provider,<null>,True
+DEF00000234,CLM000043878,DQ003,missing_provider,<null>,True
+DEF00000235,CLM000016547,DQ003,missing_provider,<null>,True
+DEF00000236,CLM000013636,DQ003,missing_provider,<null>,True
+DEF00000237,CLM000046822,DQ003,missing_provider,<null>,True
+DEF00000238,CLM000053046,DQ003,missing_provider,<null>,True
+DEF00000239,CLM000040741,DQ003,missing_provider,<null>,True
+DEF00000240,CLM000033151,DQ003,missing_provider,<null>,True
+DEF00000241,CLM000052241,DQ003,missing_provider,<null>,True
+DEF00000242,CLM000001965,DQ003,missing_provider,<null>,True
+DEF00000243,CLM000060947,DQ003,missing_provider,<null>,True
+DEF00000244,CLM000052049,DQ003,missing_provider,<null>,True
+DEF00000245,CLM000010248,DQ003,missing_provider,<null>,True
+DEF00000246,CLM000055235,DQ003,missing_provider,<null>,True
+DEF00000247,CLM000019318,DQ003,missing_provider,<null>,True
+DEF00000248,CLM000044384,DQ003,missing_provider,<null>,True
+DEF00000249,CLM000001656,DQ003,missing_provider,<null>,True
+DEF00000250,CLM000036729,DQ003,missing_provider,<null>,True
+DEF00000251,CLM000021936,DQ003,missing_provider,<null>,True
+DEF00000252,CLM000014426,DQ003,missing_provider,<null>,True
+DEF00000253,CLM000010188,DQ003,missing_provider,<null>,True
+DEF00000254,CLM000020004,DQ003,missing_provider,<null>,True
+DEF00000255,CLM000032953,DQ003,missing_provider,<null>,True
+DEF00000256,CLM000031669,DQ003,missing_provider,<null>,True
+DEF00000257,CLM000039848,DQ003,missing_provider,<null>,True
+DEF00000258,CLM000016600,DQ003,missing_provider,<null>,True
+DEF00000259,CLM000031154,DQ003,missing_provider,<null>,True
+DEF00000260,CLM000016180,DQ003,missing_provider,<null>,True
+DEF00000261,CLM000055086,DQ003,missing_provider,<null>,True
+DEF00000262,CLM000012704,DQ003,missing_provider,<null>,True
+DEF00000263,CLM000050855,DQ003,missing_provider,<null>,True
+DEF00000264,CLM000050941,DQ003,missing_provider,<null>,True
+DEF00000265,CLM000064228,DQ003,missing_provider,<null>,True
+DEF00000266,CLM000007870,DQ003,missing_provider,<null>,True
+DEF00000267,CLM000000469,DQ003,missing_provider,<null>,True
+DEF00000268,CLM000031257,DQ003,missing_provider,<null>,True
+DEF00000269,CLM000067793,DQ003,missing_provider,<null>,True
+DEF00000270,CLM000031027,DQ003,missing_provider,<null>,True
+DEF00000271,CLM000018743,DQ003,missing_provider,<null>,True
+DEF00000272,CLM000051289,DQ003,missing_provider,<null>,True
+DEF00000273,CLM000042665,DQ003,missing_provider,<null>,True
+DEF00000274,CLM000042923,DQ003,missing_provider,<null>,True
+DEF00000275,CLM000038458,DQ003,missing_provider,<null>,True
+DEF00000276,CLM000059628,DQ003,missing_provider,<null>,True
+DEF00000277,CLM000004919,DQ003,missing_provider,<null>,True
+DEF00000278,CLM000008853,DQ003,missing_provider,<null>,True
+DEF00000279,CLM000060831,DQ003,missing_provider,<null>,True
+DEF00000280,CLM000024798,DQ003,missing_provider,<null>,True
+DEF00000281,CLM000055420,DQ003,missing_provider,<null>,True
+DEF00000282,CLM000014436,DQ003,missing_provider,<null>,True
+DEF00000283,CLM000012789,DQ003,missing_provider,<null>,True
+DEF00000284,CLM000041686,DQ003,missing_provider,<null>,True
+DEF00000285,CLM000050568,DQ003,missing_provider,<null>,True
+DEF00000286,CLM000031429,DQ003,missing_provider,<null>,True
+DEF00000287,CLM000045666,DQ003,missing_provider,<null>,True
+DEF00000288,CLM000055945,DQ003,missing_provider,<null>,True
+DEF00000289,CLM000059743,DQ003,missing_provider,<null>,True
+DEF00000290,CLM000036096,DQ003,missing_provider,<null>,True
+DEF00000291,CLM000009985,DQ003,missing_provider,<null>,True
+DEF00000292,CLM000059890,DQ003,missing_provider,<null>,True
+DEF00000293,CLM000012111,DQ003,missing_provider,<null>,True
+DEF00000294,CLM000051450,DQ003,missing_provider,<null>,True
+DEF00000295,CLM000013314,DQ003,missing_provider,<null>,True
+DEF00000296,CLM000008310,DQ003,missing_provider,<null>,True
+DEF00000297,CLM000023202,DQ003,missing_provider,<null>,True
+DEF00000298,CLM000002541,DQ003,missing_provider,<null>,True
+DEF00000299,CLM000015169,DQ003,missing_provider,<null>,True
+DEF00000300,CLM000025674,DQ003,missing_provider,<null>,True
+DEF00000301,CLM000061150,DQ003,missing_provider,<null>,True
+DEF00000302,CLM000022830,DQ003,missing_provider,<null>,True
+DEF00000303,CLM000034475,DQ003,missing_provider,<null>,True
+DEF00000304,CLM000029997,DQ003,missing_provider,<null>,True
+DEF00000305,CLM000067971,DQ003,missing_provider,<null>,True
+DEF00000306,CLM000067802,DQ003,missing_provider,<null>,True
+DEF00000307,CLM000069172,DQ003,missing_provider,<null>,True
+DEF00000308,CLM000025497,DQ003,missing_provider,<null>,True
+DEF00000309,CLM000028667,DQ003,missing_provider,<null>,True
+DEF00000310,CLM000011928,DQ003,missing_provider,<null>,True
+DEF00000311,CLM000062566,DQ003,missing_provider,<null>,True
+DEF00000312,CLM000030562,DQ003,missing_provider,<null>,True
+DEF00000313,CLM000004197,DQ003,missing_provider,<null>,True
+DEF00000314,CLM000048787,DQ003,missing_provider,<null>,True
+DEF00000315,CLM000038581,DQ003,missing_provider,<null>,True
+DEF00000316,CLM000004454,DQ003,missing_provider,<null>,True
+DEF00000317,CLM000045393,DQ003,missing_provider,<null>,True
+DEF00000318,CLM000048931,DQ003,missing_provider,<null>,True
+DEF00000319,CLM000029525,DQ003,missing_provider,<null>,True
+DEF00000320,CLM000048630,DQ003,missing_provider,<null>,True
+DEF00000321,CLM000061668,DQ003,missing_provider,<null>,True
+DEF00000322,CLM000074069,DQ003,missing_provider,<null>,True
+DEF00000323,CLM000033983,DQ003,missing_provider,<null>,True
+DEF00000324,CLM000062379,DQ003,missing_provider,<null>,True
+DEF00000325,CLM000055872,DQ003,missing_provider,<null>,True
+DEF00000326,CLM000062492,DQ003,missing_provider,<null>,True
+DEF00000327,CLM000019097,DQ003,missing_provider,<null>,True
+DEF00000328,CLM000052701,DQ003,missing_provider,<null>,True
+DEF00000329,CLM000060891,DQ003,missing_provider,<null>,True
+DEF00000330,CLM000042057,DQ003,missing_provider,<null>,True
+DEF00000331,CLM000007016,DQ003,missing_provider,<null>,True
+DEF00000332,CLM000013283,DQ003,missing_provider,<null>,True
+DEF00000333,CLM000031055,DQ003,missing_provider,<null>,True
+DEF00000334,CLM000060435,DQ003,missing_provider,<null>,True
+DEF00000335,CLM000068876,DQ003,missing_provider,<null>,True
+DEF00000336,CLM000041297,DQ003,missing_provider,<null>,True
+DEF00000337,CLM000019964,DQ003,missing_provider,<null>,True
+DEF00000338,CLM000013167,DQ003,missing_provider,<null>,True
+DEF00000339,CLM000045558,DQ004,missing_procedure,<null>,True
+DEF00000340,CLM000047805,DQ004,missing_procedure,<null>,True
+DEF00000341,CLM000023419,DQ004,missing_procedure,<null>,True
+DEF00000342,CLM000045352,DQ004,missing_procedure,<null>,True
+DEF00000343,CLM000047734,DQ004,missing_procedure,<null>,True
+DEF00000344,CLM000038647,DQ004,missing_procedure,<null>,True
+DEF00000345,CLM000054214,DQ004,missing_procedure,<null>,True
+DEF00000346,CLM000007572,DQ004,missing_procedure,<null>,True
+DEF00000347,CLM000023998,DQ004,missing_procedure,<null>,True
+DEF00000348,CLM000053199,DQ004,missing_procedure,<null>,True
+DEF00000349,CLM000050787,DQ004,missing_procedure,<null>,True
+DEF00000350,CLM000043285,DQ004,missing_procedure,<null>,True
+DEF00000351,CLM000022488,DQ004,missing_procedure,<null>,True
+DEF00000352,CLM000074250,DQ004,missing_procedure,<null>,True
+DEF00000353,CLM000072417,DQ004,missing_procedure,<null>,True
+DEF00000354,CLM000000242,DQ004,missing_procedure,<null>,True
+DEF00000355,CLM000032424,DQ004,missing_procedure,<null>,True
+DEF00000356,CLM000034607,DQ004,missing_procedure,<null>,True
+DEF00000357,CLM000048653,DQ004,missing_procedure,<null>,True
+DEF00000358,CLM000065848,DQ004,missing_procedure,<null>,True
+DEF00000359,CLM000010917,DQ004,missing_procedure,<null>,True
+DEF00000360,CLM000044958,DQ004,missing_procedure,<null>,True
+DEF00000361,CLM000046051,DQ004,missing_procedure,<null>,True
+DEF00000362,CLM000072340,DQ004,missing_procedure,<null>,True
+DEF00000363,CLM000033565,DQ004,missing_procedure,<null>,True
+DEF00000364,CLM000005975,DQ004,missing_procedure,<null>,True
+DEF00000365,CLM000031687,DQ004,missing_procedure,<null>,True
+DEF00000366,CLM000029218,DQ004,missing_procedure,<null>,True
+DEF00000367,CLM000071804,DQ004,missing_procedure,<null>,True
+DEF00000368,CLM000010988,DQ004,missing_procedure,<null>,True
+DEF00000369,CLM000028767,DQ004,missing_procedure,<null>,True
+DEF00000370,CLM000060281,DQ004,missing_procedure,<null>,True
+DEF00000371,CLM000073199,DQ004,missing_procedure,<null>,True
+DEF00000372,CLM000056508,DQ004,missing_procedure,<null>,True
+DEF00000373,CLM000023728,DQ004,missing_procedure,<null>,True
+DEF00000374,CLM000013872,DQ004,missing_procedure,<null>,True
+DEF00000375,CLM000008023,DQ004,missing_procedure,<null>,True
+DEF00000376,CLM000034658,DQ004,missing_procedure,<null>,True
+DEF00000377,CLM000059777,DQ004,missing_procedure,<null>,True
+DEF00000378,CLM000045810,DQ004,missing_procedure,<null>,True
+DEF00000379,CLM000026379,DQ004,missing_procedure,<null>,True
+DEF00000380,CLM000066674,DQ004,missing_procedure,<null>,True
+DEF00000381,CLM000047680,DQ004,missing_procedure,<null>,True
+DEF00000382,CLM000021958,DQ004,missing_procedure,<null>,True
+DEF00000383,CLM000059233,DQ004,missing_procedure,<null>,True
+DEF00000384,CLM000033800,DQ004,missing_procedure,<null>,True
+DEF00000385,CLM000013150,DQ004,missing_procedure,<null>,True
+DEF00000386,CLM000040269,DQ004,missing_procedure,<null>,True
+DEF00000387,CLM000013987,DQ004,missing_procedure,<null>,True
+DEF00000388,CLM000017510,DQ004,missing_procedure,<null>,True
+DEF00000389,CLM000064876,DQ004,missing_procedure,<null>,True
+DEF00000390,CLM000054567,DQ004,missing_procedure,<null>,True
+DEF00000391,CLM000006540,DQ004,missing_procedure,<null>,True
+DEF00000392,CLM000045281,DQ004,missing_procedure,<null>,True
+DEF00000393,CLM000000043,DQ004,missing_procedure,<null>,True
+DEF00000394,CLM000028440,DQ004,missing_procedure,<null>,True
+DEF00000395,CLM000015365,DQ004,missing_procedure,<null>,True
+DEF00000396,CLM000063461,DQ004,missing_procedure,<null>,True
+DEF00000397,CLM000008689,DQ004,missing_procedure,<null>,True
+DEF00000398,CLM000064855,DQ004,missing_procedure,<null>,True
+DEF00000399,CLM000073336,DQ004,missing_procedure,<null>,True
+DEF00000400,CLM000015884,DQ004,missing_procedure,<null>,True
+DEF00000401,CLM000041143,DQ004,missing_procedure,<null>,True
+DEF00000402,CLM000026977,DQ004,missing_procedure,<null>,True
+DEF00000403,CLM000015370,DQ004,missing_procedure,<null>,True
+DEF00000404,CLM000030016,DQ004,missing_procedure,<null>,True
+DEF00000405,CLM000006615,DQ004,missing_procedure,<null>,True
+DEF00000406,CLM000033686,DQ004,missing_procedure,<null>,True
+DEF00000407,CLM000005067,DQ004,missing_procedure,<null>,True
+DEF00000408,CLM000005949,DQ004,missing_procedure,<null>,True
+DEF00000409,CLM000006261,DQ004,missing_procedure,<null>,True
+DEF00000410,CLM000026796,DQ004,missing_procedure,<null>,True
+DEF00000411,CLM000000046,DQ004,missing_procedure,<null>,True
+DEF00000412,CLM000035936,DQ004,missing_procedure,<null>,True
+DEF00000413,CLM000014467,DQ004,missing_procedure,<null>,True
+DEF00000414,CLM000011881,DQ004,missing_procedure,<null>,True
+DEF00000415,CLM000042963,DQ004,missing_procedure,<null>,True
+DEF00000416,CLM000029478,DQ004,missing_procedure,<null>,True
+DEF00000417,CLM000057930,DQ004,missing_procedure,<null>,True
+DEF00000418,CLM000073853,DQ004,missing_procedure,<null>,True
+DEF00000419,CLM000059785,DQ004,missing_procedure,<null>,True
+DEF00000420,CLM000067435,DQ004,missing_procedure,<null>,True
+DEF00000421,CLM000023867,DQ004,missing_procedure,<null>,True
+DEF00000422,CLM000005754,DQ004,missing_procedure,<null>,True
+DEF00000423,CLM000004466,DQ004,missing_procedure,<null>,True
+DEF00000424,CLM000050240,DQ004,missing_procedure,<null>,True
+DEF00000425,CLM000060500,DQ004,missing_procedure,<null>,True
+DEF00000426,CLM000046415,DQ004,missing_procedure,<null>,True
+DEF00000427,CLM000007482,DQ004,missing_procedure,<null>,True
+DEF00000428,CLM000021872,DQ004,missing_procedure,<null>,True
+DEF00000429,CLM000036124,DQ004,missing_procedure,<null>,True
+DEF00000430,CLM000037570,DQ004,missing_procedure,<null>,True
+DEF00000431,CLM000066194,DQ004,missing_procedure,<null>,True
+DEF00000432,CLM000037102,DQ004,missing_procedure,<null>,True
+DEF00000433,CLM000000917,DQ004,missing_procedure,<null>,True
+DEF00000434,CLM000043289,DQ004,missing_procedure,<null>,True
+DEF00000435,CLM000047206,DQ004,missing_procedure,<null>,True
+DEF00000436,CLM000009005,DQ004,missing_procedure,<null>,True
+DEF00000437,CLM000063957,DQ004,missing_procedure,<null>,True
+DEF00000438,CLM000011351,DQ004,missing_procedure,<null>,True
+DEF00000439,CLM000025542,DQ004,missing_procedure,<null>,True
+DEF00000440,CLM000061559,DQ004,missing_procedure,<null>,True
+DEF00000441,CLM000031021,DQ004,missing_procedure,<null>,True
+DEF00000442,CLM000056990,DQ004,missing_procedure,<null>,True
+DEF00000443,CLM000004096,DQ004,missing_procedure,<null>,True
+DEF00000444,CLM000053220,DQ004,missing_procedure,<null>,True
+DEF00000445,CLM000033249,DQ004,missing_procedure,<null>,True
+DEF00000446,CLM000059775,DQ004,missing_procedure,<null>,True
+DEF00000447,CLM000019857,DQ004,missing_procedure,<null>,True
+DEF00000448,CLM000046938,DQ004,missing_procedure,<null>,True
+DEF00000449,CLM000074389,DQ004,missing_procedure,<null>,True
+DEF00000450,CLM000029152,DQ004,missing_procedure,<null>,True
+DEF00000451,CLM000073300,DQ004,missing_procedure,<null>,True
+DEF00000452,CLM000020165,DQ004,missing_procedure,<null>,True
+DEF00000453,CLM000057444,DQ004,missing_procedure,<null>,True
+DEF00000454,CLM000047285,DQ004,missing_procedure,<null>,True
+DEF00000455,CLM000038485,DQ004,missing_procedure,<null>,True
+DEF00000456,CLM000016459,DQ004,missing_procedure,<null>,True
+DEF00000457,CLM000034837,DQ004,missing_procedure,<null>,True
+DEF00000458,CLM000043409,DQ004,missing_procedure,<null>,True
+DEF00000459,CLM000030707,DQ004,missing_procedure,<null>,True
+DEF00000460,CLM000020564,DQ004,missing_procedure,<null>,True
+DEF00000461,CLM000043894,DQ004,missing_procedure,<null>,True
+DEF00000462,CLM000048559,DQ004,missing_procedure,<null>,True
+DEF00000463,CLM000074251,DQ004,missing_procedure,<null>,True
+DEF00000464,CLM000051923,DQ004,missing_procedure,<null>,True
+DEF00000465,CLM000056435,DQ004,missing_procedure,<null>,True
+DEF00000466,CLM000034773,DQ004,missing_procedure,<null>,True
+DEF00000467,CLM000022669,DQ004,missing_procedure,<null>,True
+DEF00000468,CLM000052268,DQ004,missing_procedure,<null>,True
+DEF00000469,CLM000047184,DQ004,missing_procedure,<null>,True
+DEF00000470,CLM000000916,DQ004,missing_procedure,<null>,True
+DEF00000471,CLM000066542,DQ004,missing_procedure,<null>,True
+DEF00000472,CLM000063496,DQ004,missing_procedure,<null>,True
+DEF00000473,CLM000015481,DQ004,missing_procedure,<null>,True
+DEF00000474,CLM000070678,DQ004,missing_procedure,<null>,True
+DEF00000475,CLM000049871,DQ004,missing_procedure,<null>,True
+DEF00000476,CLM000004548,DQ004,missing_procedure,<null>,True
+DEF00000477,CLM000044899,DQ004,missing_procedure,<null>,True
+DEF00000478,CLM000046195,DQ004,missing_procedure,<null>,True
+DEF00000479,CLM000057789,DQ004,missing_procedure,<null>,True
+DEF00000480,CLM000013927,DQ004,missing_procedure,<null>,True
+DEF00000481,CLM000070097,DQ004,missing_procedure,<null>,True
+DEF00000482,CLM000031935,DQ004,missing_procedure,<null>,True
+DEF00000483,CLM000061831,DQ004,missing_procedure,<null>,True
+DEF00000484,CLM000000993,DQ004,missing_procedure,<null>,True
+DEF00000485,CLM000038606,DQ004,missing_procedure,<null>,True
+DEF00000486,CLM000044724,DQ004,missing_procedure,<null>,True
+DEF00000487,CLM000036760,DQ004,missing_procedure,<null>,True
+DEF00000488,CLM000006463,DQ004,missing_procedure,<null>,True
+DEF00000489,CLM000021080,DQ004,missing_procedure,<null>,True
+DEF00000490,CLM000024607,DQ004,missing_procedure,<null>,True
+DEF00000491,CLM000047193,DQ004,missing_procedure,<null>,True
+DEF00000492,CLM000011963,DQ004,missing_procedure,<null>,True
+DEF00000493,CLM000009362,DQ004,missing_procedure,<null>,True
+DEF00000494,CLM000024360,DQ004,missing_procedure,<null>,True
+DEF00000495,CLM000012307,DQ004,missing_procedure,<null>,True
+DEF00000496,CLM000052900,DQ004,missing_procedure,<null>,True
+DEF00000497,CLM000031561,DQ004,missing_procedure,<null>,True
+DEF00000498,CLM000060902,DQ004,missing_procedure,<null>,True
+DEF00000499,CLM000057458,DQ004,missing_procedure,<null>,True
+DEF00000500,CLM000031497,DQ004,missing_procedure,<null>,True
+DEF00000501,CLM000046252,DQ004,missing_procedure,<null>,True
+DEF00000502,CLM000034833,DQ004,missing_procedure,<null>,True
+DEF00000503,CLM000023343,DQ004,missing_procedure,<null>,True
+DEF00000504,CLM000034631,DQ004,missing_procedure,<null>,True
+DEF00000505,CLM000035862,DQ004,missing_procedure,<null>,True
+DEF00000506,CLM000006491,DQ004,missing_procedure,<null>,True
+DEF00000507,CLM000025848,DQ004,missing_procedure,<null>,True
+DEF00000508,CLM000042843,DQ004,missing_procedure,<null>,True
+DEF00000509,CLM000063748,DQ004,missing_procedure,<null>,True
+DEF00000510,CLM000063885,DQ004,missing_procedure,<null>,True
+DEF00000511,CLM000060279,DQ004,missing_procedure,<null>,True
+DEF00000512,CLM000066737,DQ004,missing_procedure,<null>,True
+DEF00000513,CLM000021089,DQ004,missing_procedure,<null>,True
+DEF00000514,CLM000062771,DQ004,missing_procedure,<null>,True
+DEF00000515,CLM000023380,DQ004,missing_procedure,<null>,True
+DEF00000516,CLM000042540,DQ004,missing_procedure,<null>,True
+DEF00000517,CLM000043514,DQ004,missing_procedure,<null>,True
+DEF00000518,CLM000006513,DQ004,missing_procedure,<null>,True
+DEF00000519,CLM000019494,DQ004,missing_procedure,<null>,True
+DEF00000520,CLM000069424,DQ004,missing_procedure,<null>,True
+DEF00000521,CLM000059140,DQ004,missing_procedure,<null>,True
+DEF00000522,CLM000036919,DQ004,missing_procedure,<null>,True
+DEF00000523,CLM000057275,DQ004,missing_procedure,<null>,True
+DEF00000524,CLM000057531,DQ004,missing_procedure,<null>,True
+DEF00000525,CLM000031106,DQ004,missing_procedure,<null>,True
+DEF00000526,CLM000010638,DQ004,missing_procedure,<null>,True
+DEF00000527,CLM000064779,DQ004,missing_procedure,<null>,True
+DEF00000528,CLM000037746,DQ004,missing_procedure,<null>,True
+DEF00000529,CLM000003729,DQ004,missing_procedure,<null>,True
+DEF00000530,CLM000032387,DQ004,missing_procedure,<null>,True
+DEF00000531,CLM000065068,DQ004,missing_procedure,<null>,True
+DEF00000532,CLM000071388,DQ004,missing_procedure,<null>,True
+DEF00000533,CLM000015283,DQ004,missing_procedure,<null>,True
+DEF00000534,CLM000008057,DQ004,missing_procedure,<null>,True
+DEF00000535,CLM000041549,DQ004,missing_procedure,<null>,True
+DEF00000536,CLM000063594,DQ004,missing_procedure,<null>,True
+DEF00000537,CLM000043872,DQ004,missing_procedure,<null>,True
+DEF00000538,CLM000011252,DQ004,missing_procedure,<null>,True
+DEF00000539,CLM000020889,DQ004,missing_procedure,<null>,True
+DEF00000540,CLM000052668,DQ004,missing_procedure,<null>,True
+DEF00000541,CLM000070732,DQ004,missing_procedure,<null>,True
+DEF00000542,CLM000059142,DQ004,missing_procedure,<null>,True
+DEF00000543,CLM000004001,DQ004,missing_procedure,<null>,True
+DEF00000544,CLM000026916,DQ004,missing_procedure,<null>,True
+DEF00000545,CLM000042582,DQ004,missing_procedure,<null>,True
+DEF00000546,CLM000031491,DQ004,missing_procedure,<null>,True
+DEF00000547,CLM000061462,DQ004,missing_procedure,<null>,True
+DEF00000548,CLM000067384,DQ004,missing_procedure,<null>,True
+DEF00000549,CLM000071451,DQ004,missing_procedure,<null>,True
+DEF00000550,CLM000005730,DQ004,missing_procedure,<null>,True
+DEF00000551,CLM000067332,DQ004,missing_procedure,<null>,True
+DEF00000552,CLM000052468,DQ004,missing_procedure,<null>,True
+DEF00000553,CLM000027353,DQ004,missing_procedure,<null>,True
+DEF00000554,CLM000034853,DQ004,missing_procedure,<null>,True
+DEF00000555,CLM000017206,DQ004,missing_procedure,<null>,True
+DEF00000556,CLM000060847,DQ004,missing_procedure,<null>,True
+DEF00000557,CLM000042331,DQ004,missing_procedure,<null>,True
+DEF00000558,CLM000010141,DQ004,missing_procedure,<null>,True
+DEF00000559,CLM000039942,DQ004,missing_procedure,<null>,True
+DEF00000560,CLM000043717,DQ004,missing_procedure,<null>,True
+DEF00000561,CLM000045809,DQ004,missing_procedure,<null>,True
+DEF00000562,CLM000042732,DQ004,missing_procedure,<null>,True
+DEF00000563,CLM000039065,DQ004,missing_procedure,<null>,True
+DEF00000564,CLM000015563,DQ004,missing_procedure,<null>,True
+DEF00000565,CLM000072992,DQ004,missing_procedure,<null>,True
+DEF00000566,CLM000006326,DQ004,missing_procedure,<null>,True
+DEF00000567,CLM000025233,DQ004,missing_procedure,<null>,True
+DEF00000568,CLM000034646,DQ004,missing_procedure,<null>,True
+DEF00000569,CLM000041614,DQ004,missing_procedure,<null>,True
+DEF00000570,CLM000001583,DQ004,missing_procedure,<null>,True
+DEF00000571,CLM000012403,DQ004,missing_procedure,<null>,True
+DEF00000572,CLM000026030,DQ004,missing_procedure,<null>,True
+DEF00000573,CLM000014396,DQ004,missing_procedure,<null>,True
+DEF00000574,CLM000027434,DQ004,missing_procedure,<null>,True
+DEF00000575,CLM000009927,DQ004,missing_procedure,<null>,True
+DEF00000576,CLM000006634,DQ004,missing_procedure,<null>,True
+DEF00000577,CLM000025083,DQ004,missing_procedure,<null>,True
+DEF00000578,CLM000070842,DQ004,missing_procedure,<null>,True
+DEF00000579,CLM000041539,DQ004,missing_procedure,<null>,True
+DEF00000580,CLM000060094,DQ004,missing_procedure,<null>,True
+DEF00000581,CLM000018222,DQ004,missing_procedure,<null>,True
+DEF00000582,CLM000021277,DQ004,missing_procedure,<null>,True
+DEF00000583,CLM000035568,DQ004,missing_procedure,<null>,True
+DEF00000584,CLM000020001,DQ004,missing_procedure,<null>,True
+DEF00000585,CLM000043427,DQ004,missing_procedure,<null>,True
+DEF00000586,CLM000032783,DQ004,missing_procedure,<null>,True
+DEF00000587,CLM000003009,DQ004,missing_procedure,<null>,True
+DEF00000588,CLM000045536,DQ004,missing_procedure,<null>,True
+DEF00000589,CLM000022724,DQ004,missing_procedure,<null>,True
+DEF00000590,CLM000040568,DQ004,missing_procedure,<null>,True
+DEF00000591,CLM000073877,DQ004,missing_procedure,<null>,True
+DEF00000592,CLM000025227,DQ004,missing_procedure,<null>,True
+DEF00000593,CLM000025052,DQ004,missing_procedure,<null>,True
+DEF00000594,CLM000027657,DQ004,missing_procedure,<null>,True
+DEF00000595,CLM000053979,DQ004,missing_procedure,<null>,True
+DEF00000596,CLM000004187,DQ004,missing_procedure,<null>,True
+DEF00000597,CLM000021090,DQ004,missing_procedure,<null>,True
+DEF00000598,CLM000062261,DQ004,missing_procedure,<null>,True
+DEF00000599,CLM000037545,DQ004,missing_procedure,<null>,True
+DEF00000600,CLM000042958,DQ004,missing_procedure,<null>,True
+DEF00000601,CLM000015262,DQ004,missing_procedure,<null>,True
+DEF00000602,CLM000024482,DQ004,missing_procedure,<null>,True
+DEF00000603,CLM000045284,DQ004,missing_procedure,<null>,True
+DEF00000604,CLM000027827,DQ004,missing_procedure,<null>,True
+DEF00000605,CLM000012472,DQ004,missing_procedure,<null>,True
+DEF00000606,CLM000034725,DQ004,missing_procedure,<null>,True
+DEF00000607,CLM000005591,DQ004,missing_procedure,<null>,True
+DEF00000608,CLM000052809,DQ004,missing_procedure,<null>,True
+DEF00000609,CLM000005081,DQ004,missing_procedure,<null>,True
+DEF00000610,CLM000003168,DQ004,missing_procedure,<null>,True
+DEF00000611,CLM000037984,DQ004,missing_procedure,<null>,True
+DEF00000612,CLM000074379,DQ004,missing_procedure,<null>,True
+DEF00000613,CLM000048188,DQ004,missing_procedure,<null>,True
+DEF00000614,CLM000007315,DQ004,missing_procedure,<null>,True
+DEF00000615,CLM000038834,DQ004,missing_procedure,<null>,True
+DEF00000616,CLM000004175,DQ004,missing_procedure,<null>,True
+DEF00000617,CLM000024435,DQ004,missing_procedure,<null>,True
+DEF00000618,CLM000019728,DQ004,missing_procedure,<null>,True
+DEF00000619,CLM000013064,DQ004,missing_procedure,<null>,True
+DEF00000620,CLM000057810,DQ004,missing_procedure,<null>,True
+DEF00000621,CLM000037737,DQ004,missing_procedure,<null>,True
+DEF00000622,CLM000070083,DQ004,missing_procedure,<null>,True
+DEF00000623,CLM000042535,DQ004,missing_procedure,<null>,True
+DEF00000624,CLM000066928,DQ004,missing_procedure,<null>,True
+DEF00000625,CLM000035513,DQ004,missing_procedure,<null>,True
+DEF00000626,CLM000053394,DQ004,missing_procedure,<null>,True
+DEF00000627,CLM000068572,DQ004,missing_procedure,<null>,True
+DEF00000628,CLM000024291,DQ004,missing_procedure,<null>,True
+DEF00000629,CLM000042352,DQ004,missing_procedure,<null>,True
+DEF00000630,CLM000038989,DQ004,missing_procedure,<null>,True
+DEF00000631,CLM000041183,DQ004,missing_procedure,<null>,True
+DEF00000632,CLM000064102,DQ004,missing_procedure,<null>,True
+DEF00000633,CLM000011591,DQ004,missing_procedure,<null>,True
+DEF00000634,CLM000039407,DQ004,missing_procedure,<null>,True
+DEF00000635,CLM000054521,DQ004,missing_procedure,<null>,True
+DEF00000636,CLM000067282,DQ004,missing_procedure,<null>,True
+DEF00000637,CLM000038799,DQ004,missing_procedure,<null>,True
+DEF00000638,CLM000019324,DQ004,missing_procedure,<null>,True
+DEF00000639,CLM000047271,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000640,CLM000072981,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000641,CLM000034636,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000642,CLM000029991,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000643,CLM000059510,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000644,CLM000008816,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000645,CLM000025414,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000646,CLM000014526,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000647,CLM000005331,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000648,CLM000014383,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000649,CLM000069988,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000650,CLM000034542,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000651,CLM000009344,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000652,CLM000021044,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000653,CLM000004852,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000654,CLM000026256,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000655,CLM000003881,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000656,CLM000011469,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000657,CLM000029548,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000658,CLM000035393,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000659,CLM000004832,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000660,CLM000039785,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000661,CLM000025373,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000662,CLM000006770,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000663,CLM000070473,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000664,CLM000061541,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000665,CLM000041647,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000666,CLM000068181,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000667,CLM000054466,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000668,CLM000024049,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000669,CLM000060040,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000670,CLM000056147,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000671,CLM000046679,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000672,CLM000060554,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000673,CLM000025984,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000674,CLM000043724,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000675,CLM000057556,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000676,CLM000031119,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000677,CLM000040299,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000678,CLM000072712,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000679,CLM000034883,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000680,CLM000072305,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000681,CLM000053448,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000682,CLM000043902,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000683,CLM000049140,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000684,CLM000017241,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000685,CLM000013838,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000686,CLM000031223,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000687,CLM000014401,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000688,CLM000034997,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000689,CLM000039020,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000690,CLM000068862,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000691,CLM000062666,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000692,CLM000014763,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000693,CLM000022473,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000694,CLM000022282,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000695,CLM000067504,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000696,CLM000022959,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000697,CLM000061439,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000698,CLM000060098,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000699,CLM000072508,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000700,CLM000058070,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000701,CLM000025855,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000702,CLM000008933,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000703,CLM000021255,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000704,CLM000009094,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000705,CLM000037821,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000706,CLM000031421,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000707,CLM000053011,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000708,CLM000022674,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000709,CLM000013535,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000710,CLM000003462,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000711,CLM000051671,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000712,CLM000012117,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000713,CLM000033012,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000714,CLM000069497,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000715,CLM000024728,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000716,CLM000007608,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000717,CLM000019841,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000718,CLM000058300,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000719,CLM000033480,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000720,CLM000044784,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000721,CLM000003564,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000722,CLM000027886,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000723,CLM000004330,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000724,CLM000062077,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000725,CLM000059256,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000726,CLM000010645,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000727,CLM000041343,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000728,CLM000019241,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000729,CLM000061216,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000730,CLM000008474,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000731,CLM000048316,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000732,CLM000047932,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000733,CLM000021015,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000734,CLM000004414,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000735,CLM000016297,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000736,CLM000040931,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000737,CLM000055731,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000738,CLM000042599,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000739,CLM000018139,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000740,CLM000044224,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000741,CLM000061202,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000742,CLM000017150,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000743,CLM000035005,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000744,CLM000008477,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000745,CLM000040896,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000746,CLM000011277,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000747,CLM000050280,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000748,CLM000061991,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000749,CLM000020431,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000750,CLM000035489,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000751,CLM000066324,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000752,CLM000014687,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000753,CLM000016711,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000754,CLM000042315,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000755,CLM000034556,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000756,CLM000002171,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000757,CLM000074102,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000758,CLM000045932,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000759,CLM000068930,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000760,CLM000022015,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000761,CLM000055691,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000762,CLM000074944,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000763,CLM000045392,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000764,CLM000008741,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000765,CLM000013025,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000766,CLM000045405,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000767,CLM000042797,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000768,CLM000051637,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000769,CLM000016961,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000770,CLM000021272,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000771,CLM000050591,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000772,CLM000016853,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000773,CLM000037172,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000774,CLM000000052,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000775,CLM000009720,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000776,CLM000032733,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000777,CLM000021553,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000778,CLM000071748,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000779,CLM000016630,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000780,CLM000030644,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000781,CLM000045079,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000782,CLM000010589,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000783,CLM000026083,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000784,CLM000067893,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000785,CLM000059329,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000786,CLM000000789,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000787,CLM000007359,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000788,CLM000064931,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000789,CLM000026204,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000790,CLM000069251,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000791,CLM000066407,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000792,CLM000011882,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000793,CLM000035532,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000794,CLM000002637,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000795,CLM000021014,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000796,CLM000050002,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000797,CLM000010237,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000798,CLM000062421,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000799,CLM000037509,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000800,CLM000043102,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000801,CLM000008171,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000802,CLM000017857,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000803,CLM000032631,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000804,CLM000040096,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000805,CLM000057130,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000806,CLM000058490,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000807,CLM000070684,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000808,CLM000052988,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000809,CLM000050219,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000810,CLM000062132,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000811,CLM000032240,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000812,CLM000002090,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000813,CLM000048618,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000814,CLM000030527,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000815,CLM000065679,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000816,CLM000064516,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000817,CLM000072658,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000818,CLM000064817,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000819,CLM000017312,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000820,CLM000031291,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000821,CLM000049701,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000822,CLM000030872,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000823,CLM000053290,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000824,CLM000030688,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000825,CLM000049405,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000826,CLM000026190,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000827,CLM000027851,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000828,CLM000002357,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000829,CLM000017862,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000830,CLM000018626,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000831,CLM000061961,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000832,CLM000012587,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000833,CLM000044219,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000834,CLM000045664,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000835,CLM000042123,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000836,CLM000070902,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000837,CLM000016658,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000838,CLM000046758,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000839,CLM000019133,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000840,CLM000074086,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000841,CLM000042136,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000842,CLM000053356,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000843,CLM000016910,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000844,CLM000002519,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000845,CLM000041613,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000846,CLM000034745,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000847,CLM000018158,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000848,CLM000008884,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000849,CLM000055699,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000850,CLM000064236,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000851,CLM000000238,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000852,CLM000060812,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000853,CLM000026927,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000854,CLM000063119,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000855,CLM000019865,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000856,CLM000016740,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000857,CLM000048518,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000858,CLM000048517,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000859,CLM000073702,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000860,CLM000034385,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000861,CLM000027841,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000862,CLM000046375,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000863,CLM000027395,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000864,CLM000020128,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000865,CLM000030025,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000866,CLM000048197,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000867,CLM000033954,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000868,CLM000026058,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000869,CLM000003261,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000870,CLM000070044,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000871,CLM000056594,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000872,CLM000059941,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000873,CLM000019965,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000874,CLM000016781,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000875,CLM000040622,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000876,CLM000022879,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000877,CLM000052661,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000878,CLM000022611,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000879,CLM000020436,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000880,CLM000020798,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000881,CLM000060966,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000882,CLM000017095,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000883,CLM000040635,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000884,CLM000064336,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000885,CLM000074509,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000886,CLM000043396,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000887,CLM000059685,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000888,CLM000002776,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000889,CLM000016040,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000890,CLM000022331,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000891,CLM000061894,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000892,CLM000059177,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000893,CLM000015987,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000894,CLM000017991,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000895,CLM000039594,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000896,CLM000057236,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000897,CLM000050356,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000898,CLM000061080,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000899,CLM000039297,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000900,CLM000047598,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000901,CLM000041781,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000902,CLM000073084,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000903,CLM000051005,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000904,CLM000049198,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000905,CLM000018571,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000906,CLM000008717,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000907,CLM000056410,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000908,CLM000003717,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000909,CLM000012979,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000910,CLM000015696,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000911,CLM000016800,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000912,CLM000022126,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000913,CLM000036267,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000914,CLM000016712,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000915,CLM000049108,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000916,CLM000060332,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000917,CLM000037121,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000918,CLM000028068,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000919,CLM000008491,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000920,CLM000037449,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000921,CLM000029810,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000922,CLM000065731,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000923,CLM000025833,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000924,CLM000005381,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000925,CLM000045063,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000926,CLM000066163,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000927,CLM000010686,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000928,CLM000062375,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000929,CLM000054508,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000930,CLM000021328,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000931,CLM000010975,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000932,CLM000047930,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000933,CLM000051140,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000934,CLM000009558,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000935,CLM000000077,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000936,CLM000057802,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000937,CLM000052592,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000938,CLM000028926,DQ005,duplicate_submission_signature,copied matching signature,True
+DEF00000939,CLM000064426,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000940,CLM000055262,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000941,CLM000006266,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000942,CLM000073172,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000943,CLM000012222,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000944,CLM000063170,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000945,CLM000064768,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000946,CLM000072884,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000947,CLM000061417,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000948,CLM000050008,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000949,CLM000016227,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000950,CLM000065295,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000951,CLM000061405,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000952,CLM000000761,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000953,CLM000046465,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000954,CLM000018492,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000955,CLM000071135,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000956,CLM000035668,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000957,CLM000015997,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000958,CLM000002842,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000959,CLM000050536,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000960,CLM000044119,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000961,CLM000003229,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000962,CLM000060461,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000963,CLM000067466,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000964,CLM000017895,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000965,CLM000013040,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000966,CLM000071107,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000967,CLM000021542,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000968,CLM000064722,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000969,CLM000015669,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000970,CLM000055346,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000971,CLM000042093,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000972,CLM000028417,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000973,CLM000016749,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000974,CLM000072486,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000975,CLM000001201,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000976,CLM000023055,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000977,CLM000033310,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000978,CLM000074482,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000979,CLM000067650,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000980,CLM000045462,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000981,CLM000023964,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000982,CLM000058415,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000983,CLM000065417,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000984,CLM000045206,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000985,CLM000006250,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000986,CLM000034632,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000987,CLM000041085,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000988,CLM000041905,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000989,CLM000052819,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000990,CLM000053349,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000991,CLM000059517,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000992,CLM000016960,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000993,CLM000064704,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000994,CLM000030753,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000995,CLM000034282,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000996,CLM000001893,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000997,CLM000039910,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000998,CLM000010674,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00000999,CLM000069718,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001000,CLM000049821,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001001,CLM000041961,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001002,CLM000000381,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001003,CLM000015212,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001004,CLM000072767,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001005,CLM000005127,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001006,CLM000038293,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001007,CLM000023350,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001008,CLM000042778,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001009,CLM000032440,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001010,CLM000015556,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001011,CLM000041551,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001012,CLM000015339,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001013,CLM000009418,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001014,CLM000023921,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001015,CLM000019750,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001016,CLM000024391,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001017,CLM000001229,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001018,CLM000028397,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001019,CLM000021893,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001020,CLM000051377,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001021,CLM000020399,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001022,CLM000058587,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001023,CLM000065069,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001024,CLM000026114,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001025,CLM000074705,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001026,CLM000022066,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001027,CLM000066184,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001028,CLM000053306,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001029,CLM000019572,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001030,CLM000068234,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001031,CLM000002133,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001032,CLM000045371,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001033,CLM000030651,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001034,CLM000059577,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001035,CLM000017919,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001036,CLM000072332,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001037,CLM000020818,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001038,CLM000070955,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001039,CLM000002518,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001040,CLM000065169,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001041,CLM000052644,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001042,CLM000064328,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001043,CLM000040685,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001044,CLM000055752,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001045,CLM000003756,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001046,CLM000058827,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001047,CLM000004278,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001048,CLM000031510,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001049,CLM000006494,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001050,CLM000037286,DQ006,invalid_claim_status,UNKNOWN,True
+DEF00001051,CLM000070054,DQ007,invalid_date_sequence,processed before service,True
+DEF00001052,CLM000058515,DQ007,invalid_date_sequence,processed before service,True
+DEF00001053,CLM000016975,DQ007,invalid_date_sequence,processed before service,True
+DEF00001054,CLM000001382,DQ007,invalid_date_sequence,processed before service,True
+DEF00001055,CLM000047695,DQ007,invalid_date_sequence,processed before service,True
+DEF00001056,CLM000065181,DQ007,invalid_date_sequence,processed before service,True
+DEF00001057,CLM000070428,DQ007,invalid_date_sequence,processed before service,True
+DEF00001058,CLM000051905,DQ007,invalid_date_sequence,processed before service,True
+DEF00001059,CLM000012962,DQ007,invalid_date_sequence,processed before service,True
+DEF00001060,CLM000064913,DQ007,invalid_date_sequence,processed before service,True
+DEF00001061,CLM000049882,DQ007,invalid_date_sequence,processed before service,True
+DEF00001062,CLM000024478,DQ007,invalid_date_sequence,processed before service,True
+DEF00001063,CLM000010244,DQ007,invalid_date_sequence,processed before service,True
+DEF00001064,CLM000063574,DQ007,invalid_date_sequence,processed before service,True
+DEF00001065,CLM000072757,DQ007,invalid_date_sequence,processed before service,True
+DEF00001066,CLM000022002,DQ007,invalid_date_sequence,processed before service,True
+DEF00001067,CLM000046060,DQ007,invalid_date_sequence,processed before service,True
+DEF00001068,CLM000023457,DQ007,invalid_date_sequence,processed before service,True
+DEF00001069,CLM000050261,DQ007,invalid_date_sequence,processed before service,True
+DEF00001070,CLM000066993,DQ007,invalid_date_sequence,processed before service,True
+DEF00001071,CLM000065801,DQ007,invalid_date_sequence,processed before service,True
+DEF00001072,CLM000014812,DQ007,invalid_date_sequence,processed before service,True
+DEF00001073,CLM000010301,DQ007,invalid_date_sequence,processed before service,True
+DEF00001074,CLM000014261,DQ007,invalid_date_sequence,processed before service,True
+DEF00001075,CLM000017909,DQ007,invalid_date_sequence,processed before service,True
+DEF00001076,CLM000023762,DQ007,invalid_date_sequence,processed before service,True
+DEF00001077,CLM000005115,DQ007,invalid_date_sequence,processed before service,True
+DEF00001078,CLM000032457,DQ007,invalid_date_sequence,processed before service,True
+DEF00001079,CLM000044149,DQ007,invalid_date_sequence,processed before service,True
+DEF00001080,CLM000019151,DQ007,invalid_date_sequence,processed before service,True
+DEF00001081,CLM000073219,DQ007,invalid_date_sequence,processed before service,True
+DEF00001082,CLM000052395,DQ007,invalid_date_sequence,processed before service,True
+DEF00001083,CLM000062009,DQ007,invalid_date_sequence,processed before service,True
+DEF00001084,CLM000009319,DQ007,invalid_date_sequence,processed before service,True
+DEF00001085,CLM000020006,DQ007,invalid_date_sequence,processed before service,True
+DEF00001086,CLM000063614,DQ007,invalid_date_sequence,processed before service,True
+DEF00001087,CLM000046015,DQ007,invalid_date_sequence,processed before service,True
+DEF00001088,CLM000013342,DQ007,invalid_date_sequence,processed before service,True
+DEF00001089,CLM000040588,DQ007,invalid_date_sequence,processed before service,True
+DEF00001090,CLM000068096,DQ007,invalid_date_sequence,processed before service,True
+DEF00001091,CLM000061272,DQ007,invalid_date_sequence,processed before service,True
+DEF00001092,CLM000037635,DQ007,invalid_date_sequence,processed before service,True
+DEF00001093,CLM000030399,DQ007,invalid_date_sequence,processed before service,True
+DEF00001094,CLM000050165,DQ007,invalid_date_sequence,processed before service,True
+DEF00001095,CLM000071219,DQ007,invalid_date_sequence,processed before service,True
+DEF00001096,CLM000062808,DQ007,invalid_date_sequence,processed before service,True
+DEF00001097,CLM000001751,DQ007,invalid_date_sequence,processed before service,True
+DEF00001098,CLM000042717,DQ007,invalid_date_sequence,processed before service,True
+DEF00001099,CLM000071126,DQ007,invalid_date_sequence,processed before service,True
+DEF00001100,CLM000031634,DQ007,invalid_date_sequence,processed before service,True
+DEF00001101,CLM000039606,DQ007,invalid_date_sequence,processed before service,True
+DEF00001102,CLM000005978,DQ007,invalid_date_sequence,processed before service,True
+DEF00001103,CLM000011283,DQ007,invalid_date_sequence,processed before service,True
+DEF00001104,CLM000026838,DQ007,invalid_date_sequence,processed before service,True
+DEF00001105,CLM000067422,DQ007,invalid_date_sequence,processed before service,True
+DEF00001106,CLM000028459,DQ007,invalid_date_sequence,processed before service,True
+DEF00001107,CLM000053606,DQ007,invalid_date_sequence,processed before service,True
+DEF00001108,CLM000037972,DQ007,invalid_date_sequence,processed before service,True
+DEF00001109,CLM000048714,DQ007,invalid_date_sequence,processed before service,True
+DEF00001110,CLM000008805,DQ007,invalid_date_sequence,processed before service,True
+DEF00001111,CLM000003972,DQ007,invalid_date_sequence,processed before service,True
+DEF00001112,CLM000040686,DQ007,invalid_date_sequence,processed before service,True
+DEF00001113,CLM000029798,DQ007,invalid_date_sequence,processed before service,True
+DEF00001114,CLM000006790,DQ007,invalid_date_sequence,processed before service,True
+DEF00001115,CLM000055514,DQ007,invalid_date_sequence,processed before service,True
+DEF00001116,CLM000015566,DQ007,invalid_date_sequence,processed before service,True
+DEF00001117,CLM000053973,DQ007,invalid_date_sequence,processed before service,True
+DEF00001118,CLM000009368,DQ007,invalid_date_sequence,processed before service,True
+DEF00001119,CLM000023543,DQ007,invalid_date_sequence,processed before service,True
+DEF00001120,CLM000052186,DQ007,invalid_date_sequence,processed before service,True
+DEF00001121,CLM000063639,DQ007,invalid_date_sequence,processed before service,True
+DEF00001122,CLM000061381,DQ007,invalid_date_sequence,processed before service,True
+DEF00001123,CLM000058670,DQ007,invalid_date_sequence,processed before service,True
+DEF00001124,CLM000062471,DQ007,invalid_date_sequence,processed before service,True
+DEF00001125,CLM000059503,DQ007,invalid_date_sequence,processed before service,True
+DEF00001126,CLM000013349,DQ007,invalid_date_sequence,processed before service,True
+DEF00001127,CLM000043240,DQ007,invalid_date_sequence,processed before service,True
+DEF00001128,CLM000060448,DQ007,invalid_date_sequence,processed before service,True
+DEF00001129,CLM000001203,DQ007,invalid_date_sequence,processed before service,True
+DEF00001130,CLM000046307,DQ007,invalid_date_sequence,processed before service,True
+DEF00001131,CLM000068539,DQ007,invalid_date_sequence,processed before service,True
+DEF00001132,CLM000047900,DQ007,invalid_date_sequence,processed before service,True
+DEF00001133,CLM000042928,DQ007,invalid_date_sequence,processed before service,True
+DEF00001134,CLM000061888,DQ007,invalid_date_sequence,processed before service,True
+DEF00001135,CLM000027961,DQ007,invalid_date_sequence,processed before service,True
+DEF00001136,CLM000010005,DQ007,invalid_date_sequence,processed before service,True
+DEF00001137,CLM000069179,DQ007,invalid_date_sequence,processed before service,True
+DEF00001138,CLM000046796,DQ007,invalid_date_sequence,processed before service,True
+DEF00001139,CLM000070763,DQ007,invalid_date_sequence,processed before service,True
+DEF00001140,CLM000019844,DQ007,invalid_date_sequence,processed before service,True
+DEF00001141,CLM000000624,DQ007,invalid_date_sequence,processed before service,True
+DEF00001142,CLM000028392,DQ007,invalid_date_sequence,processed before service,True
+DEF00001143,CLM000041902,DQ007,invalid_date_sequence,processed before service,True
+DEF00001144,CLM000008026,DQ007,invalid_date_sequence,processed before service,True
+DEF00001145,CLM000018931,DQ007,invalid_date_sequence,processed before service,True
+DEF00001146,CLM000050315,DQ007,invalid_date_sequence,processed before service,True
+DEF00001147,CLM000063323,DQ007,invalid_date_sequence,processed before service,True
+DEF00001148,CLM000009769,DQ007,invalid_date_sequence,processed before service,True
+DEF00001149,CLM000049265,DQ007,invalid_date_sequence,processed before service,True
+DEF00001150,CLM000027419,DQ007,invalid_date_sequence,processed before service,True
+DEF00001151,CLM000071529,DQ007,invalid_date_sequence,processed before service,True
+DEF00001152,CLM000074016,DQ007,invalid_date_sequence,processed before service,True
+DEF00001153,CLM000067238,DQ007,invalid_date_sequence,processed before service,True
+DEF00001154,CLM000004131,DQ007,invalid_date_sequence,processed before service,True
+DEF00001155,CLM000060075,DQ007,invalid_date_sequence,processed before service,True
+DEF00001156,CLM000064482,DQ007,invalid_date_sequence,processed before service,True
+DEF00001157,CLM000006301,DQ007,invalid_date_sequence,processed before service,True
+DEF00001158,CLM000029743,DQ007,invalid_date_sequence,processed before service,True
+DEF00001159,CLM000010298,DQ007,invalid_date_sequence,processed before service,True
+DEF00001160,CLM000034447,DQ007,invalid_date_sequence,processed before service,True
+DEF00001161,CLM000033469,DQ007,invalid_date_sequence,processed before service,True
+DEF00001162,CLM000021205,DQ007,invalid_date_sequence,processed before service,True
+DEF00001163,CLM000002126,DQ007,invalid_date_sequence,processed before service,True
+DEF00001164,CLM000007478,DQ007,invalid_date_sequence,processed before service,True
+DEF00001165,CLM000025000,DQ007,invalid_date_sequence,processed before service,True
+DEF00001166,CLM000039400,DQ007,invalid_date_sequence,processed before service,True
+DEF00001167,CLM000005091,DQ007,invalid_date_sequence,processed before service,True
+DEF00001168,CLM000013243,DQ007,invalid_date_sequence,processed before service,True
+DEF00001169,CLM000040854,DQ007,invalid_date_sequence,processed before service,True
+DEF00001170,CLM000062590,DQ007,invalid_date_sequence,processed before service,True
+DEF00001171,CLM000006414,DQ007,invalid_date_sequence,processed before service,True
+DEF00001172,CLM000006305,DQ007,invalid_date_sequence,processed before service,True
+DEF00001173,CLM000048235,DQ007,invalid_date_sequence,processed before service,True
+DEF00001174,CLM000046173,DQ007,invalid_date_sequence,processed before service,True
+DEF00001175,CLM000013546,DQ007,invalid_date_sequence,processed before service,True
+DEF00001176,CLM000053351,DQ007,invalid_date_sequence,processed before service,True
+DEF00001177,CLM000069372,DQ007,invalid_date_sequence,processed before service,True
+DEF00001178,CLM000041884,DQ007,invalid_date_sequence,processed before service,True
+DEF00001179,CLM000007105,DQ007,invalid_date_sequence,processed before service,True
+DEF00001180,CLM000037024,DQ007,invalid_date_sequence,processed before service,True
+DEF00001181,CLM000021817,DQ007,invalid_date_sequence,processed before service,True
+DEF00001182,CLM000046983,DQ007,invalid_date_sequence,processed before service,True
+DEF00001183,CLM000004782,DQ007,invalid_date_sequence,processed before service,True
+DEF00001184,CLM000010949,DQ007,invalid_date_sequence,processed before service,True
+DEF00001185,CLM000038616,DQ007,invalid_date_sequence,processed before service,True
+DEF00001186,CLM000016010,DQ007,invalid_date_sequence,processed before service,True
+DEF00001187,CLM000043245,DQ007,invalid_date_sequence,processed before service,True
+DEF00001188,CLM000031133,DQ007,invalid_date_sequence,processed before service,True
+DEF00001189,CLM000039011,DQ007,invalid_date_sequence,processed before service,True
+DEF00001190,CLM000066672,DQ007,invalid_date_sequence,processed before service,True
+DEF00001191,CLM000063689,DQ007,invalid_date_sequence,processed before service,True
+DEF00001192,CLM000065492,DQ007,invalid_date_sequence,processed before service,True
+DEF00001193,CLM000060625,DQ007,invalid_date_sequence,processed before service,True
+DEF00001194,CLM000036761,DQ007,invalid_date_sequence,processed before service,True
+DEF00001195,CLM000020261,DQ007,invalid_date_sequence,processed before service,True
+DEF00001196,CLM000023040,DQ007,invalid_date_sequence,processed before service,True
+DEF00001197,CLM000050845,DQ007,invalid_date_sequence,processed before service,True
+DEF00001198,CLM000013462,DQ007,invalid_date_sequence,processed before service,True
+DEF00001199,CLM000022375,DQ007,invalid_date_sequence,processed before service,True
+DEF00001200,CLM000059700,DQ007,invalid_date_sequence,processed before service,True
+DEF00001201,CLM000022893,DQ007,invalid_date_sequence,processed before service,True
+DEF00001202,CLM000057753,DQ007,invalid_date_sequence,processed before service,True
+DEF00001203,CLM000071615,DQ007,invalid_date_sequence,processed before service,True
+DEF00001204,CLM000061503,DQ007,invalid_date_sequence,processed before service,True
+DEF00001205,CLM000055074,DQ007,invalid_date_sequence,processed before service,True
+DEF00001206,CLM000074988,DQ007,invalid_date_sequence,processed before service,True
+DEF00001207,CLM000052053,DQ007,invalid_date_sequence,processed before service,True
+DEF00001208,CLM000054848,DQ007,invalid_date_sequence,processed before service,True
+DEF00001209,CLM000053876,DQ007,invalid_date_sequence,processed before service,True
+DEF00001210,CLM000066292,DQ007,invalid_date_sequence,processed before service,True
+DEF00001211,CLM000048610,DQ007,invalid_date_sequence,processed before service,True
+DEF00001212,CLM000054818,DQ007,invalid_date_sequence,processed before service,True
+DEF00001213,CLM000036909,DQ007,invalid_date_sequence,processed before service,True
+DEF00001214,CLM000048315,DQ007,invalid_date_sequence,processed before service,True
+DEF00001215,CLM000035830,DQ007,invalid_date_sequence,processed before service,True
+DEF00001216,CLM000059989,DQ007,invalid_date_sequence,processed before service,True
+DEF00001217,CLM000028382,DQ007,invalid_date_sequence,processed before service,True
+DEF00001218,CLM000021222,DQ007,invalid_date_sequence,processed before service,True
+DEF00001219,CLM000045493,DQ007,invalid_date_sequence,processed before service,True
+DEF00001220,CLM000004747,DQ007,invalid_date_sequence,processed before service,True
+DEF00001221,CLM000016064,DQ007,invalid_date_sequence,processed before service,True
+DEF00001222,CLM000068348,DQ007,invalid_date_sequence,processed before service,True
+DEF00001223,CLM000034864,DQ007,invalid_date_sequence,processed before service,True
+DEF00001224,CLM000000825,DQ007,invalid_date_sequence,processed before service,True
+DEF00001225,CLM000063225,DQ007,invalid_date_sequence,processed before service,True
+DEF00001226,CLM000046353,DQ007,invalid_date_sequence,processed before service,True
+DEF00001227,CLM000057367,DQ007,invalid_date_sequence,processed before service,True
+DEF00001228,CLM000064023,DQ007,invalid_date_sequence,processed before service,True
+DEF00001229,CLM000061763,DQ007,invalid_date_sequence,processed before service,True
+DEF00001230,CLM000040577,DQ007,invalid_date_sequence,processed before service,True
+DEF00001231,CLM000047329,DQ007,invalid_date_sequence,processed before service,True
+DEF00001232,CLM000009140,DQ007,invalid_date_sequence,processed before service,True
+DEF00001233,CLM000055942,DQ007,invalid_date_sequence,processed before service,True
+DEF00001234,CLM000023261,DQ007,invalid_date_sequence,processed before service,True
+DEF00001235,CLM000022258,DQ007,invalid_date_sequence,processed before service,True
+DEF00001236,CLM000045535,DQ007,invalid_date_sequence,processed before service,True
+DEF00001237,CLM000013742,DQ007,invalid_date_sequence,processed before service,True
+DEF00001238,CLM000066733,DQ007,invalid_date_sequence,processed before service,True
+DEF00001239,CLM000007472,DQ007,invalid_date_sequence,processed before service,True
+DEF00001240,CLM000020129,DQ007,invalid_date_sequence,processed before service,True
+DEF00001241,CLM000064024,DQ007,invalid_date_sequence,processed before service,True
+DEF00001242,CLM000063856,DQ007,invalid_date_sequence,processed before service,True
+DEF00001243,CLM000069304,DQ007,invalid_date_sequence,processed before service,True
+DEF00001244,CLM000001724,DQ007,invalid_date_sequence,processed before service,True
+DEF00001245,CLM000040923,DQ007,invalid_date_sequence,processed before service,True
+DEF00001246,CLM000051321,DQ007,invalid_date_sequence,processed before service,True
+DEF00001247,CLM000065721,DQ007,invalid_date_sequence,processed before service,True
+DEF00001248,CLM000041586,DQ007,invalid_date_sequence,processed before service,True
+DEF00001249,CLM000025252,DQ007,invalid_date_sequence,processed before service,True
+DEF00001250,CLM000023464,DQ007,invalid_date_sequence,processed before service,True
+DEF00001251,CLM000016538,DQ007,invalid_date_sequence,processed before service,True
+DEF00001252,CLM000052848,DQ007,invalid_date_sequence,processed before service,True
+DEF00001253,CLM000052982,DQ007,invalid_date_sequence,processed before service,True
+DEF00001254,CLM000016404,DQ007,invalid_date_sequence,processed before service,True
+DEF00001255,CLM000046318,DQ007,invalid_date_sequence,processed before service,True
+DEF00001256,CLM000056404,DQ007,invalid_date_sequence,processed before service,True
+DEF00001257,CLM000034922,DQ007,invalid_date_sequence,processed before service,True
+DEF00001258,CLM000067677,DQ007,invalid_date_sequence,processed before service,True
+DEF00001259,CLM000030433,DQ007,invalid_date_sequence,processed before service,True
+DEF00001260,CLM000055234,DQ007,invalid_date_sequence,processed before service,True
+DEF00001261,CLM000063814,DQ007,invalid_date_sequence,processed before service,True
+DEF00001262,CLM000007565,DQ007,invalid_date_sequence,processed before service,True
+DEF00001263,CLM000021764,DQ007,invalid_date_sequence,processed before service,True
+DEF00001264,CLM000039213,DQ007,invalid_date_sequence,processed before service,True
+DEF00001265,CLM000002379,DQ007,invalid_date_sequence,processed before service,True
+DEF00001266,CLM000018709,DQ007,invalid_date_sequence,processed before service,True
+DEF00001267,CLM000060146,DQ007,invalid_date_sequence,processed before service,True
+DEF00001268,CLM000020303,DQ007,invalid_date_sequence,processed before service,True
+DEF00001269,CLM000000471,DQ007,invalid_date_sequence,processed before service,True
+DEF00001270,CLM000054115,DQ007,invalid_date_sequence,processed before service,True
+DEF00001271,CLM000015909,DQ007,invalid_date_sequence,processed before service,True
+DEF00001272,CLM000045918,DQ007,invalid_date_sequence,processed before service,True
+DEF00001273,CLM000003126,DQ007,invalid_date_sequence,processed before service,True
+DEF00001274,CLM000050149,DQ007,invalid_date_sequence,processed before service,True
+DEF00001275,CLM000007881,DQ007,invalid_date_sequence,processed before service,True
+DEF00001276,CLM000033361,DQ008,negative_paid_amount,negative,True
+DEF00001277,CLM000037285,DQ008,negative_paid_amount,negative,True
+DEF00001278,CLM000024844,DQ008,negative_paid_amount,negative,True
+DEF00001279,CLM000049757,DQ008,negative_paid_amount,negative,True
+DEF00001280,CLM000068651,DQ008,negative_paid_amount,negative,True
+DEF00001281,CLM000059574,DQ008,negative_paid_amount,negative,True
+DEF00001282,CLM000072360,DQ008,negative_paid_amount,negative,True
+DEF00001283,CLM000055261,DQ008,negative_paid_amount,negative,True
+DEF00001284,CLM000019155,DQ008,negative_paid_amount,negative,True
+DEF00001285,CLM000028045,DQ008,negative_paid_amount,negative,True
+DEF00001286,CLM000052302,DQ008,negative_paid_amount,negative,True
+DEF00001287,CLM000050673,DQ008,negative_paid_amount,negative,True
+DEF00001288,CLM000028642,DQ008,negative_paid_amount,negative,True
+DEF00001289,CLM000038918,DQ008,negative_paid_amount,negative,True
+DEF00001290,CLM000004220,DQ008,negative_paid_amount,negative,True
+DEF00001291,CLM000058533,DQ008,negative_paid_amount,negative,True
+DEF00001292,CLM000009780,DQ008,negative_paid_amount,negative,True
+DEF00001293,CLM000035754,DQ008,negative_paid_amount,negative,True
+DEF00001294,CLM000045751,DQ008,negative_paid_amount,negative,True
+DEF00001295,CLM000033178,DQ008,negative_paid_amount,negative,True
+DEF00001296,CLM000064097,DQ008,negative_paid_amount,negative,True
+DEF00001297,CLM000000558,DQ008,negative_paid_amount,negative,True
+DEF00001298,CLM000025388,DQ008,negative_paid_amount,negative,True
+DEF00001299,CLM000059480,DQ008,negative_paid_amount,negative,True
+DEF00001300,CLM000028571,DQ008,negative_paid_amount,negative,True
+DEF00001301,CLM000052063,DQ008,negative_paid_amount,negative,True
+DEF00001302,CLM000064550,DQ008,negative_paid_amount,negative,True
+DEF00001303,CLM000034005,DQ008,negative_paid_amount,negative,True
+DEF00001304,CLM000041251,DQ008,negative_paid_amount,negative,True
+DEF00001305,CLM000037700,DQ008,negative_paid_amount,negative,True
+DEF00001306,CLM000063200,DQ008,negative_paid_amount,negative,True
+DEF00001307,CLM000037765,DQ008,negative_paid_amount,negative,True
+DEF00001308,CLM000050272,DQ008,negative_paid_amount,negative,True
+DEF00001309,CLM000038555,DQ008,negative_paid_amount,negative,True
+DEF00001310,CLM000073558,DQ008,negative_paid_amount,negative,True
+DEF00001311,CLM000058598,DQ008,negative_paid_amount,negative,True
+DEF00001312,CLM000029073,DQ008,negative_paid_amount,negative,True
+DEF00001313,CLM000054030,DQ008,negative_paid_amount,negative,True
+DEF00001314,CLM000030242,DQ008,negative_paid_amount,negative,True
+DEF00001315,CLM000072547,DQ008,negative_paid_amount,negative,True
+DEF00001316,CLM000014115,DQ008,negative_paid_amount,negative,True
+DEF00001317,CLM000061068,DQ008,negative_paid_amount,negative,True
+DEF00001318,CLM000006328,DQ008,negative_paid_amount,negative,True
+DEF00001319,CLM000036057,DQ008,negative_paid_amount,negative,True
+DEF00001320,CLM000039764,DQ008,negative_paid_amount,negative,True
+DEF00001321,CLM000018983,DQ008,negative_paid_amount,negative,True
+DEF00001322,CLM000005056,DQ008,negative_paid_amount,negative,True
+DEF00001323,CLM000031393,DQ008,negative_paid_amount,negative,True
+DEF00001324,CLM000035420,DQ008,negative_paid_amount,negative,True
+DEF00001325,CLM000052845,DQ008,negative_paid_amount,negative,True
+DEF00001326,CLM000069647,DQ008,negative_paid_amount,negative,True
+DEF00001327,CLM000025899,DQ008,negative_paid_amount,negative,True
+DEF00001328,CLM000007760,DQ008,negative_paid_amount,negative,True
+DEF00001329,CLM000040245,DQ008,negative_paid_amount,negative,True
+DEF00001330,CLM000029353,DQ008,negative_paid_amount,negative,True
+DEF00001331,CLM000018861,DQ008,negative_paid_amount,negative,True
+DEF00001332,CLM000052629,DQ008,negative_paid_amount,negative,True
+DEF00001333,CLM000039286,DQ008,negative_paid_amount,negative,True
+DEF00001334,CLM000057022,DQ008,negative_paid_amount,negative,True
+DEF00001335,CLM000012103,DQ008,negative_paid_amount,negative,True
+DEF00001336,CLM000035629,DQ008,negative_paid_amount,negative,True
+DEF00001337,CLM000016287,DQ008,negative_paid_amount,negative,True
+DEF00001338,CLM000030606,DQ008,negative_paid_amount,negative,True
+DEF00001339,CLM000051604,DQ008,negative_paid_amount,negative,True
+DEF00001340,CLM000067683,DQ008,negative_paid_amount,negative,True
+DEF00001341,CLM000055481,DQ008,negative_paid_amount,negative,True
+DEF00001342,CLM000020241,DQ008,negative_paid_amount,negative,True
+DEF00001343,CLM000065218,DQ008,negative_paid_amount,negative,True
+DEF00001344,CLM000058595,DQ008,negative_paid_amount,negative,True
+DEF00001345,CLM000011856,DQ008,negative_paid_amount,negative,True
+DEF00001346,CLM000025798,DQ008,negative_paid_amount,negative,True
+DEF00001347,CLM000064001,DQ008,negative_paid_amount,negative,True
+DEF00001348,CLM000010809,DQ008,negative_paid_amount,negative,True
+DEF00001349,CLM000018846,DQ008,negative_paid_amount,negative,True
+DEF00001350,CLM000046663,DQ008,negative_paid_amount,negative,True
+DEF00001351,CLM000026899,DQ008,negative_paid_amount,negative,True
+DEF00001352,CLM000032818,DQ008,negative_paid_amount,negative,True
+DEF00001353,CLM000007420,DQ008,negative_paid_amount,negative,True
+DEF00001354,CLM000035102,DQ008,negative_paid_amount,negative,True
+DEF00001355,CLM000069706,DQ008,negative_paid_amount,negative,True
+DEF00001356,CLM000061754,DQ008,negative_paid_amount,negative,True
+DEF00001357,CLM000032954,DQ008,negative_paid_amount,negative,True
+DEF00001358,CLM000016466,DQ008,negative_paid_amount,negative,True
+DEF00001359,CLM000027676,DQ008,negative_paid_amount,negative,True
+DEF00001360,CLM000030315,DQ008,negative_paid_amount,negative,True
+DEF00001361,CLM000067130,DQ008,negative_paid_amount,negative,True
+DEF00001362,CLM000041656,DQ008,negative_paid_amount,negative,True
+DEF00001363,CLM000046516,DQ008,negative_paid_amount,negative,True
+DEF00001364,CLM000034858,DQ008,negative_paid_amount,negative,True
+DEF00001365,CLM000051742,DQ008,negative_paid_amount,negative,True
+DEF00001366,CLM000044906,DQ008,negative_paid_amount,negative,True
+DEF00001367,CLM000057312,DQ008,negative_paid_amount,negative,True
+DEF00001368,CLM000022359,DQ008,negative_paid_amount,negative,True
+DEF00001369,CLM000010897,DQ008,negative_paid_amount,negative,True
+DEF00001370,CLM000001664,DQ008,negative_paid_amount,negative,True
+DEF00001371,CLM000004647,DQ008,negative_paid_amount,negative,True
+DEF00001372,CLM000010950,DQ008,negative_paid_amount,negative,True
+DEF00001373,CLM000043745,DQ008,negative_paid_amount,negative,True
+DEF00001374,CLM000067540,DQ008,negative_paid_amount,negative,True
+DEF00001375,CLM000027880,DQ008,negative_paid_amount,negative,True
+DEF00001376,CLM000020049,DQ008,negative_paid_amount,negative,True
+DEF00001377,CLM000005386,DQ008,negative_paid_amount,negative,True
+DEF00001378,CLM000021866,DQ008,negative_paid_amount,negative,True
+DEF00001379,CLM000010525,DQ008,negative_paid_amount,negative,True
+DEF00001380,CLM000067012,DQ008,negative_paid_amount,negative,True
+DEF00001381,CLM000065436,DQ008,negative_paid_amount,negative,True
+DEF00001382,CLM000047319,DQ008,negative_paid_amount,negative,True
+DEF00001383,CLM000042690,DQ008,negative_paid_amount,negative,True
+DEF00001384,CLM000013487,DQ008,negative_paid_amount,negative,True
+DEF00001385,CLM000021842,DQ008,negative_paid_amount,negative,True
+DEF00001386,CLM000046933,DQ008,negative_paid_amount,negative,True
+DEF00001387,CLM000061034,DQ008,negative_paid_amount,negative,True
+DEF00001388,CLM000023411,DQ008,negative_paid_amount,negative,True
+DEF00001389,CLM000010643,DQ008,negative_paid_amount,negative,True
+DEF00001390,CLM000034099,DQ008,negative_paid_amount,negative,True
+DEF00001391,CLM000040377,DQ008,negative_paid_amount,negative,True
+DEF00001392,CLM000066920,DQ008,negative_paid_amount,negative,True
+DEF00001393,CLM000041856,DQ008,negative_paid_amount,negative,True
+DEF00001394,CLM000064158,DQ008,negative_paid_amount,negative,True
+DEF00001395,CLM000002129,DQ008,negative_paid_amount,negative,True
+DEF00001396,CLM000007632,DQ008,negative_paid_amount,negative,True
+DEF00001397,CLM000010787,DQ008,negative_paid_amount,negative,True
+DEF00001398,CLM000053852,DQ008,negative_paid_amount,negative,True
+DEF00001399,CLM000065757,DQ008,negative_paid_amount,negative,True
+DEF00001400,CLM000073221,DQ008,negative_paid_amount,negative,True
+DEF00001401,CLM000030355,DQ008,negative_paid_amount,negative,True
+DEF00001402,CLM000062651,DQ008,negative_paid_amount,negative,True
+DEF00001403,CLM000017936,DQ008,negative_paid_amount,negative,True
+DEF00001404,CLM000050705,DQ008,negative_paid_amount,negative,True
+DEF00001405,CLM000065446,DQ008,negative_paid_amount,negative,True
+DEF00001406,CLM000032025,DQ008,negative_paid_amount,negative,True
+DEF00001407,CLM000073150,DQ008,negative_paid_amount,negative,True
+DEF00001408,CLM000069569,DQ008,negative_paid_amount,negative,True
+DEF00001409,CLM000004195,DQ008,negative_paid_amount,negative,True
+DEF00001410,CLM000069702,DQ008,negative_paid_amount,negative,True
+DEF00001411,CLM000026240,DQ008,negative_paid_amount,negative,True
+DEF00001412,CLM000062785,DQ008,negative_paid_amount,negative,True
+DEF00001413,CLM000068497,DQ008,negative_paid_amount,negative,True
+DEF00001414,CLM000069495,DQ008,negative_paid_amount,negative,True
+DEF00001415,CLM000060506,DQ008,negative_paid_amount,negative,True
+DEF00001416,CLM000019148,DQ008,negative_paid_amount,negative,True
+DEF00001417,CLM000005861,DQ008,negative_paid_amount,negative,True
+DEF00001418,CLM000014210,DQ008,negative_paid_amount,negative,True
+DEF00001419,CLM000004464,DQ008,negative_paid_amount,negative,True
+DEF00001420,CLM000017367,DQ008,negative_paid_amount,negative,True
+DEF00001421,CLM000053752,DQ008,negative_paid_amount,negative,True
+DEF00001422,CLM000047508,DQ008,negative_paid_amount,negative,True
+DEF00001423,CLM000045162,DQ008,negative_paid_amount,negative,True
+DEF00001424,CLM000042538,DQ008,negative_paid_amount,negative,True
+DEF00001425,CLM000042062,DQ008,negative_paid_amount,negative,True
+DEF00001426,CLM000009917,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001427,CLM000072266,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001428,CLM000062026,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001429,CLM000025300,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001430,CLM000035845,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001431,CLM000059497,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001432,CLM000004826,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001433,CLM000032373,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001434,CLM000011460,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001435,CLM000021903,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001436,CLM000042007,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001437,CLM000068541,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001438,CLM000067028,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001439,CLM000031092,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001440,CLM000016819,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001441,CLM000048682,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001442,CLM000012240,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001443,CLM000000866,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001444,CLM000048575,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001445,CLM000003650,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001446,CLM000038847,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001447,CLM000042211,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001448,CLM000044931,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001449,CLM000062570,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001450,CLM000056273,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001451,CLM000039894,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001452,CLM000068905,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001453,CLM000003699,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001454,CLM000060906,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001455,CLM000038433,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001456,CLM000013783,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001457,CLM000021398,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001458,CLM000027050,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001459,CLM000007898,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001460,CLM000007713,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001461,CLM000066858,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001462,CLM000021418,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001463,CLM000000972,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001464,CLM000067547,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001465,CLM000021178,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001466,CLM000021955,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001467,CLM000061205,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001468,CLM000033571,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001469,CLM000006706,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001470,CLM000048002,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001471,CLM000035024,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001472,CLM000024480,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001473,CLM000013059,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001474,CLM000048683,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001475,CLM000068229,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001476,CLM000008730,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001477,CLM000066135,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001478,CLM000007653,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001479,CLM000022275,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001480,CLM000051919,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001481,CLM000046240,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001482,CLM000055141,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001483,CLM000013723,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001484,CLM000026457,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001485,CLM000005289,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001486,CLM000055062,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001487,CLM000061746,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001488,CLM000066685,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001489,CLM000040306,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001490,CLM000059594,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001491,CLM000014829,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001492,CLM000059916,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001493,CLM000060052,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001494,CLM000029503,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001495,CLM000021414,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001496,CLM000046752,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001497,CLM000029719,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001498,CLM000043270,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001499,CLM000015597,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001500,CLM000021022,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001501,CLM000030327,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001502,CLM000065009,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001503,CLM000037167,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001504,CLM000046125,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001505,CLM000030555,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001506,CLM000071370,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001507,CLM000025438,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001508,CLM000045049,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001509,CLM000006680,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001510,CLM000053513,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001511,CLM000014109,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001512,CLM000040254,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001513,CLM000063325,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001514,CLM000012925,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001515,CLM000003501,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001516,CLM000059173,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001517,CLM000044973,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001518,CLM000028367,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001519,CLM000021593,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001520,CLM000071550,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001521,CLM000004883,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001522,CLM000017814,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001523,CLM000007267,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001524,CLM000041269,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001525,CLM000046033,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001526,CLM000046795,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001527,CLM000064235,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001528,CLM000004147,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001529,CLM000059882,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001530,CLM000007998,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001531,CLM000024418,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001532,CLM000068246,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001533,CLM000074901,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001534,CLM000066161,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001535,CLM000055462,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001536,CLM000010112,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001537,CLM000052390,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001538,CLM000059041,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001539,CLM000039540,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001540,CLM000074655,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001541,CLM000057804,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001542,CLM000050371,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001543,CLM000020202,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001544,CLM000027843,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001545,CLM000049610,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001546,CLM000050607,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001547,CLM000009553,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001548,CLM000051936,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001549,CLM000029434,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001550,CLM000048114,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001551,CLM000045593,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001552,CLM000035301,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001553,CLM000011494,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001554,CLM000012057,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001555,CLM000005654,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001556,CLM000049910,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001557,CLM000066687,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001558,CLM000043628,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001559,CLM000050414,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001560,CLM000028704,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001561,CLM000037954,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001562,CLM000039346,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001563,CLM000031129,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001564,CLM000070997,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001565,CLM000012161,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001566,CLM000022920,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001567,CLM000031975,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001568,CLM000045829,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001569,CLM000015462,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001570,CLM000057929,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001571,CLM000030199,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001572,CLM000039614,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001573,CLM000057255,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001574,CLM000073635,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001575,CLM000023404,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001576,CLM000015383,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001577,CLM000011168,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001578,CLM000060464,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001579,CLM000022533,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001580,CLM000019539,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001581,CLM000070485,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001582,CLM000023868,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001583,CLM000061474,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001584,CLM000023034,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001585,CLM000033745,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001586,CLM000064559,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001587,CLM000040612,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001588,CLM000047392,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001589,CLM000055156,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001590,CLM000059244,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001591,CLM000011620,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001592,CLM000009854,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001593,CLM000010056,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001594,CLM000036301,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001595,CLM000068562,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001596,CLM000027812,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001597,CLM000044880,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001598,CLM000064390,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001599,CLM000032861,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001600,CLM000024826,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001601,CLM000003931,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001602,CLM000045408,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001603,CLM000038803,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001604,CLM000025900,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001605,CLM000064354,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001606,CLM000030270,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001607,CLM000032102,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001608,CLM000044115,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001609,CLM000023345,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001610,CLM000012735,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001611,CLM000020525,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001612,CLM000005798,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001613,CLM000005511,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001614,CLM000005416,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001615,CLM000027492,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001616,CLM000046529,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001617,CLM000025152,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001618,CLM000030972,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001619,CLM000036763,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001620,CLM000032467,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001621,CLM000008266,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001622,CLM000012352,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001623,CLM000067355,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001624,CLM000005031,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001625,CLM000057096,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001626,CLM000009516,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001627,CLM000074230,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001628,CLM000006434,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001629,CLM000042436,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001630,CLM000049362,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001631,CLM000029893,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001632,CLM000002530,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001633,CLM000007899,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001634,CLM000068478,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001635,CLM000037792,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001636,CLM000045739,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001637,CLM000043367,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001638,CLM000070737,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001639,CLM000007389,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001640,CLM000037471,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001641,CLM000036617,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001642,CLM000001015,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001643,CLM000052882,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001644,CLM000005617,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001645,CLM000034887,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001646,CLM000068611,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001647,CLM000011903,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001648,CLM000044075,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001649,CLM000041262,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001650,CLM000024810,DQ009,paid_exceeds_allowed,paid > allowed,True
+DEF00001651,CLM000011778,DQ010,unknown_member,unknown reference,True
+DEF00001652,CLM000071819,DQ010,unknown_member,unknown reference,True
+DEF00001653,CLM000037232,DQ010,unknown_member,unknown reference,True
+DEF00001654,CLM000041739,DQ010,unknown_member,unknown reference,True
+DEF00001655,CLM000045267,DQ010,unknown_member,unknown reference,True
+DEF00001656,CLM000026559,DQ010,unknown_member,unknown reference,True
+DEF00001657,CLM000067815,DQ010,unknown_member,unknown reference,True
+DEF00001658,CLM000012885,DQ010,unknown_member,unknown reference,True
+DEF00001659,CLM000006035,DQ010,unknown_member,unknown reference,True
+DEF00001660,CLM000000436,DQ010,unknown_member,unknown reference,True
+DEF00001661,CLM000071367,DQ010,unknown_member,unknown reference,True
+DEF00001662,CLM000004128,DQ010,unknown_member,unknown reference,True
+DEF00001663,CLM000011103,DQ010,unknown_member,unknown reference,True
+DEF00001664,CLM000019110,DQ010,unknown_member,unknown reference,True
+DEF00001665,CLM000056333,DQ010,unknown_member,unknown reference,True
+DEF00001666,CLM000044033,DQ010,unknown_member,unknown reference,True
+DEF00001667,CLM000023316,DQ010,unknown_member,unknown reference,True
+DEF00001668,CLM000005418,DQ010,unknown_member,unknown reference,True
+DEF00001669,CLM000019205,DQ010,unknown_member,unknown reference,True
+DEF00001670,CLM000074320,DQ010,unknown_member,unknown reference,True
+DEF00001671,CLM000035655,DQ010,unknown_member,unknown reference,True
+DEF00001672,CLM000014804,DQ010,unknown_member,unknown reference,True
+DEF00001673,CLM000018485,DQ010,unknown_member,unknown reference,True
+DEF00001674,CLM000048930,DQ010,unknown_member,unknown reference,True
+DEF00001675,CLM000001830,DQ010,unknown_member,unknown reference,True
+DEF00001676,CLM000073738,DQ010,unknown_member,unknown reference,True
+DEF00001677,CLM000070362,DQ010,unknown_member,unknown reference,True
+DEF00001678,CLM000070018,DQ010,unknown_member,unknown reference,True
+DEF00001679,CLM000023743,DQ010,unknown_member,unknown reference,True
+DEF00001680,CLM000039474,DQ010,unknown_member,unknown reference,True
+DEF00001681,CLM000049681,DQ010,unknown_member,unknown reference,True
+DEF00001682,CLM000055877,DQ010,unknown_member,unknown reference,True
+DEF00001683,CLM000055310,DQ010,unknown_member,unknown reference,True
+DEF00001684,CLM000066660,DQ010,unknown_member,unknown reference,True
+DEF00001685,CLM000068075,DQ010,unknown_member,unknown reference,True
+DEF00001686,CLM000000305,DQ010,unknown_member,unknown reference,True
+DEF00001687,CLM000066497,DQ010,unknown_member,unknown reference,True
+DEF00001688,CLM000030622,DQ010,unknown_member,unknown reference,True
+DEF00001689,CLM000056926,DQ010,unknown_member,unknown reference,True
+DEF00001690,CLM000036552,DQ010,unknown_member,unknown reference,True
+DEF00001691,CLM000046185,DQ010,unknown_member,unknown reference,True
+DEF00001692,CLM000058479,DQ010,unknown_member,unknown reference,True
+DEF00001693,CLM000034689,DQ010,unknown_member,unknown reference,True
+DEF00001694,CLM000014325,DQ010,unknown_member,unknown reference,True
+DEF00001695,CLM000013259,DQ010,unknown_member,unknown reference,True
+DEF00001696,CLM000071077,DQ010,unknown_member,unknown reference,True
+DEF00001697,CLM000006739,DQ010,unknown_member,unknown reference,True
+DEF00001698,CLM000030876,DQ010,unknown_member,unknown reference,True
+DEF00001699,CLM000005446,DQ010,unknown_member,unknown reference,True
+DEF00001700,CLM000072644,DQ010,unknown_member,unknown reference,True
+DEF00001701,CLM000039085,DQ010,unknown_member,unknown reference,True
+DEF00001702,CLM000064816,DQ010,unknown_member,unknown reference,True
+DEF00001703,CLM000018808,DQ010,unknown_member,unknown reference,True
+DEF00001704,CLM000052178,DQ010,unknown_member,unknown reference,True
+DEF00001705,CLM000045098,DQ010,unknown_member,unknown reference,True
+DEF00001706,CLM000022327,DQ010,unknown_member,unknown reference,True
+DEF00001707,CLM000013417,DQ010,unknown_member,unknown reference,True
+DEF00001708,CLM000006211,DQ010,unknown_member,unknown reference,True
+DEF00001709,CLM000064763,DQ010,unknown_member,unknown reference,True
+DEF00001710,CLM000062955,DQ010,unknown_member,unknown reference,True
+DEF00001711,CLM000026046,DQ010,unknown_member,unknown reference,True
+DEF00001712,CLM000015448,DQ010,unknown_member,unknown reference,True
+DEF00001713,CLM000029086,DQ010,unknown_member,unknown reference,True
+DEF00001714,CLM000033397,DQ010,unknown_member,unknown reference,True
+DEF00001715,CLM000015341,DQ010,unknown_member,unknown reference,True
+DEF00001716,CLM000012440,DQ010,unknown_member,unknown reference,True
+DEF00001717,CLM000057452,DQ010,unknown_member,unknown reference,True
+DEF00001718,CLM000044374,DQ010,unknown_member,unknown reference,True
+DEF00001719,CLM000040012,DQ010,unknown_member,unknown reference,True
+DEF00001720,CLM000013560,DQ010,unknown_member,unknown reference,True
+DEF00001721,CLM000056424,DQ010,unknown_member,unknown reference,True
+DEF00001722,CLM000060472,DQ010,unknown_member,unknown reference,True
+DEF00001723,CLM000034451,DQ010,unknown_member,unknown reference,True
+DEF00001724,CLM000020013,DQ010,unknown_member,unknown reference,True
+DEF00001725,CLM000069364,DQ010,unknown_member,unknown reference,True
+DEF00001726,CLM000016717,DQ010,unknown_member,unknown reference,True
+DEF00001727,CLM000018794,DQ010,unknown_member,unknown reference,True
+DEF00001728,CLM000051105,DQ010,unknown_member,unknown reference,True
+DEF00001729,CLM000028929,DQ010,unknown_member,unknown reference,True
+DEF00001730,CLM000057710,DQ010,unknown_member,unknown reference,True
+DEF00001731,CLM000066101,DQ010,unknown_member,unknown reference,True
+DEF00001732,CLM000027217,DQ010,unknown_member,unknown reference,True
+DEF00001733,CLM000040315,DQ010,unknown_member,unknown reference,True
+DEF00001734,CLM000015320,DQ010,unknown_member,unknown reference,True
+DEF00001735,CLM000016238,DQ010,unknown_member,unknown reference,True
+DEF00001736,CLM000013935,DQ010,unknown_member,unknown reference,True
+DEF00001737,CLM000057450,DQ010,unknown_member,unknown reference,True
+DEF00001738,CLM000014675,DQ010,unknown_member,unknown reference,True
+DEF00001739,CLM000038061,DQ010,unknown_member,unknown reference,True
+DEF00001740,CLM000009480,DQ010,unknown_member,unknown reference,True
+DEF00001741,CLM000021916,DQ010,unknown_member,unknown reference,True
+DEF00001742,CLM000020015,DQ010,unknown_member,unknown reference,True
+DEF00001743,CLM000038916,DQ010,unknown_member,unknown reference,True
+DEF00001744,CLM000019099,DQ010,unknown_member,unknown reference,True
+DEF00001745,CLM000049125,DQ010,unknown_member,unknown reference,True
+DEF00001746,CLM000020957,DQ010,unknown_member,unknown reference,True
+DEF00001747,CLM000025302,DQ010,unknown_member,unknown reference,True
+DEF00001748,CLM000028719,DQ010,unknown_member,unknown reference,True
+DEF00001749,CLM000004961,DQ010,unknown_member,unknown reference,True
+DEF00001750,CLM000072840,DQ010,unknown_member,unknown reference,True
+DEF00001751,CLM000052310,DQ010,unknown_member,unknown reference,True
+DEF00001752,CLM000015486,DQ010,unknown_member,unknown reference,True
+DEF00001753,CLM000052457,DQ010,unknown_member,unknown reference,True
+DEF00001754,CLM000021704,DQ010,unknown_member,unknown reference,True
+DEF00001755,CLM000054680,DQ010,unknown_member,unknown reference,True
+DEF00001756,CLM000009606,DQ010,unknown_member,unknown reference,True
+DEF00001757,CLM000008782,DQ010,unknown_member,unknown reference,True
+DEF00001758,CLM000031054,DQ010,unknown_member,unknown reference,True
+DEF00001759,CLM000028231,DQ010,unknown_member,unknown reference,True
+DEF00001760,CLM000024252,DQ010,unknown_member,unknown reference,True
+DEF00001761,CLM000042931,DQ010,unknown_member,unknown reference,True
+DEF00001762,CLM000027074,DQ010,unknown_member,unknown reference,True
+DEF00001763,CLM000062235,DQ010,unknown_member,unknown reference,True
+DEF00001764,CLM000027437,DQ010,unknown_member,unknown reference,True
+DEF00001765,CLM000023853,DQ010,unknown_member,unknown reference,True
+DEF00001766,CLM000067351,DQ010,unknown_member,unknown reference,True
+DEF00001767,CLM000041200,DQ010,unknown_member,unknown reference,True
+DEF00001768,CLM000060360,DQ010,unknown_member,unknown reference,True
+DEF00001769,CLM000030526,DQ010,unknown_member,unknown reference,True
+DEF00001770,CLM000014580,DQ010,unknown_member,unknown reference,True
+DEF00001771,CLM000011527,DQ010,unknown_member,unknown reference,True
+DEF00001772,CLM000046310,DQ010,unknown_member,unknown reference,True
+DEF00001773,CLM000037164,DQ010,unknown_member,unknown reference,True
+DEF00001774,CLM000061672,DQ010,unknown_member,unknown reference,True
+DEF00001775,CLM000017085,DQ010,unknown_member,unknown reference,True
+DEF00001776,CLM000026519,DQ010,unknown_member,unknown reference,True
+DEF00001777,CLM000063291,DQ010,unknown_member,unknown reference,True
+DEF00001778,CLM000069822,DQ010,unknown_member,unknown reference,True
+DEF00001779,CLM000038436,DQ010,unknown_member,unknown reference,True
+DEF00001780,CLM000009369,DQ010,unknown_member,unknown reference,True
+DEF00001781,CLM000072180,DQ010,unknown_member,unknown reference,True
+DEF00001782,CLM000018797,DQ010,unknown_member,unknown reference,True
+DEF00001783,CLM000067424,DQ010,unknown_member,unknown reference,True
+DEF00001784,CLM000067112,DQ010,unknown_member,unknown reference,True
+DEF00001785,CLM000040948,DQ010,unknown_member,unknown reference,True
+DEF00001786,CLM000055669,DQ010,unknown_member,unknown reference,True
+DEF00001787,CLM000014613,DQ010,unknown_member,unknown reference,True
+DEF00001788,CLM000032075,DQ010,unknown_member,unknown reference,True
+DEF00001789,CLM000036038,DQ010,unknown_member,unknown reference,True
+DEF00001790,CLM000023161,DQ010,unknown_member,unknown reference,True
+DEF00001791,CLM000068487,DQ010,unknown_member,unknown reference,True
+DEF00001792,CLM000066990,DQ010,unknown_member,unknown reference,True
+DEF00001793,CLM000053435,DQ010,unknown_member,unknown reference,True
+DEF00001794,CLM000006483,DQ010,unknown_member,unknown reference,True
+DEF00001795,CLM000051855,DQ010,unknown_member,unknown reference,True
+DEF00001796,CLM000007819,DQ010,unknown_member,unknown reference,True
+DEF00001797,CLM000044015,DQ010,unknown_member,unknown reference,True
+DEF00001798,CLM000002305,DQ010,unknown_member,unknown reference,True
+DEF00001799,CLM000047907,DQ010,unknown_member,unknown reference,True
+DEF00001800,CLM000039367,DQ010,unknown_member,unknown reference,True
+DEF00001801,CLM000061412,DQ010,unknown_member,unknown reference,True
+DEF00001802,CLM000061101,DQ010,unknown_member,unknown reference,True
+DEF00001803,CLM000040291,DQ010,unknown_member,unknown reference,True
+DEF00001804,CLM000052579,DQ010,unknown_member,unknown reference,True
+DEF00001805,CLM000023203,DQ010,unknown_member,unknown reference,True
+DEF00001806,CLM000015876,DQ010,unknown_member,unknown reference,True
+DEF00001807,CLM000067067,DQ010,unknown_member,unknown reference,True
+DEF00001808,CLM000015952,DQ010,unknown_member,unknown reference,True
+DEF00001809,CLM000055895,DQ010,unknown_member,unknown reference,True
+DEF00001810,CLM000069567,DQ010,unknown_member,unknown reference,True
+DEF00001811,CLM000062236,DQ010,unknown_member,unknown reference,True
+DEF00001812,CLM000053495,DQ010,unknown_member,unknown reference,True
+DEF00001813,CLM000074109,DQ010,unknown_member,unknown reference,True
+DEF00001814,CLM000063127,DQ010,unknown_member,unknown reference,True
+DEF00001815,CLM000021528,DQ010,unknown_member,unknown reference,True
+DEF00001816,CLM000062178,DQ010,unknown_member,unknown reference,True
+DEF00001817,CLM000069165,DQ010,unknown_member,unknown reference,True
+DEF00001818,CLM000006677,DQ010,unknown_member,unknown reference,True
+DEF00001819,CLM000021206,DQ010,unknown_member,unknown reference,True
+DEF00001820,CLM000040993,DQ010,unknown_member,unknown reference,True
+DEF00001821,CLM000065833,DQ010,unknown_member,unknown reference,True
+DEF00001822,CLM000063132,DQ010,unknown_member,unknown reference,True
+DEF00001823,CLM000021577,DQ010,unknown_member,unknown reference,True
+DEF00001824,CLM000024172,DQ010,unknown_member,unknown reference,True
+DEF00001825,CLM000056651,DQ010,unknown_member,unknown reference,True
+DEF00001826,CLM000039890,DQ010,unknown_member,unknown reference,True
+DEF00001827,CLM000032016,DQ010,unknown_member,unknown reference,True
+DEF00001828,CLM000018478,DQ010,unknown_member,unknown reference,True
+DEF00001829,CLM000029616,DQ010,unknown_member,unknown reference,True
+DEF00001830,CLM000022628,DQ010,unknown_member,unknown reference,True
+DEF00001831,CLM000068877,DQ010,unknown_member,unknown reference,True
+DEF00001832,CLM000056135,DQ010,unknown_member,unknown reference,True
+DEF00001833,CLM000032875,DQ010,unknown_member,unknown reference,True
+DEF00001834,CLM000050891,DQ010,unknown_member,unknown reference,True
+DEF00001835,CLM000042873,DQ010,unknown_member,unknown reference,True
+DEF00001836,CLM000002119,DQ010,unknown_member,unknown reference,True
+DEF00001837,CLM000051125,DQ010,unknown_member,unknown reference,True
+DEF00001838,CLM000028148,DQ010,unknown_member,unknown reference,True
+DEF00001839,CLM000015948,DQ010,unknown_member,unknown reference,True
+DEF00001840,CLM000059412,DQ010,unknown_member,unknown reference,True
+DEF00001841,CLM000067787,DQ010,unknown_member,unknown reference,True
+DEF00001842,CLM000038346,DQ010,unknown_member,unknown reference,True
+DEF00001843,CLM000055682,DQ010,unknown_member,unknown reference,True
+DEF00001844,CLM000051864,DQ010,unknown_member,unknown reference,True
+DEF00001845,CLM000042718,DQ010,unknown_member,unknown reference,True
+DEF00001846,CLM000009567,DQ010,unknown_member,unknown reference,True
+DEF00001847,CLM000008493,DQ010,unknown_member,unknown reference,True
+DEF00001848,CLM000015252,DQ010,unknown_member,unknown reference,True
+DEF00001849,CLM000039107,DQ010,unknown_member,unknown reference,True
+DEF00001850,CLM000039913,DQ010,unknown_member,unknown reference,True
+DEF00001851,CLM000045630,DQ010,unknown_member,unknown reference,True
+DEF00001852,CLM000014592,DQ010,unknown_member,unknown reference,True
+DEF00001853,CLM000026875,DQ010,unknown_member,unknown reference,True
+DEF00001854,CLM000011238,DQ010,unknown_member,unknown reference,True
+DEF00001855,CLM000013778,DQ010,unknown_member,unknown reference,True
+DEF00001856,CLM000023477,DQ010,unknown_member,unknown reference,True
+DEF00001857,CLM000001311,DQ010,unknown_member,unknown reference,True
+DEF00001858,CLM000011291,DQ010,unknown_member,unknown reference,True
+DEF00001859,CLM000024951,DQ010,unknown_member,unknown reference,True
+DEF00001860,CLM000036202,DQ010,unknown_member,unknown reference,True
+DEF00001861,CLM000014399,DQ010,unknown_member,unknown reference,True
+DEF00001862,CLM000007855,DQ010,unknown_member,unknown reference,True
+DEF00001863,CLM000068209,DQ010,unknown_member,unknown reference,True
+DEF00001864,CLM000068547,DQ010,unknown_member,unknown reference,True
+DEF00001865,CLM000044765,DQ010,unknown_member,unknown reference,True
+DEF00001866,CLM000068352,DQ010,unknown_member,unknown reference,True
+DEF00001867,CLM000050850,DQ010,unknown_member,unknown reference,True
+DEF00001868,CLM000037691,DQ010,unknown_member,unknown reference,True
+DEF00001869,CLM000045045,DQ010,unknown_member,unknown reference,True
+DEF00001870,CLM000063627,DQ010,unknown_member,unknown reference,True
+DEF00001871,CLM000032127,DQ010,unknown_member,unknown reference,True
+DEF00001872,CLM000054187,DQ010,unknown_member,unknown reference,True
+DEF00001873,CLM000039274,DQ010,unknown_member,unknown reference,True
+DEF00001874,CLM000060591,DQ010,unknown_member,unknown reference,True
+DEF00001875,CLM000064641,DQ010,unknown_member,unknown reference,True
+DEF00001876,CLM000069123,DQ011,unknown_provider,unknown reference,True
+DEF00001877,CLM000041681,DQ011,unknown_provider,unknown reference,True
+DEF00001878,CLM000070145,DQ011,unknown_provider,unknown reference,True
+DEF00001879,CLM000043731,DQ011,unknown_provider,unknown reference,True
+DEF00001880,CLM000019488,DQ011,unknown_provider,unknown reference,True
+DEF00001881,CLM000049881,DQ011,unknown_provider,unknown reference,True
+DEF00001882,CLM000036030,DQ011,unknown_provider,unknown reference,True
+DEF00001883,CLM000040807,DQ011,unknown_provider,unknown reference,True
+DEF00001884,CLM000041575,DQ011,unknown_provider,unknown reference,True
+DEF00001885,CLM000061758,DQ011,unknown_provider,unknown reference,True
+DEF00001886,CLM000017842,DQ011,unknown_provider,unknown reference,True
+DEF00001887,CLM000034243,DQ011,unknown_provider,unknown reference,True
+DEF00001888,CLM000005043,DQ011,unknown_provider,unknown reference,True
+DEF00001889,CLM000035658,DQ011,unknown_provider,unknown reference,True
+DEF00001890,CLM000072555,DQ011,unknown_provider,unknown reference,True
+DEF00001891,CLM000021555,DQ011,unknown_provider,unknown reference,True
+DEF00001892,CLM000066638,DQ011,unknown_provider,unknown reference,True
+DEF00001893,CLM000042639,DQ011,unknown_provider,unknown reference,True
+DEF00001894,CLM000065853,DQ011,unknown_provider,unknown reference,True
+DEF00001895,CLM000000831,DQ011,unknown_provider,unknown reference,True
+DEF00001896,CLM000063369,DQ011,unknown_provider,unknown reference,True
+DEF00001897,CLM000048027,DQ011,unknown_provider,unknown reference,True
+DEF00001898,CLM000046720,DQ011,unknown_provider,unknown reference,True
+DEF00001899,CLM000038139,DQ011,unknown_provider,unknown reference,True
+DEF00001900,CLM000015280,DQ011,unknown_provider,unknown reference,True
+DEF00001901,CLM000066940,DQ011,unknown_provider,unknown reference,True
+DEF00001902,CLM000073664,DQ011,unknown_provider,unknown reference,True
+DEF00001903,CLM000009408,DQ011,unknown_provider,unknown reference,True
+DEF00001904,CLM000074646,DQ011,unknown_provider,unknown reference,True
+DEF00001905,CLM000046626,DQ011,unknown_provider,unknown reference,True
+DEF00001906,CLM000044012,DQ011,unknown_provider,unknown reference,True
+DEF00001907,CLM000074762,DQ011,unknown_provider,unknown reference,True
+DEF00001908,CLM000049317,DQ011,unknown_provider,unknown reference,True
+DEF00001909,CLM000061363,DQ011,unknown_provider,unknown reference,True
+DEF00001910,CLM000035445,DQ011,unknown_provider,unknown reference,True
+DEF00001911,CLM000026710,DQ011,unknown_provider,unknown reference,True
+DEF00001912,CLM000064832,DQ011,unknown_provider,unknown reference,True
+DEF00001913,CLM000004424,DQ011,unknown_provider,unknown reference,True
+DEF00001914,CLM000028987,DQ011,unknown_provider,unknown reference,True
+DEF00001915,CLM000003020,DQ011,unknown_provider,unknown reference,True
+DEF00001916,CLM000070670,DQ011,unknown_provider,unknown reference,True
+DEF00001917,CLM000009732,DQ011,unknown_provider,unknown reference,True
+DEF00001918,CLM000033810,DQ011,unknown_provider,unknown reference,True
+DEF00001919,CLM000046785,DQ011,unknown_provider,unknown reference,True
+DEF00001920,CLM000051915,DQ011,unknown_provider,unknown reference,True
+DEF00001921,CLM000015105,DQ011,unknown_provider,unknown reference,True
+DEF00001922,CLM000013592,DQ011,unknown_provider,unknown reference,True
+DEF00001923,CLM000017057,DQ011,unknown_provider,unknown reference,True
+DEF00001924,CLM000039050,DQ011,unknown_provider,unknown reference,True
+DEF00001925,CLM000039775,DQ011,unknown_provider,unknown reference,True
+DEF00001926,CLM000057357,DQ011,unknown_provider,unknown reference,True
+DEF00001927,CLM000031973,DQ011,unknown_provider,unknown reference,True
+DEF00001928,CLM000061576,DQ011,unknown_provider,unknown reference,True
+DEF00001929,CLM000025100,DQ011,unknown_provider,unknown reference,True
+DEF00001930,CLM000025638,DQ011,unknown_provider,unknown reference,True
+DEF00001931,CLM000004958,DQ011,unknown_provider,unknown reference,True
+DEF00001932,CLM000063994,DQ011,unknown_provider,unknown reference,True
+DEF00001933,CLM000054827,DQ011,unknown_provider,unknown reference,True
+DEF00001934,CLM000054437,DQ011,unknown_provider,unknown reference,True
+DEF00001935,CLM000037657,DQ011,unknown_provider,unknown reference,True
+DEF00001936,CLM000032765,DQ011,unknown_provider,unknown reference,True
+DEF00001937,CLM000017565,DQ011,unknown_provider,unknown reference,True
+DEF00001938,CLM000000006,DQ011,unknown_provider,unknown reference,True
+DEF00001939,CLM000046210,DQ011,unknown_provider,unknown reference,True
+DEF00001940,CLM000013467,DQ011,unknown_provider,unknown reference,True
+DEF00001941,CLM000071019,DQ011,unknown_provider,unknown reference,True
+DEF00001942,CLM000017615,DQ011,unknown_provider,unknown reference,True
+DEF00001943,CLM000015607,DQ011,unknown_provider,unknown reference,True
+DEF00001944,CLM000071520,DQ011,unknown_provider,unknown reference,True
+DEF00001945,CLM000022273,DQ011,unknown_provider,unknown reference,True
+DEF00001946,CLM000058051,DQ011,unknown_provider,unknown reference,True
+DEF00001947,CLM000029204,DQ011,unknown_provider,unknown reference,True
+DEF00001948,CLM000003324,DQ011,unknown_provider,unknown reference,True
+DEF00001949,CLM000003873,DQ011,unknown_provider,unknown reference,True
+DEF00001950,CLM000042456,DQ011,unknown_provider,unknown reference,True
+DEF00001951,CLM000034151,DQ011,unknown_provider,unknown reference,True
+DEF00001952,CLM000049352,DQ011,unknown_provider,unknown reference,True
+DEF00001953,CLM000057569,DQ011,unknown_provider,unknown reference,True
+DEF00001954,CLM000010479,DQ011,unknown_provider,unknown reference,True
+DEF00001955,CLM000005778,DQ011,unknown_provider,unknown reference,True
+DEF00001956,CLM000029025,DQ011,unknown_provider,unknown reference,True
+DEF00001957,CLM000013448,DQ011,unknown_provider,unknown reference,True
+DEF00001958,CLM000063093,DQ011,unknown_provider,unknown reference,True
+DEF00001959,CLM000024422,DQ011,unknown_provider,unknown reference,True
+DEF00001960,CLM000045141,DQ011,unknown_provider,unknown reference,True
+DEF00001961,CLM000016035,DQ011,unknown_provider,unknown reference,True
+DEF00001962,CLM000060594,DQ011,unknown_provider,unknown reference,True
+DEF00001963,CLM000046387,DQ011,unknown_provider,unknown reference,True
+DEF00001964,CLM000044145,DQ011,unknown_provider,unknown reference,True
+DEF00001965,CLM000036375,DQ011,unknown_provider,unknown reference,True
+DEF00001966,CLM000027308,DQ011,unknown_provider,unknown reference,True
+DEF00001967,CLM000074593,DQ011,unknown_provider,unknown reference,True
+DEF00001968,CLM000066217,DQ011,unknown_provider,unknown reference,True
+DEF00001969,CLM000068071,DQ011,unknown_provider,unknown reference,True
+DEF00001970,CLM000064998,DQ011,unknown_provider,unknown reference,True
+DEF00001971,CLM000003997,DQ011,unknown_provider,unknown reference,True
+DEF00001972,CLM000055571,DQ011,unknown_provider,unknown reference,True
+DEF00001973,CLM000003491,DQ011,unknown_provider,unknown reference,True
+DEF00001974,CLM000042340,DQ011,unknown_provider,unknown reference,True
+DEF00001975,CLM000065857,DQ011,unknown_provider,unknown reference,True
+DEF00001976,CLM000044933,DQ011,unknown_provider,unknown reference,True
+DEF00001977,CLM000049520,DQ011,unknown_provider,unknown reference,True
+DEF00001978,CLM000048866,DQ011,unknown_provider,unknown reference,True
+DEF00001979,CLM000039563,DQ011,unknown_provider,unknown reference,True
+DEF00001980,CLM000039234,DQ011,unknown_provider,unknown reference,True
+DEF00001981,CLM000049339,DQ011,unknown_provider,unknown reference,True
+DEF00001982,CLM000026893,DQ011,unknown_provider,unknown reference,True
+DEF00001983,CLM000053816,DQ011,unknown_provider,unknown reference,True
+DEF00001984,CLM000055937,DQ011,unknown_provider,unknown reference,True
+DEF00001985,CLM000043384,DQ011,unknown_provider,unknown reference,True
+DEF00001986,CLM000059949,DQ011,unknown_provider,unknown reference,True
+DEF00001987,CLM000065228,DQ011,unknown_provider,unknown reference,True
+DEF00001988,CLM000063440,DQ011,unknown_provider,unknown reference,True
+DEF00001989,CLM000014043,DQ011,unknown_provider,unknown reference,True
+DEF00001990,CLM000049503,DQ011,unknown_provider,unknown reference,True
+DEF00001991,CLM000025980,DQ011,unknown_provider,unknown reference,True
+DEF00001992,CLM000007502,DQ011,unknown_provider,unknown reference,True
+DEF00001993,CLM000005373,DQ011,unknown_provider,unknown reference,True
+DEF00001994,CLM000072991,DQ011,unknown_provider,unknown reference,True
+DEF00001995,CLM000019580,DQ011,unknown_provider,unknown reference,True
+DEF00001996,CLM000034165,DQ011,unknown_provider,unknown reference,True
+DEF00001997,CLM000052115,DQ011,unknown_provider,unknown reference,True
+DEF00001998,CLM000041079,DQ011,unknown_provider,unknown reference,True
+DEF00001999,CLM000003530,DQ011,unknown_provider,unknown reference,True
+DEF00002000,CLM000026843,DQ011,unknown_provider,unknown reference,True
+DEF00002001,CLM000013911,DQ011,unknown_provider,unknown reference,True
+DEF00002002,CLM000006276,DQ011,unknown_provider,unknown reference,True
+DEF00002003,CLM000026689,DQ011,unknown_provider,unknown reference,True
+DEF00002004,CLM000043050,DQ011,unknown_provider,unknown reference,True
+DEF00002005,CLM000013353,DQ011,unknown_provider,unknown reference,True
+DEF00002006,CLM000056757,DQ011,unknown_provider,unknown reference,True
+DEF00002007,CLM000012863,DQ011,unknown_provider,unknown reference,True
+DEF00002008,CLM000037637,DQ011,unknown_provider,unknown reference,True
+DEF00002009,CLM000071544,DQ011,unknown_provider,unknown reference,True
+DEF00002010,CLM000073333,DQ011,unknown_provider,unknown reference,True
+DEF00002011,CLM000026025,DQ011,unknown_provider,unknown reference,True
+DEF00002012,CLM000010757,DQ011,unknown_provider,unknown reference,True
+DEF00002013,CLM000028733,DQ011,unknown_provider,unknown reference,True
+DEF00002014,CLM000070126,DQ011,unknown_provider,unknown reference,True
+DEF00002015,CLM000066988,DQ011,unknown_provider,unknown reference,True
+DEF00002016,CLM000063149,DQ011,unknown_provider,unknown reference,True
+DEF00002017,CLM000066188,DQ011,unknown_provider,unknown reference,True
+DEF00002018,CLM000020110,DQ011,unknown_provider,unknown reference,True
+DEF00002019,CLM000065509,DQ011,unknown_provider,unknown reference,True
+DEF00002020,CLM000053882,DQ011,unknown_provider,unknown reference,True
+DEF00002021,CLM000064357,DQ011,unknown_provider,unknown reference,True
+DEF00002022,CLM000030660,DQ011,unknown_provider,unknown reference,True
+DEF00002023,CLM000025628,DQ011,unknown_provider,unknown reference,True
+DEF00002024,CLM000058536,DQ011,unknown_provider,unknown reference,True
+DEF00002025,CLM000017652,DQ011,unknown_provider,unknown reference,True
+DEF00002026,CLM000004580,DQ011,unknown_provider,unknown reference,True
+DEF00002027,CLM000018920,DQ011,unknown_provider,unknown reference,True
+DEF00002028,CLM000010230,DQ011,unknown_provider,unknown reference,True
+DEF00002029,CLM000051887,DQ011,unknown_provider,unknown reference,True
+DEF00002030,CLM000001242,DQ011,unknown_provider,unknown reference,True
+DEF00002031,CLM000011586,DQ011,unknown_provider,unknown reference,True
+DEF00002032,CLM000071001,DQ011,unknown_provider,unknown reference,True
+DEF00002033,CLM000056779,DQ011,unknown_provider,unknown reference,True
+DEF00002034,CLM000013087,DQ011,unknown_provider,unknown reference,True
+DEF00002035,CLM000030586,DQ011,unknown_provider,unknown reference,True
+DEF00002036,CLM000037189,DQ011,unknown_provider,unknown reference,True
+DEF00002037,CLM000030765,DQ011,unknown_provider,unknown reference,True
+DEF00002038,CLM000031249,DQ011,unknown_provider,unknown reference,True
+DEF00002039,CLM000039428,DQ011,unknown_provider,unknown reference,True
+DEF00002040,CLM000015196,DQ011,unknown_provider,unknown reference,True
+DEF00002041,CLM000023984,DQ011,unknown_provider,unknown reference,True
+DEF00002042,CLM000032937,DQ011,unknown_provider,unknown reference,True
+DEF00002043,CLM000015133,DQ011,unknown_provider,unknown reference,True
+DEF00002044,CLM000061749,DQ011,unknown_provider,unknown reference,True
+DEF00002045,CLM000024260,DQ011,unknown_provider,unknown reference,True
+DEF00002046,CLM000013579,DQ011,unknown_provider,unknown reference,True
+DEF00002047,CLM000011673,DQ011,unknown_provider,unknown reference,True
+DEF00002048,CLM000064576,DQ011,unknown_provider,unknown reference,True
+DEF00002049,CLM000061819,DQ011,unknown_provider,unknown reference,True
+DEF00002050,CLM000064262,DQ011,unknown_provider,unknown reference,True
+DEF00002051,CLM000016225,DQ011,unknown_provider,unknown reference,True
+DEF00002052,CLM000057533,DQ011,unknown_provider,unknown reference,True
+DEF00002053,CLM000043180,DQ011,unknown_provider,unknown reference,True
+DEF00002054,CLM000071254,DQ011,unknown_provider,unknown reference,True
+DEF00002055,CLM000069485,DQ011,unknown_provider,unknown reference,True
+DEF00002056,CLM000055490,DQ011,unknown_provider,unknown reference,True
+DEF00002057,CLM000074435,DQ011,unknown_provider,unknown reference,True
+DEF00002058,CLM000002441,DQ011,unknown_provider,unknown reference,True
+DEF00002059,CLM000041458,DQ011,unknown_provider,unknown reference,True
+DEF00002060,CLM000048695,DQ011,unknown_provider,unknown reference,True
+DEF00002061,CLM000010546,DQ011,unknown_provider,unknown reference,True
+DEF00002062,CLM000036053,DQ011,unknown_provider,unknown reference,True
+DEF00002063,CLM000037447,DQ011,unknown_provider,unknown reference,True
+DEF00002064,CLM000018927,DQ011,unknown_provider,unknown reference,True
+DEF00002065,CLM000027283,DQ011,unknown_provider,unknown reference,True
+DEF00002066,CLM000022707,DQ011,unknown_provider,unknown reference,True
+DEF00002067,CLM000024973,DQ011,unknown_provider,unknown reference,True
+DEF00002068,CLM000029896,DQ011,unknown_provider,unknown reference,True
+DEF00002069,CLM000067927,DQ011,unknown_provider,unknown reference,True
+DEF00002070,CLM000039306,DQ011,unknown_provider,unknown reference,True
+DEF00002071,CLM000024293,DQ011,unknown_provider,unknown reference,True
+DEF00002072,CLM000058159,DQ011,unknown_provider,unknown reference,True
+DEF00002073,CLM000003382,DQ011,unknown_provider,unknown reference,True
+DEF00002074,CLM000063874,DQ011,unknown_provider,unknown reference,True
+DEF00002075,CLM000031368,DQ011,unknown_provider,unknown reference,True
+DEF00002076,CLM000018787,DQ011,unknown_provider,unknown reference,True
+DEF00002077,CLM000058018,DQ011,unknown_provider,unknown reference,True
+DEF00002078,CLM000040114,DQ011,unknown_provider,unknown reference,True
+DEF00002079,CLM000029301,DQ011,unknown_provider,unknown reference,True
+DEF00002080,CLM000023548,DQ011,unknown_provider,unknown reference,True
+DEF00002081,CLM000005693,DQ011,unknown_provider,unknown reference,True
+DEF00002082,CLM000029762,DQ011,unknown_provider,unknown reference,True
+DEF00002083,CLM000024168,DQ011,unknown_provider,unknown reference,True
+DEF00002084,CLM000062313,DQ011,unknown_provider,unknown reference,True
+DEF00002085,CLM000027968,DQ011,unknown_provider,unknown reference,True
+DEF00002086,CLM000049793,DQ011,unknown_provider,unknown reference,True
+DEF00002087,CLM000068533,DQ011,unknown_provider,unknown reference,True
+DEF00002088,CLM000074036,DQ011,unknown_provider,unknown reference,True
+DEF00002089,CLM000032761,DQ011,unknown_provider,unknown reference,True
+DEF00002090,CLM000021001,DQ011,unknown_provider,unknown reference,True
+DEF00002091,CLM000058134,DQ011,unknown_provider,unknown reference,True
+DEF00002092,CLM000066317,DQ011,unknown_provider,unknown reference,True
+DEF00002093,CLM000057055,DQ011,unknown_provider,unknown reference,True
+DEF00002094,CLM000049054,DQ011,unknown_provider,unknown reference,True
+DEF00002095,CLM000009707,DQ011,unknown_provider,unknown reference,True
+DEF00002096,CLM000039541,DQ011,unknown_provider,unknown reference,True
+DEF00002097,CLM000067885,DQ011,unknown_provider,unknown reference,True
+DEF00002098,CLM000066722,DQ011,unknown_provider,unknown reference,True
+DEF00002099,CLM000055802,DQ011,unknown_provider,unknown reference,True
+DEF00002100,CLM000002336,DQ011,unknown_provider,unknown reference,True
+DEF00002101,CLM000027129,DQ012,unknown_business_unit,BU999,True
+DEF00002102,CLM000021953,DQ012,unknown_business_unit,BU999,True
+DEF00002103,CLM000022377,DQ012,unknown_business_unit,BU999,True
+DEF00002104,CLM000002176,DQ012,unknown_business_unit,BU999,True
+DEF00002105,CLM000055518,DQ012,unknown_business_unit,BU999,True
+DEF00002106,CLM000049943,DQ012,unknown_business_unit,BU999,True
+DEF00002107,CLM000031296,DQ012,unknown_business_unit,BU999,True
+DEF00002108,CLM000067716,DQ012,unknown_business_unit,BU999,True
+DEF00002109,CLM000018029,DQ012,unknown_business_unit,BU999,True
+DEF00002110,CLM000059326,DQ012,unknown_business_unit,BU999,True
+DEF00002111,CLM000036206,DQ012,unknown_business_unit,BU999,True
+DEF00002112,CLM000063056,DQ012,unknown_business_unit,BU999,True
+DEF00002113,CLM000071213,DQ012,unknown_business_unit,BU999,True
+DEF00002114,CLM000059525,DQ012,unknown_business_unit,BU999,True
+DEF00002115,CLM000037768,DQ012,unknown_business_unit,BU999,True
+DEF00002116,CLM000013216,DQ012,unknown_business_unit,BU999,True
+DEF00002117,CLM000037258,DQ012,unknown_business_unit,BU999,True
+DEF00002118,CLM000073595,DQ012,unknown_business_unit,BU999,True
+DEF00002119,CLM000044611,DQ012,unknown_business_unit,BU999,True
+DEF00002120,CLM000070588,DQ012,unknown_business_unit,BU999,True
+DEF00002121,CLM000025415,DQ012,unknown_business_unit,BU999,True
+DEF00002122,CLM000006377,DQ012,unknown_business_unit,BU999,True
+DEF00002123,CLM000013896,DQ012,unknown_business_unit,BU999,True
+DEF00002124,CLM000047985,DQ012,unknown_business_unit,BU999,True
+DEF00002125,CLM000011579,DQ012,unknown_business_unit,BU999,True
+DEF00002126,CLM000065736,DQ012,unknown_business_unit,BU999,True
+DEF00002127,CLM000003831,DQ012,unknown_business_unit,BU999,True
+DEF00002128,CLM000029169,DQ012,unknown_business_unit,BU999,True
+DEF00002129,CLM000020373,DQ012,unknown_business_unit,BU999,True
+DEF00002130,CLM000010890,DQ012,unknown_business_unit,BU999,True
+DEF00002131,CLM000011228,DQ012,unknown_business_unit,BU999,True
+DEF00002132,CLM000070015,DQ012,unknown_business_unit,BU999,True
+DEF00002133,CLM000001464,DQ012,unknown_business_unit,BU999,True
+DEF00002134,CLM000054662,DQ012,unknown_business_unit,BU999,True
+DEF00002135,CLM000073744,DQ012,unknown_business_unit,BU999,True
+DEF00002136,CLM000062358,DQ012,unknown_business_unit,BU999,True
+DEF00002137,CLM000030000,DQ012,unknown_business_unit,BU999,True
+DEF00002138,CLM000057211,DQ012,unknown_business_unit,BU999,True
+DEF00002139,CLM000025089,DQ012,unknown_business_unit,BU999,True
+DEF00002140,CLM000065956,DQ012,unknown_business_unit,BU999,True
+DEF00002141,CLM000036131,DQ012,unknown_business_unit,BU999,True
+DEF00002142,CLM000056241,DQ012,unknown_business_unit,BU999,True
+DEF00002143,CLM000039018,DQ012,unknown_business_unit,BU999,True
+DEF00002144,CLM000028990,DQ012,unknown_business_unit,BU999,True
+DEF00002145,CLM000046661,DQ012,unknown_business_unit,BU999,True
+DEF00002146,CLM000062191,DQ012,unknown_business_unit,BU999,True
+DEF00002147,CLM000048771,DQ012,unknown_business_unit,BU999,True
+DEF00002148,CLM000008508,DQ012,unknown_business_unit,BU999,True
+DEF00002149,CLM000010122,DQ012,unknown_business_unit,BU999,True
+DEF00002150,CLM000024084,DQ012,unknown_business_unit,BU999,True
+DEF00002151,CLM000047049,DQ012,unknown_business_unit,BU999,True
+DEF00002152,CLM000056454,DQ012,unknown_business_unit,BU999,True
+DEF00002153,CLM000053682,DQ012,unknown_business_unit,BU999,True
+DEF00002154,CLM000071036,DQ012,unknown_business_unit,BU999,True
+DEF00002155,CLM000065293,DQ012,unknown_business_unit,BU999,True
+DEF00002156,CLM000034446,DQ012,unknown_business_unit,BU999,True
+DEF00002157,CLM000009660,DQ012,unknown_business_unit,BU999,True
+DEF00002158,CLM000019982,DQ012,unknown_business_unit,BU999,True
+DEF00002159,CLM000037729,DQ012,unknown_business_unit,BU999,True
+DEF00002160,CLM000028741,DQ012,unknown_business_unit,BU999,True
+DEF00002161,CLM000060403,DQ012,unknown_business_unit,BU999,True
+DEF00002162,CLM000067721,DQ012,unknown_business_unit,BU999,True
+DEF00002163,CLM000042986,DQ012,unknown_business_unit,BU999,True
+DEF00002164,CLM000044299,DQ012,unknown_business_unit,BU999,True
+DEF00002165,CLM000024538,DQ012,unknown_business_unit,BU999,True
+DEF00002166,CLM000050667,DQ012,unknown_business_unit,BU999,True
+DEF00002167,CLM000017465,DQ012,unknown_business_unit,BU999,True
+DEF00002168,CLM000014720,DQ012,unknown_business_unit,BU999,True
+DEF00002169,CLM000040089,DQ012,unknown_business_unit,BU999,True
+DEF00002170,CLM000039527,DQ012,unknown_business_unit,BU999,True
+DEF00002171,CLM000059176,DQ012,unknown_business_unit,BU999,True
+DEF00002172,CLM000000251,DQ012,unknown_business_unit,BU999,True
+DEF00002173,CLM000061197,DQ012,unknown_business_unit,BU999,True
+DEF00002174,CLM000046648,DQ012,unknown_business_unit,BU999,True
+DEF00002175,CLM000068382,DQ012,unknown_business_unit,BU999,True
+DEF00002176,CLM000052357,DQ012,unknown_business_unit,BU999,True
+DEF00002177,CLM000044148,DQ012,unknown_business_unit,BU999,True
+DEF00002178,CLM000055163,DQ012,unknown_business_unit,BU999,True
+DEF00002179,CLM000011055,DQ012,unknown_business_unit,BU999,True
+DEF00002180,CLM000017108,DQ012,unknown_business_unit,BU999,True
+DEF00002181,CLM000061603,DQ012,unknown_business_unit,BU999,True
+DEF00002182,CLM000021484,DQ012,unknown_business_unit,BU999,True
+DEF00002183,CLM000058010,DQ012,unknown_business_unit,BU999,True
+DEF00002184,CLM000023870,DQ012,unknown_business_unit,BU999,True
+DEF00002185,CLM000011507,DQ012,unknown_business_unit,BU999,True
+DEF00002186,CLM000012454,DQ012,unknown_business_unit,BU999,True
+DEF00002187,CLM000063124,DQ012,unknown_business_unit,BU999,True
+DEF00002188,CLM000060508,DQ012,unknown_business_unit,BU999,True
+DEF00002189,CLM000025161,DQ012,unknown_business_unit,BU999,True
+DEF00002190,CLM000046750,DQ012,unknown_business_unit,BU999,True
+DEF00002191,CLM000018305,DQ012,unknown_business_unit,BU999,True
+DEF00002192,CLM000070490,DQ012,unknown_business_unit,BU999,True
+DEF00002193,CLM000016573,DQ012,unknown_business_unit,BU999,True
+DEF00002194,CLM000065294,DQ012,unknown_business_unit,BU999,True
+DEF00002195,CLM000043651,DQ012,unknown_business_unit,BU999,True
+DEF00002196,CLM000003586,DQ012,unknown_business_unit,BU999,True
+DEF00002197,CLM000007080,DQ012,unknown_business_unit,BU999,True
+DEF00002198,CLM000071055,DQ012,unknown_business_unit,BU999,True
+DEF00002199,CLM000002515,DQ012,unknown_business_unit,BU999,True
+DEF00002200,CLM000015668,DQ012,unknown_business_unit,BU999,True
+DEF00002201,CLM000006753,DQ012,unknown_business_unit,BU999,True
+DEF00002202,CLM000065424,DQ012,unknown_business_unit,BU999,True
+DEF00002203,CLM000025223,DQ012,unknown_business_unit,BU999,True
+DEF00002204,CLM000068155,DQ012,unknown_business_unit,BU999,True
+DEF00002205,CLM000016689,DQ012,unknown_business_unit,BU999,True
+DEF00002206,CLM000000656,DQ012,unknown_business_unit,BU999,True
+DEF00002207,CLM000066666,DQ012,unknown_business_unit,BU999,True
+DEF00002208,CLM000005533,DQ012,unknown_business_unit,BU999,True
+DEF00002209,CLM000004118,DQ012,unknown_business_unit,BU999,True
+DEF00002210,CLM000047807,DQ012,unknown_business_unit,BU999,True
+DEF00002211,CLM000032538,DQ012,unknown_business_unit,BU999,True
+DEF00002212,CLM000072028,DQ012,unknown_business_unit,BU999,True
+DEF00002213,CLM000021487,DQ012,unknown_business_unit,BU999,True
+DEF00002214,CLM000006718,DQ012,unknown_business_unit,BU999,True
+DEF00002215,CLM000020329,DQ012,unknown_business_unit,BU999,True
+DEF00002216,CLM000045615,DQ012,unknown_business_unit,BU999,True
+DEF00002217,CLM000055724,DQ012,unknown_business_unit,BU999,True
+DEF00002218,CLM000004218,DQ012,unknown_business_unit,BU999,True
+DEF00002219,CLM000054135,DQ012,unknown_business_unit,BU999,True
+DEF00002220,CLM000005313,DQ012,unknown_business_unit,BU999,True
+DEF00002221,CLM000025418,DQ012,unknown_business_unit,BU999,True
+DEF00002222,CLM000012050,DQ012,unknown_business_unit,BU999,True
+DEF00002223,CLM000054037,DQ012,unknown_business_unit,BU999,True
+DEF00002224,CLM000050374,DQ012,unknown_business_unit,BU999,True
+DEF00002225,CLM000066274,DQ012,unknown_business_unit,BU999,True
+DEF00002226,CLM000047222,DQ012,unknown_business_unit,BU999,True
+DEF00002227,CLM000066230,DQ012,unknown_business_unit,BU999,True
+DEF00002228,CLM000050745,DQ012,unknown_business_unit,BU999,True
+DEF00002229,CLM000056308,DQ012,unknown_business_unit,BU999,True
+DEF00002230,CLM000040157,DQ012,unknown_business_unit,BU999,True
+DEF00002231,CLM000017798,DQ012,unknown_business_unit,BU999,True
+DEF00002232,CLM000026100,DQ012,unknown_business_unit,BU999,True
+DEF00002233,CLM000059573,DQ012,unknown_business_unit,BU999,True
+DEF00002234,CLM000059227,DQ012,unknown_business_unit,BU999,True
+DEF00002235,CLM000057200,DQ012,unknown_business_unit,BU999,True
+DEF00002236,CLM000046654,DQ012,unknown_business_unit,BU999,True
+DEF00002237,CLM000050220,DQ012,unknown_business_unit,BU999,True
+DEF00002238,CLM000026215,DQ012,unknown_business_unit,BU999,True
+DEF00002239,CLM000043841,DQ012,unknown_business_unit,BU999,True
+DEF00002240,CLM000039588,DQ012,unknown_business_unit,BU999,True
+DEF00002241,CLM000057264,DQ012,unknown_business_unit,BU999,True
+DEF00002242,CLM000031134,DQ012,unknown_business_unit,BU999,True
+DEF00002243,CLM000049505,DQ012,unknown_business_unit,BU999,True
+DEF00002244,CLM000017979,DQ012,unknown_business_unit,BU999,True
+DEF00002245,CLM000072637,DQ012,unknown_business_unit,BU999,True
+DEF00002246,CLM000025647,DQ012,unknown_business_unit,BU999,True
+DEF00002247,CLM000002338,DQ012,unknown_business_unit,BU999,True
+DEF00002248,CLM000006163,DQ012,unknown_business_unit,BU999,True
+DEF00002249,CLM000010302,DQ012,unknown_business_unit,BU999,True
+DEF00002250,CLM000062788,DQ012,unknown_business_unit,BU999,True
+DEF00002251,CLM000011040,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002252,CLM000020151,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002253,CLM000007479,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002254,CLM000011008,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002255,CLM000003745,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002256,CLM000017447,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002257,CLM000019885,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002258,CLM000007056,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002259,CLM000046207,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002260,CLM000067446,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002261,CLM000060006,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002262,CLM000049603,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002263,CLM000047171,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002264,CLM000065096,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002265,CLM000011009,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002266,CLM000053622,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002267,CLM000048943,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002268,CLM000037397,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002269,CLM000031394,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002270,CLM000029638,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002271,CLM000066872,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002272,CLM000016171,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002273,CLM000048280,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002274,CLM000009542,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002275,CLM000050118,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002276,CLM000010106,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002277,CLM000026672,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002278,CLM000019540,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002279,CLM000017999,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002280,CLM000067719,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002281,CLM000003822,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002282,CLM000051155,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002283,CLM000068329,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002284,CLM000003697,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002285,CLM000042225,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002286,CLM000019683,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002287,CLM000001380,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002288,CLM000047116,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002289,CLM000061721,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002290,CLM000059474,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002291,CLM000065706,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002292,CLM000002622,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002293,CLM000019017,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002294,CLM000038094,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002295,CLM000012572,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002296,CLM000050018,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002297,CLM000039440,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002298,CLM000003483,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002299,CLM000048806,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002300,CLM000054388,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002301,CLM000031144,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002302,CLM000071733,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002303,CLM000041958,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002304,CLM000002820,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002305,CLM000071696,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002306,CLM000032149,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002307,CLM000040491,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002308,CLM000003090,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002309,CLM000037356,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002310,CLM000022716,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002311,CLM000023512,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002312,CLM000068432,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002313,CLM000012483,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002314,CLM000026170,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002315,CLM000073177,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002316,CLM000053130,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002317,CLM000004238,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002318,CLM000019924,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002319,CLM000032028,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002320,CLM000006959,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002321,CLM000024448,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002322,CLM000006325,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002323,CLM000009181,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002324,CLM000040968,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002325,CLM000027618,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002326,CLM000061602,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002327,CLM000004256,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002328,CLM000072466,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002329,CLM000005817,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002330,CLM000048469,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002331,CLM000001233,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002332,CLM000026498,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002333,CLM000074987,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002334,CLM000012832,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002335,CLM000028552,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002336,CLM000054336,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002337,CLM000062628,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002338,CLM000032382,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002339,CLM000023392,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002340,CLM000004016,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002341,CLM000068004,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002342,CLM000048619,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002343,CLM000059971,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002344,CLM000044951,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002345,CLM000059093,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002346,CLM000017076,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002347,CLM000003767,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002348,CLM000070175,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002349,CLM000016667,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002350,CLM000009849,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002351,CLM000048811,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002352,CLM000030944,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002353,CLM000006975,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002354,CLM000015545,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002355,CLM000073503,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002356,CLM000017177,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002357,CLM000030980,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002358,CLM000010253,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002359,CLM000041535,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002360,CLM000052529,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002361,CLM000055527,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002362,CLM000041556,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002363,CLM000043259,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002364,CLM000066108,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002365,CLM000063376,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002366,CLM000028559,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002367,CLM000047700,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002368,CLM000062187,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002369,CLM000048868,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002370,CLM000018060,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002371,CLM000057139,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002372,CLM000065276,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002373,CLM000056538,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002374,CLM000033169,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002375,CLM000051281,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002376,CLM000030987,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002377,CLM000007617,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002378,CLM000060104,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002379,CLM000050852,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002380,CLM000062772,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002381,CLM000060563,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002382,CLM000006295,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002383,CLM000042108,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002384,CLM000035536,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002385,CLM000057672,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002386,CLM000041050,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002387,CLM000070592,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002388,CLM000009142,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002389,CLM000022749,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002390,CLM000034123,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002391,CLM000058387,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002392,CLM000001917,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002393,CLM000009482,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002394,CLM000030947,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002395,CLM000061996,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002396,CLM000007434,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002397,CLM000015359,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002398,CLM000007559,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002399,CLM000038185,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002400,CLM000057859,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002401,CLM000013152,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002402,CLM000065175,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002403,CLM000023749,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002404,CLM000002632,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002405,CLM000041752,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002406,CLM000043758,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002407,CLM000066354,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002408,CLM000073647,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002409,CLM000009551,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002410,CLM000027268,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002411,CLM000067785,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002412,CLM000000202,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002413,CLM000007946,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002414,CLM000005660,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002415,CLM000016716,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002416,CLM000002317,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002417,CLM000066686,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002418,CLM000033858,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002419,CLM000010118,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002420,CLM000018154,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002421,CLM000006740,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002422,CLM000034741,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002423,CLM000013701,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002424,CLM000019827,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002425,CLM000009964,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002426,CLM000047881,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002427,CLM000019631,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002428,CLM000002316,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002429,CLM000016251,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002430,CLM000023804,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002431,CLM000015024,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002432,CLM000017126,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002433,CLM000007358,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002434,CLM000003453,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002435,CLM000068050,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002436,CLM000030772,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002437,CLM000056462,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002438,CLM000053189,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002439,CLM000055237,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002440,CLM000041365,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002441,CLM000015570,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002442,CLM000039707,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002443,CLM000049167,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002444,CLM000017635,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002445,CLM000017455,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002446,CLM000004257,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002447,CLM000030796,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002448,CLM000036626,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002449,CLM000024546,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002450,CLM000061655,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002451,CLM000040649,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002452,CLM000032213,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002453,CLM000059299,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002454,CLM000044359,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002455,CLM000059393,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002456,CLM000030797,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002457,CLM000060916,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002458,CLM000012409,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002459,CLM000019548,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002460,CLM000002805,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002461,CLM000022209,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002462,CLM000015098,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002463,CLM000004127,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002464,CLM000033246,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002465,CLM000032566,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002466,CLM000048481,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002467,CLM000033577,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002468,CLM000038925,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002469,CLM000001559,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002470,CLM000043463,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002471,CLM000045252,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002472,CLM000050000,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002473,CLM000066158,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002474,CLM000053768,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002475,CLM000021351,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002476,CLM000017751,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002477,CLM000029676,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002478,CLM000007451,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002479,CLM000009822,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002480,CLM000043778,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002481,CLM000061308,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002482,CLM000054290,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002483,CLM000043827,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002484,CLM000036328,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002485,CLM000049564,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002486,CLM000021049,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002487,CLM000032306,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002488,CLM000065646,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002489,CLM000023840,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002490,CLM000011281,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002491,CLM000008356,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002492,CLM000017023,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002493,CLM000045717,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002494,CLM000066556,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002495,CLM000016446,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002496,CLM000073303,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002497,CLM000038923,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002498,CLM000028046,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002499,CLM000054153,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002500,CLM000064169,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002501,CLM000019419,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002502,CLM000063531,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002503,CLM000008239,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002504,CLM000053676,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002505,CLM000024023,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002506,CLM000015165,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002507,CLM000011835,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002508,CLM000005352,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002509,CLM000009428,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002510,CLM000072220,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002511,CLM000016744,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002512,CLM000034278,DQ013,invalid_procedure_format,BAD-CPT,True
+DEF00002513,CLM000013452,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002514,CLM000065496,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002515,CLM000004196,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002516,CLM000036619,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002517,CLM000030453,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002518,CLM000002589,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002519,CLM000028707,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002520,CLM000047686,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002521,CLM000005424,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002522,CLM000018677,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002523,CLM000010499,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002524,CLM000064067,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002525,CLM000030624,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002526,CLM000012212,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002527,CLM000019316,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002528,CLM000036439,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002529,CLM000004996,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002530,CLM000022167,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002531,CLM000072130,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002532,CLM000066031,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002533,CLM000072871,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002534,CLM000054015,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002535,CLM000001844,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002536,CLM000029513,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002537,CLM000031430,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002538,CLM000000029,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002539,CLM000046118,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002540,CLM000061707,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002541,CLM000037866,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002542,CLM000058052,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002543,CLM000017956,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002544,CLM000041314,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002545,CLM000052638,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002546,CLM000048146,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002547,CLM000021305,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002548,CLM000029183,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002549,CLM000037875,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002550,CLM000069102,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002551,CLM000074532,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002552,CLM000023544,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002553,CLM000019916,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002554,CLM000070497,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002555,CLM000027586,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002556,CLM000070659,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002557,CLM000015866,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002558,CLM000062267,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002559,CLM000033209,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002560,CLM000037199,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002561,CLM000056877,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002562,CLM000043614,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002563,CLM000010072,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002564,CLM000006570,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002565,CLM000004769,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002566,CLM000049176,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002567,CLM000062212,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002568,CLM000056927,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002569,CLM000048484,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002570,CLM000007924,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002571,CLM000072705,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002572,CLM000061818,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002573,CLM000027881,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002574,CLM000000437,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002575,CLM000010137,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002576,CLM000005002,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002577,CLM000030200,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002578,CLM000060264,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002579,CLM000014031,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002580,CLM000037050,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002581,CLM000070813,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002582,CLM000072370,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002583,CLM000026654,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002584,CLM000068728,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002585,CLM000016259,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002586,CLM000035386,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002587,CLM000058963,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002588,CLM000047174,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002589,CLM000053590,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002590,CLM000062617,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002591,CLM000023126,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002592,CLM000008669,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002593,CLM000039301,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002594,CLM000018483,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002595,CLM000058999,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002596,CLM000033214,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002597,CLM000045859,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002598,CLM000057359,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002599,CLM000014936,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002600,CLM000027605,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002601,CLM000027915,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002602,CLM000068636,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002603,CLM000012605,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002604,CLM000044007,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002605,CLM000037431,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002606,CLM000048279,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002607,CLM000014161,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002608,CLM000020033,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002609,CLM000050660,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002610,CLM000028074,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002611,CLM000046123,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002612,CLM000020751,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002613,CLM000019836,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002614,CLM000064805,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002615,CLM000024595,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002616,CLM000049260,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002617,CLM000069969,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002618,CLM000049899,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002619,CLM000061342,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002620,CLM000066185,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002621,CLM000001039,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002622,CLM000039765,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002623,CLM000014707,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002624,CLM000059915,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002625,CLM000072908,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002626,CLM000012532,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002627,CLM000022995,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002628,CLM000041333,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002629,CLM000057624,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002630,CLM000040497,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002631,CLM000023292,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002632,CLM000062578,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002633,CLM000022507,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002634,CLM000067415,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002635,CLM000053650,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002636,CLM000027903,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002637,CLM000025532,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002638,CLM000031416,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002639,CLM000038338,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002640,CLM000038993,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002641,CLM000038755,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002642,CLM000054692,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002643,CLM000061058,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002644,CLM000012742,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002645,CLM000000154,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002646,CLM000033555,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002647,CLM000007201,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002648,CLM000000136,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002649,CLM000059969,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002650,CLM000012234,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002651,CLM000072274,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002652,CLM000040885,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002653,CLM000063024,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002654,CLM000004758,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002655,CLM000059551,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002656,CLM000034008,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002657,CLM000027486,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002658,CLM000068262,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002659,CLM000041005,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002660,CLM000031642,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002661,CLM000028066,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002662,CLM000056917,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002663,CLM000043473,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002664,CLM000059071,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002665,CLM000032575,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002666,CLM000047676,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002667,CLM000011157,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002668,CLM000054529,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002669,CLM000064558,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002670,CLM000050346,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002671,CLM000026158,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002672,CLM000033389,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002673,CLM000058514,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002674,CLM000071301,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002675,CLM000001689,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002676,CLM000021220,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002677,CLM000056058,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002678,CLM000067241,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002679,CLM000008143,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002680,CLM000039456,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002681,CLM000069266,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002682,CLM000018252,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002683,CLM000073363,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002684,CLM000045504,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002685,CLM000049441,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002686,CLM000050409,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002687,CLM000042677,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002688,CLM000028876,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002689,CLM000048593,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002690,CLM000059306,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002691,CLM000063334,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002692,CLM000046892,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002693,CLM000007926,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002694,CLM000044373,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002695,CLM000056716,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002696,CLM000008971,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002697,CLM000039729,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002698,CLM000018561,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002699,CLM000034140,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002700,CLM000003005,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002701,CLM000012588,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002702,CLM000068308,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002703,CLM000054321,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002704,CLM000038089,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002705,CLM000046103,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002706,CLM000000048,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002707,CLM000073851,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002708,CLM000034619,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002709,CLM000012774,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002710,CLM000051177,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002711,CLM000018441,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002712,CLM000027917,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002713,CLM000037219,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002714,CLM000054180,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002715,CLM000016150,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002716,CLM000033899,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002717,CLM000014678,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002718,CLM000018475,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002719,CLM000048119,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002720,CLM000058288,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002721,CLM000029229,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002722,CLM000017881,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002723,CLM000002172,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002724,CLM000065552,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002725,CLM000031357,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002726,CLM000036129,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002727,CLM000061902,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002728,CLM000011700,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002729,CLM000046327,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002730,CLM000003899,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002731,CLM000024955,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002732,CLM000057465,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002733,CLM000046745,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002734,CLM000041701,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002735,CLM000055402,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002736,CLM000034757,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002737,CLM000000049,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002738,CLM000032835,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002739,CLM000034612,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002740,CLM000060238,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002741,CLM000071248,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002742,CLM000063595,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002743,CLM000056289,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002744,CLM000059618,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002745,CLM000017329,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002746,CLM000022333,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002747,CLM000006458,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002748,CLM000043714,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002749,CLM000026658,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002750,CLM000039858,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002751,CLM000037104,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002752,CLM000071913,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002753,CLM000002933,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002754,CLM000019706,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002755,CLM000010231,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002756,CLM000060474,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002757,CLM000021224,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002758,CLM000050939,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002759,CLM000007045,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002760,CLM000039929,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002761,CLM000015021,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002762,CLM000009232,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002763,CLM000044719,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002764,CLM000028394,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002765,CLM000074698,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002766,CLM000030549,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002767,CLM000015547,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002768,CLM000028510,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002769,CLM000012255,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002770,CLM000045878,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002771,CLM000059837,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002772,CLM000058875,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002773,CLM000045464,DQ014,invalid_diagnosis_format,INVALID!,True
+DEF00002774,CLM000007221,DQ014,invalid_diagnosis_format,INVALID!,True
