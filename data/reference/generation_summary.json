@@ -13,6 +13,7 @@
   "business_unit_count": 5,
   "claim_count": 75000,
   "coder_count": 60,
+  "complex_to_other_mean_billed_ratio": 2.307,
   "date_sequence_violation_count": 225,
   "defect_count": 2774,
   "defect_counts_by_rule": {
@@ -51,14 +52,22 @@
     "Northstar Medical Group": 0.142112,
     "Regional Specialty Alliance": 0.073954
   },
+  "denied_claim_zero_payment_share": 0.992695,
   "early_period_audit_failure_rate": 0.07963,
   "elevated_unit": "BU005",
-  "generated_at": "2026-08-27T19:48:41.512983+00:00",
+  "generated_at": "2026-08-27T19:49:48.206586+00:00",
   "high_denial_provider_group": "Northstar Medical Group",
   "late_period_audit_failure_rate": 0.068526,
   "manual_review_mean_processing_days": 13.455,
   "manual_review_median_processing_days": 13.0,
   "manual_review_rate": 0.119667,
+  "mean_billed_amount_by_business_unit": {
+    "BU001": 407.63,
+    "BU002": 408.29,
+    "BU003": 402.55,
+    "BU004": 406.85,
+    "BU005": 937.51
+  },
   "median_processing_days": 4.0,
   "member_count": 12000,
   "monthly_claim_volume": {
@@ -103,5 +112,6 @@
     "SPECIALTY_SYS": 0.01653
   },
   "status_history_count": 311047,
-  "top_three_error_category_share": 0.773006
+  "top_three_error_category_share": 0.773006,
+  "winter_to_summer_average_volume_ratio": 1.234
 }

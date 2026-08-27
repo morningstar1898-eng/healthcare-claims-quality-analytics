@@ -22,3 +22,7 @@ def test_seasonality_is_visible_but_not_extreme(summary):
     summer = sum(value for month, value in monthly.items() if month[-2:] in {"06", "07", "08"}) / 6
     assert winter > summer * 1.10
     assert max(monthly.values()) < min(monthly.values()) * 1.5
+
+def test_complex_claim_cost_and_denied_payment_patterns(summary):
+    assert summary["complex_to_other_mean_billed_ratio"] >= 1.75
+    assert summary["denied_claim_zero_payment_share"] >= 0.98

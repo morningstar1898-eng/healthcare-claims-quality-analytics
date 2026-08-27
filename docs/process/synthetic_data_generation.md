@@ -31,6 +31,8 @@ Full files are written to `data/raw/`, testing ground truth and metrics to `data
 
 These are tendencies for analytical testing, not fields in the raw data. The generated run measured Complex Claims at 12.824% audit failures versus roughly 6.5%–7.0% for the four valid comparison units. Northstar Medical Group measured 14.211% denials versus an 8.213% overall rate. Manual-review claims had a 13-day median processing time versus 4 days otherwise. Early-period audit failures measured 7.963% and later-period failures 6.853%. The three leading error categories represented 77.301% of failures.
 
+The generation summary also records the measured winter-to-summer average volume ratio, Complex Claims mean billed amount relative to other units, and the share of denied claims with zero payment. These provide direct evidence for the remaining seasonal, cost, and denial-payment tendencies without introducing pattern labels into raw source rows.
+
 ## Controlled defects
 
 The clean claims frame is referentially valid and financially consistent before injection. The dedicated injection step corrupts non-overlapping row selections and records each change in `data/reference/injected_quality_defects.csv`. Injected categories cover missing values, realistic duplicate-submission signatures with different claim IDs, invalid status and date order, financial violations, unknown references, and invalid code formats. The validated run contains 2,774 manifest rows, or 3.699% relative to claim count; no individual defect type dominates the dataset.

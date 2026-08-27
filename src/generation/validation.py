@@ -20,6 +20,11 @@ def calculate_metrics(datasets: dict[str, pd.DataFrame], seed: int) -> dict[str,
     source_counts = claims.groupby("source_system").size()
     source_defect_rates = source_defects.groupby("source_system").size().div(source_counts)
     monthly = claims.assign(month=claims["service_date"].dt.to_period("M").astype(str)).groupby("month").size().to_dict()
+    valid_units = claims["business_unit_id"].isin(["BU001", "BU002", "BU003", "BU004", "BU005"])
+    mean_billed_by_unit = claims.loc[valid_units].groupby("business_unit_id")["billed_amount"].mean()
+    denied_claims = claims[claims["claim_status"] == "Denied"]
+    winter_values = [value for month, value in monthly.items() if month[-2:] in {"01", "02", "11", "12"}]
+    summer_values = [value for month, value in monthly.items() if month[-2:] in {"06", "07", "08"}]
     return {
         "seed": seed, "generated_at": datetime.now(timezone.utc).isoformat(), "claim_count": len(claims), "member_count": len(datasets["members"]),
         "provider_count": len(providers), "coder_count": len(datasets["coders"]), "business_unit_count": len(datasets["business_units"]),
@@ -36,6 +41,10 @@ def calculate_metrics(datasets: dict[str, pd.DataFrame], seed: int) -> dict[str,
         "top_three_error_category_share": round(float(failed_categories.head(3).sum()), 6), "defect_counts_by_rule": {k: int(v) for k, v in defect_counts.items()},
         "defect_rates_by_rule": {k: round(v / len(claims), 6) for k, v in defect_counts.items()},
         "selected_source_defect_rates": {k: round(float(v), 6) for k, v in source_defect_rates.items()},
+        "mean_billed_amount_by_business_unit": {k: round(float(v), 2) for k, v in mean_billed_by_unit.items()},
+        "complex_to_other_mean_billed_ratio": round(float(mean_billed_by_unit["BU005"] / mean_billed_by_unit.drop("BU005").mean()), 3),
+        "denied_claim_zero_payment_share": round(float((denied_claims["paid_amount"] == 0).mean()), 6),
+        "winter_to_summer_average_volume_ratio": round(float((sum(winter_values) / len(winter_values)) / (sum(summer_values) / len(summer_values))), 3),
         "monthly_claim_volume": {k: int(v) for k, v in monthly.items()},
         "date_sequence_violation_count": int((claims["processed_date"].notna() & (claims["processed_date"] < claims["received_date"])).sum()),
         "negative_paid_count": int((claims["paid_amount"] < 0).sum()), "paid_exceeds_allowed_count": int((claims["paid_amount"] > claims["allowed_amount"]).sum()),
@@ -54,4 +63,7 @@ def validate_generated_data(datasets: dict[str, pd.DataFrame], metrics: dict[str
     assert metrics["manual_review_median_processing_days"] >= metrics["non_manual_median_processing_days"] + 4
     assert metrics["late_period_audit_failure_rate"] < metrics["early_period_audit_failure_rate"]
     assert metrics["top_three_error_category_share"] >= 0.65
+    assert metrics["complex_to_other_mean_billed_ratio"] >= 1.75
+    assert metrics["denied_claim_zero_payment_share"] >= 0.98
+    assert 1.10 <= metrics["winter_to_summer_average_volume_ratio"] <= 1.40
     assert metrics["allowed_exceeds_billed_count"] == 0
