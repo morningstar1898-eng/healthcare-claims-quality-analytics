@@ -1,0 +1,9 @@
+pandas>=2.2,<3.0
+numpy>=1.26,<3.0
+Faker>=26,<40
+PyYAML>=6.0,<7.0
+pytest>=8.0,<9.0
+
+# PySpark is intentionally omitted from the base local environment. Databricks
+# supplies its managed runtime; add a compatible local profile only when Phase 3
+# development requires it.

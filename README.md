@@ -1,0 +1,55 @@
+# Healthcare Claims Quality & Operations Analytics Platform
+
+This project is a planned end-to-end data product for analyzing healthcare claim operations, coding quality, and data-quality issues. It addresses fragmented reporting, slow manual investigation, and the absence of a consistent workflow for assigning and resolving identified issues.
+
+## Architecture overview
+
+Synthetic source records will be loaded unchanged into a Databricks Bronze layer, standardized and validated in Silver, and modeled for analytics in Gold. Power BI will consume the analytical model. Quality exceptions will support a separate operational workflow in Dataverse and Power Apps. This separation keeps analytical history in the lakehouse while Dataverse manages mutable application state.
+
+## Planned technology stack
+
+- Databricks and Delta Lake
+- PySpark and Python
+- SQL
+- Power BI
+- Power Apps and Dataverse
+- Git and GitHub
+
+## Planned business capabilities
+
+- Claims volume, payment, denial, and turnaround analytics
+- Coding-quality and recurring-error analysis
+- Reusable data-quality validation and exception capture
+- Dimensional modeling for governed reporting
+- Operational issue assignment, investigation, and resolution
+- Leadership KPIs and trend reporting
+
+## Repository map
+
+| Path | Purpose |
+|---|---|
+| `config/` | Version-safe configuration examples and conventions |
+| `data/` | Local synthetic raw, reference, and sample data boundaries |
+| `src/` | Reusable Python generation, validation, transformation, and utility modules |
+| `sql/` | DDL, transformation, quality, and analytical SQL |
+| `databricks/` | Layer-specific Databricks assets |
+| `powerbi/` | Power BI design notes and, later, semantic-model artifacts |
+| `powerapps/` | Power Apps and Dataverse workflow design notes |
+| `docs/` | Architecture, requirements, decisions, process, and interview documentation |
+| `tests/` | Executable test suites introduced with implemented behavior |
+| `screenshots/` | Curated evidence for later demonstrations |
+
+## Current build status
+
+- **Phase 1: Complete** — repository structure, architecture, standards, requirements, and configuration foundation.
+- **Phase 2+: Not yet implemented** — no datasets, pipelines, transformations, dashboards, applications, or fabricated outputs exist.
+
+See [PROJECT_SPEC.md](PROJECT_SPEC.md) for scope and [BUILD_PLAN.md](BUILD_PLAN.md) for the phased delivery plan.
+
+## Demonstration and enterprise boundaries
+
+The demonstration implementation is designed for a modest synthetic dataset in a personal environment. An enterprise implementation would additionally require formal access control, secrets management, Unity Catalog governance, orchestration, CI/CD, monitoring, lineage, schema-evolution policies, cost controls, and production service levels. These concerns are design considerations, not claims about the current implementation.
+
+## Privacy statement
+
+All project data will be synthetic. No protected health information (PHI), production healthcare records, credentials, or production connections are used.

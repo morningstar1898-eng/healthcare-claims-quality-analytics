@@ -1,0 +1,14 @@
+project:
+  name: healthcare-claims-quality-analytics
+
+data:
+  seed: 42
+  target_claim_count: 75000
+
+quality:
+  default_severity: medium
+
+paths:
+  raw: data/raw
+  reference: data/reference
+  sample: data/sample
