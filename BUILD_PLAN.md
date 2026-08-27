@@ -1,6 +1,6 @@
 # Build Plan
 
-Phases 1 and 2 are implemented. Outputs in later phases describe planned deliverables, not current capabilities.
+Phases 1 and 2 are complete. Phase 3 implementation and local/static validation are complete, but Databricks workspace execution is pending. Outputs in later phases describe planned deliverables, not current capabilities.
 
 ## Phase 1 — Repository + Architecture
 
@@ -24,7 +24,7 @@ Phases 1 and 2 are implemented. Outputs in later phases describe planned deliver
 - **Risks:** unrealistic distributions, accidental quasi-identifiers, or errors that are too artificial.
 - **Definition of done:** met. Seeded datasets regenerate through one command; measured patterns, relationships, schemas, and all 2,774 manifested defects are covered by validation and tests. Full raw CSVs are reproducible and ignored; samples and evidence are versioned.
 
-## Phase 3 — Databricks Bronze Layer
+## Phase 3 — Databricks Bronze Layer (Implementation Complete; Runtime Validation Pending)
 
 - **Objective:** ingest source files into Delta while preserving raw values.
 - **Inputs:** Phase 2 datasets and source contracts.
@@ -33,7 +33,7 @@ Phases 1 and 2 are implemented. Outputs in later phases describe planned deliver
 - **Validation criteria:** source-to-Bronze counts reconcile, schemas are captured, and raw values are unchanged.
 - **Dependencies:** Phase 2 and a configured Databricks environment.
 - **Risks:** schema drift, duplicate loads, and environment-specific paths.
-- **Definition of done:** ingestion is repeatable, traceable, and passes preservation checks.
+- **Definition of done:** code/design criteria are met locally. Final runtime definition of done remains pending until all eight Delta tables run in Databricks, source/Bronze counts reconcile, metadata and Delta format are confirmed, defect-preservation checks pass, and a rerun leaves counts unchanged.
 
 ## Phase 4 — Silver Transformations
 

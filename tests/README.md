@@ -2,6 +2,8 @@
 
 Phase 2 includes executable tests for deterministic generation, source contracts, relationships, controlled defects, and business tendencies. The full generated raw files remain local and ignored, while tests read the current generation output produced by the documented command.
 
+Phase 3 separates local/static validation from Databricks integration validation. Local tests compare every explicit Bronze contract to the actual CSV header, verify financial/date/timestamp types, test portable path and naming helpers, compile each source-format notebook, and assert the ingestion utility contains overwrite/Delta behavior without business cleansing. These tests do not claim to execute Spark, create Delta tables, or validate a workspace. The runtime checklist in `docs/process/databricks_bronze_setup.md` must be completed in Databricks.
+
 ## Planned coverage
 
 - **Data generation:** expected schema and row count, deterministic seeds, referential consistency, and controlled error injection.

@@ -101,3 +101,20 @@ SQL-only implementation makes complex generation and reusable validation awkward
 
 ### Tradeoffs
 Multiple languages require shared conventions and metric ownership to avoid divergent implementations. Business logic should have one governed definition even when exposed through both languages.
+
+## ADR 007 — Strict, Idempotent Bronze Ingestion
+
+### Context
+Phase 3 must preserve imperfect CSV source values while producing predictable Delta interfaces that can be reconciled and rerun safely.
+
+### Decision
+Use explicit PySpark schemas, `DecimalType(12,2)` for financial values, consistent ingestion metadata, permissive physical parsing with `_corrupt_record`, and project-table full-refresh overwrite. Validate actual CSV headers before typed reads and upsert one reconciliation row per dataset into a Delta manifest.
+
+### Rationale
+Explicit contracts prevent inference drift; decimals preserve cent-level values; lineage metadata supports debugging; raw malformed text prevents silent loss; overwrite makes the demonstration idempotent. Full refresh is proportionate to the reproducible 75,000-claim portfolio dataset.
+
+### Alternatives Considered
+Schema inference was rejected as unpredictable. Append-only loading without checkpoints would duplicate data on rerun. Auto Loader and MERGE are appropriate production candidates but add orchestration and state that this phase does not require.
+
+### Tradeoffs
+Strict headers deliberately stop unexpected changes and require contract review. Full refresh rewrites data and does not retain batch history. `_corrupt_record` preserves technically malformed input but downstream logic must decide its disposition. Production ingestion would need incremental state, monitoring, retention, and controlled schema evolution.

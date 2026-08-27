@@ -43,7 +43,8 @@ Synthetic source records will be loaded unchanged into a Databricks Bronze layer
 
 - **Phase 1: Complete** — repository structure, architecture, standards, requirements, and configuration foundation.
 - **Phase 2: Complete** — deterministic synthetic source generation, controlled defects, representative samples, documentation, and behavioral tests.
-- **Phase 3+: Not yet implemented** — no Bronze pipeline, transformations, Gold models, dashboards, or workflow application exists.
+- **Phase 3: Implementation complete; Databricks validation required** — source-controlled Bronze notebooks, strict schemas, Delta writes, metadata, reconciliation, and local/static tests are complete. The pipeline has not yet run in the target workspace.
+- **Phase 4+: Not yet implemented** — no Silver transformations, Gold models, dashboards, or workflow application exists.
 
 Generate the complete local dataset from the repository root:
 
@@ -52,6 +53,8 @@ python -m src.generation.generate_all
 ```
 
 The command uses `config/project_config.example.yaml`. Full raw outputs remain ignored by Git because they are reproducible; representative samples and generation evidence are versioned.
+
+To execute Bronze, upload the eight raw CSVs to a workspace-accessible location and follow `docs/process/databricks_bronze_setup.md`. The default notebook configuration targets a Unity Catalog Volume and `main.healthcare_claims_bronze`; both are widget-configurable. Phase 3 must not be marked runtime-complete until the Delta tables, counts, metadata, defect preservation, and rerun behavior are validated in Databricks.
 
 See [PROJECT_SPEC.md](PROJECT_SPEC.md) for scope and [BUILD_PLAN.md](BUILD_PLAN.md) for the phased delivery plan.
 
